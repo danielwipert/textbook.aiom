@@ -192,7 +192,7 @@ tracks the surrounding prose gloss.
 |---|---|---|
 
 | THM-009 | Ch1 | deployed AI is a resource-consuming operating activity, not merely software access |
-| THM-004 | Ch2 | Once a deployment reaches scale, economic control requires a governing apparatus. Diligence from the people running the deployment is no longer enough. |
+| THM-004 | Ch2 | Once a deployment reaches scale, economic control requires a governing apparatus. |
 <!-- CONTINUITY:REGISTRY -->
 
 ---
