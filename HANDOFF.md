@@ -8,10 +8,10 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
 
 ## Repository state
 
-- **Session 2026-12-05, branch `claude/decision-90-review-leftovers`:** the
-  four questions the review left open are ruled (Decision 90, all A) and applied
-  through `amend.py`, one amendment per chapter, every gate passing. Delete the
-  branch once merged.
+- **Session 2026-12-05:** the four questions the review left open are ruled
+  (Decision 90, all A) and applied through `amend.py`, one amendment per
+  chapter, every gate passing. Merged as PR 6. Dan: delete branch
+  `claude/decision-90-review-leftovers` (403 from the container).
 - Domain move done (Decision 89); Enforce HTTPS ticked by Dan 2026-12-05, http
   now redirects. Dan deleted the seven merged branches 2026-12-05.
 - Chapters 1 (Process v2), 2 (v3) and 3 (v4) LOCKED and PUBLISHED; each now
@@ -65,6 +65,11 @@ time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
 ## Fix-between-chapters list (Decision 79)
 
 Chapter 3 is in flight: add here, one line each, and fix only what blocks.
+
+- **`git_hygiene.py` crashes when only `origin` is listed as merged** (found
+  2026-12-05): the remote's HEAD ref is read as a branch named `origin`, and
+  the delete hint then indexes past the split. The sweep above the crash is
+  correct. Skip symbolic refs and guard the hint.
 
 - **No web gate sees a sidenote spilling out of a table cell.** Ch3 Table 3.1's
   notes 17 to 20 floated across the next columns at 1420px and up, live until
