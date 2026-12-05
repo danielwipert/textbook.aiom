@@ -1,6 +1,6 @@
 # Session handoff
 
-Last updated: 2026-11-08. **One page, current state only (Decision 80).** The
+Last updated: 2026-12-05. **One page, current state only (Decision 80).** The
 protocol is CLAUDE.md section 13. The full history to this date is
 `archive/HANDOFF_history_to_2026-09-30.md`: read it for the story of a specific
 finding, never for the current state. Keep this file under 150 lines; a durable
@@ -8,16 +8,12 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
 
 ## Repository state
 
-- **Domain move DONE 2026-11-08 (Decision 89).** The book is at
-  `https://textbook.aioperationsmanagement.ai`; the bare domain serves the
-  placeholder in `danielwipert/aiom-homepage`. Branch
-  `claude/blissful-noether-xpxddb` merged (PR 3), safe to delete. Dan: tick
-  Enforce HTTPS on textbook.aiom's Pages settings (http still answers 200).
-- Branch `claude/vibrant-babbage-bf2hv7` carried the homepage refresh
-  (Decision 88, merged 2026-10-21) and then the Table 3.1 sidenote fix
-  (2026-10-22), each through a pull request Dan asked Claude to merge. Merged and safe to delete (Dan, 403 from the container): `claude/happy-bardeen-hhct43`,
-  `claude/inspiring-bohr-4gquw9`, `claude/inspiring-galileo-9hba1g`,
-  `claude/sharp-dirac-ojfqqz`, and this branch once merged.
+- **Session 2026-12-05, branch `claude/decision-90-review-leftovers`:** the
+  four questions the review left open are ruled (Decision 90, all A) and applied
+  through `amend.py`, one amendment per chapter, every gate passing. Delete the
+  branch once merged.
+- Domain move done (Decision 89); Enforce HTTPS ticked by Dan 2026-12-05, http
+  now redirects. Dan deleted the seven merged branches 2026-12-05.
 - Chapters 1 (Process v2), 2 (v3) and 3 (v4) LOCKED and PUBLISHED; each now
   carries the review's amendments. Chapters 4 to 15 not started.
 - Run `python3 git_hygiene.py` before merging and before closing.
@@ -45,14 +41,6 @@ time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
   parallel Ch3 session that imported the author pass and built fact-check
   packages. Superseded by the locked chapter on `main`; nothing in it is
   needed. Dan decides whether to delete it (403 from the container).
-- **Left open by the review, for a later sitting (not ruled):** Chapter 2's case
-  title "The budget that ran out in April" and its sentence "consumed the annual
-  budget in April" say IN April; the sources say BY April (Macdonald: about
-  mid-March). The THM-004 "Diligence" gloss question (B8). Chapter 1 reads
-  "additional usage was billed at the underlying API rates", the mechanism its
-  own truell-2025-pricing note ruled out (SF2, SF8); Ch3 uses "priced". Chapter
-  2's P3 says participants used the tool "a few times a week or less"; check A
-  (Ch3 A-46) found that describes most survey respondents, not every participant.
 - Not needed yet: Decision 28 (Northmoor properties G, H, I; gates Chapters 9,
   12, 13) and which Northmoor CSVs are student inputs versus worked exhibits
   (Part III build).

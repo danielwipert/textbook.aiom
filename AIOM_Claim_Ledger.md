@@ -259,7 +259,7 @@ present one, so REVERSES-IF names the evidence that would let the claim return.
 - SOURCE-KEY: theinformation-2026-uber-cto
 - FORBIDDEN: just four months into the year
 - REQUIRED: By April 2026, only a few months into the year
-- REVIEW: the case title and section 2.4's "consumed the annual budget in April" still say IN April; the sources say BY April. Not ruled; listed for Dan.
+- RULED 2026-12-05, Decision 90: the case title and section 2.4 now say BY April ("The budget that ran out by April"; "had consumed the annual budget by April"), matching the sources.
 - REVERSES-IF: a source dates the exhaustion exactly.
 
 ### RV87-R1 :: control-and-return sentence narrowed :: 2026-10-19 :: Review D87

@@ -835,6 +835,18 @@ Decisions 22 onward live here.
   Decision 70 kept as history (gate 3, A). The merge waits on the `textbook`
   DNS record.
 
+- **Decision 90. RULED 2026-12-05.** The four questions the review of Chapters 1
+  to 3 left open (Decision 87) are ruled and applied through `amend.py`, each
+  chapter amended once. (1) Chapter 2 says BY April, in the case title and in
+  section 2.4, matching the sources and the opening sentence (gate 1, A).
+  (2) Chapter 3's diligence sentence is credited to Chapter 2 ("Chapter 2 drew
+  the practical reading: ..."), because THM-004 does not state it (B8); Chapter
+  2 is unchanged, and the continuity ledger's THM-004 gloss keeps the theorem's
+  reading only (gate 2, A). (3) Chapter 1 returns to the ruled "priced at the
+  underlying API rates" (SF2, SF8: state the price, assert no mechanism) (gate
+  3, A). (4) Chapter 2's P3 takes the narrowed wording ruled for Chapter 3
+  (A-46): most survey respondents, not every participant (gate 4, A).
+
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.
 
