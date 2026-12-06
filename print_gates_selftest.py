@@ -222,9 +222,11 @@ CASES = [
      # TALLER THAN A PAGE, not merely breakable. Allowing the break is not
      # enough: the panel still fits wherever it lands, so it never splits and
      # the gate is right not to fire. The line height here makes the panel
-     # exceed the text block, so it cannot do anything but break.
+     # exceed the text block, so it cannot do anything but break. 92pt stopped
+     # doing that once Decision 91 moved the panel to the head of a page: it
+     # fitted, just. 160pt clears a full text block from any starting point.
      css(".theorem { break-inside: auto; } "
-         ".theorem p, .theorem li { line-height: 92pt; }"),
+         ".theorem p, .theorem li { line-height: 160pt; }"),
      "split across a page break"),
     (12, "figure captions run out of document order",
      figcaption_num(1, "Figure 1.9"), "out of document order"),
