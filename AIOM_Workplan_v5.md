@@ -847,6 +847,17 @@ Decisions 22 onward live here.
   3, A). (4) Chapter 2's P3 takes the narrowed wording ruled for Chapter 3
   (A-46): most survey respondents, not every participant (gate 4, A).
 
+- **Decision 91. RULED 2026-12-05.** Chapter 1's running prose is re-edited
+  for voice and repetition, on Dan's direction that the chapter read as stiff
+  and repetitive for a first chapter. The approved section 1.3 sample set the
+  register: concrete images, concede then turn, short resets, no talk about the
+  chapter. Opening case, 1.1 to 1.5, craft framing and summary rewritten;
+  restating paragraphs merged; every claim, figure, date and citation kept,
+  the ten citations byte-identical; theorem panel, definitions, dated boxes,
+  model inventory, key terms, questions and problems untouched. Dan approved
+  the typeset draft (gate A). Applied through `amend.py`. Pages 10 and 15 run
+  short before unsplittable dated boxes, accepted as DR3a is.
+
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.
 

@@ -758,7 +758,9 @@ def main():
          lambda: quiet(wb.gate_w1, print_html, bad))
 
     # A dropped paragraph, the shape a transform bug would take.
-    bad = re.sub(r"<p>The buyer understood.*?</p>", "", web_html, count=1, flags=re.S)
+    # Anchored to structure, not wording, so a prose amendment cannot break the
+    # control: the first paragraph after the section 1.1 head.
+    bad = re.sub(r'(id="sec-1-1".*?</h3>\s*)<p>.*?</p>', r"\1", web_html, count=1, flags=re.S)
     assert bad != web_html
     case("a body paragraph dropped",
          lambda: quiet(wb.gate_w1, print_html, bad))
@@ -813,11 +815,11 @@ def main():
     # control replaced the first occurrence of the chapter title, which lives in
     # <head>, and all four marks landed in a region the extractor skips. Four
     # controls reported green against a gate that had never seen them.
-    anchor = "The buyer understood the transaction"
+    anchor = "The buyer read the transaction"
     assert anchor in web_html
     for ch, label in (("\u2014", "em dash"), ("\u2013", "en dash"),
                       ('"', "straight quotation mark"), ("'", "straight apostrophe")):
-        bad = web_html.replace(anchor, f"The buyer{ch}understood the transaction", 1)
+        bad = web_html.replace(anchor, f"The buyer{ch}read the transaction", 1)
         assert bad != web_html
         case(f"{label} in the chapter text",
              lambda b=bad: quiet(wb.gate_w3, b))
