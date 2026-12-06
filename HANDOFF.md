@@ -12,6 +12,9 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
   `claude/decision-90-review-leftovers` (403 from the container).
+- **Session 2026-12-05, branch `claude/ch01-voice-reedit`:** Chapter 1 voice
+  re-edit (Decision 91), amended with every gate passing; pages 10 and 15 run
+  short before dated boxes (advisory). Delete the branch once merged.
 - Domain move done (Decision 89); Enforce HTTPS ticked by Dan 2026-12-05, http
   now redirects. Dan deleted the seven merged branches 2026-12-05.
 - Chapters 1 (Process v2), 2 (v3) and 3 (v4) LOCKED and PUBLISHED; each now
