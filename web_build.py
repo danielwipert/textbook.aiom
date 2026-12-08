@@ -395,6 +395,9 @@ FIGURE_TOKENS = {
     # keys so a figure still carrying them maps to the same token.
     "#EFE0E3": "paper", "#E5D7D9": "tint-def", "#F1E4E7": "tint-thm",
     "#E0D2D4": "tint-fig", "#CFC2C4": "hairline",
+    # Decision 95, lightened a tinge the same day: the values of record.
+    "#F2E6E9": "paper", "#E8DDDF": "tint-def", "#F4E9EC": "tint-thm",
+    "#E3D8DA": "tint-fig", "#D2C7C9": "hairline",
 }
 FIG_COLOUR_RE = re.compile(
     r'\b(fill|stroke|stop-color)="(#[0-9A-Fa-f]{3,8})"')

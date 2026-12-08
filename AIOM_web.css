@@ -200,7 +200,7 @@
    explicit toggle, and gate W13 fails the build if the two ever disagree. CSS
    has no way to declare it once. */
 :root {
-  --paper:     #EFE0E3;   /* Decision 95, mauve archive */
+  --paper:     #F2E6E9;   /* Decision 95, mauve archive */
   --navy:      #16314F;
   --amber:     #914519;   /* print #B4551F; darkened for AA on mauve */
   --amber-fig: #974014;   /* print #C0521A */
@@ -208,17 +208,17 @@
   --ink:       #2B2620;
   --folio:     #625A4E;   /* print #9B8F7C */
   --axis:      #645A4B;   /* print #6E6353 */
-  --tint-def:  #E5D7D9;
-  --tint-thm:  #F1E4E7;
-  --tint-fig:  #E0D2D4;
-  --hairline:  #CFC2C4;
-  --kt-head:   #CFC2C4;
+  --tint-def:  #E8DDDF;
+  --tint-thm:  #F4E9EC;
+  --tint-fig:  #E3D8DA;
+  --hairline:  #D2C7C9;
+  --kt-head:   #D2C7C9;
   /* The inverted band has its own tokens because in dark mode it cannot simply
      be "navy ground, paper text": that would render as a glaring light block on
      a dark page. It is a surface that is always a step away from the ground. */
   --invert-bg:    #16314F;
-  --invert-fg:    #EFE0E3;
-  --invert-muted: #E0D2D4;
+  --invert-fg:    #F2E6E9;
+  --invert-muted: #E3D8DA;
   /* The accent ON the inverted band is not --amber. In the light theme --amber
      is #914519, and dark amber on a navy ground measures 2.19:1, which gate W13
      caught the moment the gate itself was fixed. The band is dark in BOTH
