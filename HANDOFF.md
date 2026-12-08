@@ -13,6 +13,11 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   Plan approved 2026-12-08. Checklist generated; Stage 0 draft written
   (`AIOM_Ch04_draft.html`, 6,800 words), all mechanical checks run. S0-2
   ruled (Decision 93: C5 and Assessment 5 reworded). Stage 0 and G1 PASSED.
+  Prose standard v2.1 with Dan's style governance (Decision 94); Ch4 opener
+  and dated boxes rewritten to it. Paper changed to mauve archive #EFE0E3,
+  print and web (Decision 95); Ch1 to Ch3 figure fills amended via amend.py.
+  Web gates and both selftests PASS (115 and 23 controls). Merge to main to
+  publish the new paper.
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -129,6 +134,9 @@ Chapter 4 is in flight: add here, one line each, and fix only what blocks.
 
 ## Operational reminders
 
+- **Chromium for W6, W15, W16: `playwright install` is blocked (403).** Symlink
+  `/usr/bin/google-chrome` to `/opt/pw-browsers/chromium-system/chrome-linux/chrome`;
+  web_build's glob finds it.
 - **Remote branch deletion fails from the container (HTTP 403), every time.**
   Do not retry. Delete the local branch, give Dan the one-liner, then
   `git fetch --prune`.

@@ -1077,7 +1077,7 @@ def main():
 
     # A foreground pushed below the AA floor, which is what a well-meant
     # "let us lighten that grey" edit looks like.
-    bad = css.replace("  --folio:     #696154;", "  --folio:     #B7AEA0;", 1)
+    bad = css.replace("  --folio:     #625A4E;", "  --folio:     #B7AEA0;", 1)
     assert bad != css
     case("a light token dropped below the AA floor",
          lambda: quiet(wb.gate_w13, probe_css(bad, "w13-aa.css")))
