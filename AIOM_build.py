@@ -130,7 +130,7 @@ def qa(path, expected_footnotes=None, source_html=None):
     print("3. heads and folios ....... checked")
 
     boxes = [(i + 1, r) for i, p in enumerate(pdf.pages) for r in p.rects
-             if hexc(r.get("non_stroking_color")) == "#EDE3D0"
+             if hexc(r.get("non_stroking_color")) == "#E5D7D9"
              and (r["x1"] - r["x0"]) < 200]
     tops = [b for b in boxes if abs(b[1]["top"] - 61.2) < 0.5]
     if tops:
@@ -149,10 +149,10 @@ def qa(path, expected_footnotes=None, source_html=None):
         fails.append(f"unexpected faces: {extra}")
 
     kt = [(i + 1, r) for i, p in enumerate(pdf.pages) for r in p.rects
-          if hexc(r.get("non_stroking_color")) == "#EDE3D0"
+          if hexc(r.get("non_stroking_color")) == "#E5D7D9"
           and (r["x1"] - r["x0"]) >= 200]
     bands = [(i + 1, r) for i, p in enumerate(pdf.pages) for r in p.rects
-             if hexc(r.get("non_stroking_color")) == "#DCCFB4"]
+             if hexc(r.get("non_stroking_color")) == "#CFC2C4"]
     print(f"6. key terms .............. {len(kt)} entries, {len(bands)} header bands")
     if len(kt) != len(bands):
         fails.append(f"key terms: {len(kt)} fields but {len(bands)} bands, an entry lost its header")
@@ -265,7 +265,7 @@ def qa(path, expected_footnotes=None, source_html=None):
     # because it does not fit the space remaining on the page.
     BOTTOM_EDGE = 684 - 57.6          # 626.4pt, bottom of the text block
     panels = [(i + 1, r) for i, p in enumerate(pdf.pages) for r in p.rects
-              if hexc(r.get("non_stroking_color")) == "#F7EDE2"]
+              if hexc(r.get("non_stroking_color")) == "#F1E4E7"]
     amber = [(i + 1, r) for i, p in enumerate(pdf.pages) for r in p.rects
              if hexc(r.get("non_stroking_color")) == "#B4551F"]
     # WeasyPrint paints a border as a filled rect covering the whole border

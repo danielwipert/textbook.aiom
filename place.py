@@ -14,7 +14,7 @@ import contextlib, io, os, re, shutil, sys
 import pdfplumber
 from AIOM_build import build, qa, LAST_FAILS
 
-TINT = "#EDE3D0"
+TINT = "#E5D7D9"
 
 
 def hexc(c):

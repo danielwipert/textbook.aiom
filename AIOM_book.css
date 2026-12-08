@@ -57,7 +57,7 @@
 
 /* ---------- 2. DESIGN TOKENS ---------- */
 :root {
-  --paper:       #F4ECDD;
+  --paper:       #EFE0E3;  /* Decision 95, mauve archive; was #F4ECDD */
   --navy:        #16314F;
   --amber:       #B4551F;
   --amber-fig:   #C0521A;
@@ -65,11 +65,11 @@
   --ink:         #2B2620;
   --folio:       #9B8F7C;
   --axis:        #6E6353;
-  --tint-def:    #EDE3D0;
-  --tint-thm:    #F7EDE2;
-  --tint-fig:    #E7DECB;  /* figure fills only. see the rule below */
-  --hairline:    #DCCFB4;
-  --kt-head:     #DCCFB4;  /* key term header band, the hairline value as a field */
+  --tint-def:    #E5D7D9;
+  --tint-thm:    #F1E4E7;
+  --tint-fig:    #E0D2D4;  /* figure fills only. see the rule below */
+  --hairline:    #CFC2C4;
+  --kt-head:     #CFC2C4;  /* key term header band, the hairline value as a field */
 }
 
 /* FIGURE FILL RULE (Decision 37, 2026-07-28).

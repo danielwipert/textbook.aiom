@@ -880,6 +880,15 @@ Decisions 22 onward live here.
   Raised from Ch4's opening case, which ran five paragraphs of facts before its
   point. Re-run matrix: voice standard change, so review applies to unlocked
   chapters (Ch4, not yet reviewed); Ch1 to Ch3 change only by Dan's amendments.
+- **Decision 95. RULED 2026-12-08.** The paper changes from cream to "mauve
+  archive", #EFE0E3, in print and web (Dan chose option 5 of five, then gate A,
+  both editions). Print tints rescaled from the cream ratios: tint-def #E5D7D9,
+  tint-thm #F1E4E7, tint-fig #E0D2D4, hairline and kt-head #CFC2C4; print
+  amber, teal, ink, navy, folio and axis unchanged. Web derivatives darkened to
+  clear AA on every mauve surface: amber #914519, amber-fig #974014, teal
+  #0C6660, folio #625A4E, axis #645A4B. Dark mode unchanged. Gates that detect
+  apparatus by colour (AIOM_build.py, place.py) and web_build's figure map
+  updated in the same change. Locked chapters' figure fills amended via amend.py.
 
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.

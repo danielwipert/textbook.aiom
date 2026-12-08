@@ -391,6 +391,10 @@ FIGURE_TOKENS = {
     "#C0521A": "amber-fig", "#0E7A72": "teal", "#2B2620": "ink",
     "#9B8F7C": "folio", "#6E6353": "axis", "#EDE3D0": "tint-def",
     "#F7EDE2": "tint-thm", "#E7DECB": "tint-fig", "#DCCFB4": "hairline",
+    # Decision 95 (2026-12-08): the mauve paper. The cream values above stay as
+    # keys so a figure still carrying them maps to the same token.
+    "#EFE0E3": "paper", "#E5D7D9": "tint-def", "#F1E4E7": "tint-thm",
+    "#E0D2D4": "tint-fig", "#CFC2C4": "hairline",
 }
 FIG_COLOUR_RE = re.compile(
     r'\b(fill|stroke|stop-color)="(#[0-9A-Fa-f]{3,8})"')
