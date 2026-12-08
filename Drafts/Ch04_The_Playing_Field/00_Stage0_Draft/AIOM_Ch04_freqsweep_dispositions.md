@@ -1,34 +1,36 @@
 # Chapter 4 frequency sweep: dispositions (Decision 78)
 
-`freqsweep.py` on the Stage 0 draft, 2026-12-08: 23 sentences. Each is cited,
+`freqsweep.py` on the Stage 0 draft after the Decision 94 opener rewrite, 2026-12-08: 25 sentences. Each is cited,
 a formal conditional, cut, or kept as accurate qualification for Dan to rule.
 Four sentences were rewritten before this list was taken (below the table).
 
 | ID | Word | Disposition |
 |---|---|---|
-| F1 | always | Cited: Sottiaux's words, techcrunch-2026-pro-pause. |
-| F2 | never | Cited: the plan stayed at $200 across the sources in the opening case. |
-| F3 | never | Qualification, for Dan: "never automatic" is the theorem's own non-claim (THM-007 exclusions), not a frequency. |
-| F4 | many | Formal conditional ("If each request costs..."). Not a frequency. |
-| F5 | never | Cites Chapter 1's verified result (meter relocation). |
-| F6 | most | Cited: anthropic-2026-s1a ("primarily consumption-based"). |
-| F7 | minority | Modal "can", inside the model's logic. Not a frequency. |
-| F8 | minority | Modal "can". Not a frequency. |
-| F9 | few, most, rarely | Formal conditional inside the gym analogy ("If the gym prices..."). |
-| F10 | many | Not a frequency ("how many of them there are"). |
-| F11 | most | Cited by the dated box that follows (Cursor, Bain, Ramp). For Dan: an inline citation was tried and removed because two adjacent citations break print gate 8. |
-| F12 | most | Not a frequency ("most engaged users", Cursor's cohort). Cited. |
-| F13 | often | Cited: Bain's own word, kept as the source's qualification. |
-| F14 | many | Not a frequency (definition of a rate limit). |
-| F15 | most | Not a frequency ("loads its systems most"). |
-| F16 | most | Not a frequency (table cell, same phrase). |
-| F17 | common | Not a frequency ("a common unit"). |
-| F18 | most | Counts the table above it: four of five instruments in one case. |
-| F19 | generally | Not a frequency ("generally available", a product status). |
-| F20 | many | Not a frequency ("however many questions"). |
-| F21 | most | Inside the constructed model ("most subscribers" = the two light bands, 80%). |
-| F22 | most | Summary restates F11. Cited in the body. |
-| F23 | minority | Modal "can", restating the model. |
+| F1 | most | Cited: on September 10 the $200 plan was the most expensive (fortune-2026-pro-pause; the $500 plan arrived September 29). |
+| F2 | always | Cited: Sottiaux's words, techcrunch-2026-pro-pause. |
+| F3 | never | Cited: the price stayed at $200 across the opening case's sources. |
+| F4 | never | Cited, as F3; "nearly everything" is the list that follows it. |
+| F5 | never | Qualification, for Dan: "never automatic" is THM-007's own non-claim, not a frequency. |
+| F6 | many | Formal conditional ("If each request costs..."). |
+| F7 | never | Cites Chapter 1's verified result (meter relocation). |
+| F8 | most | Cited: anthropic-2026-s1a ("primarily consumption-based"). |
+| F9 | minority | Modal "can", inside the model's logic. |
+| F10 | minority | Modal "can". |
+| F11 | few, most, rarely | Formal conditional inside the gym analogy. |
+| F12 | many | Not a frequency. |
+| F13 | most | Cited by the dated box that follows. For Dan: an inline citation breaks print gate 8 when adjacent to another (HANDOFF tool defect). |
+| F14 | most | Cursor's cohort ("most engaged users"). Cited. |
+| F15 | often | Bain's own word, kept as the source's qualification. Cited. |
+| F16 | many | Not a frequency (definition of a rate limit). |
+| F17 | most | Not a frequency ("loads its systems most"). |
+| F18 | most | Not a frequency (table cell). |
+| F19 | common | Not a frequency ("a common unit"). |
+| F20 | most | Counts the table above it. |
+| F21 | generally | Not a frequency ("generally available"). |
+| F22 | many | Not a frequency ("however many questions"). |
+| F23 | most | Inside the constructed model (the two light bands, 80%). |
+| F24 | most | Summary restates F13. |
+| F25 | minority | Modal "can", restating the model. |
 
 **Rewritten before the list was taken:** "Providers seldom describe their own
 exposure in public" (cut: an unsourced frequency); "Conventional software never

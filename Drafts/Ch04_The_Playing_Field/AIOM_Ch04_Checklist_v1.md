@@ -50,6 +50,7 @@ Findings:
 
 - S1-1 to S1-4: sitting 1 gates (opener, no adoption order, outcome pricing box, LEM-013 remap). All A, Decision 92. Plan approved as a whole, 2026-12-08.
 - S0-1: draft written, 6,800 words; voicecheck mechanical and house style PASS; 15 print gates PASS; registry check PASS; freqsweep 23 items disposed in AIOM_Ch04_freqsweep_dispositions.md.
+- S0-3: opening case and the five dated-box leads rewritten to prose standard section 33 (Decision 94), sample approved by Dan; every fact and citation kept. Re-checked: voicecheck and house style PASS, 15 print gates PASS, sweep 25 items disposed. 7,072 words.
 - S0-2: competency C5 and Assessment 5 still say "predict" and "ranked", which Decision 92 ruling 2 withdrew. Ruled A: reworded, Decision 93.
 
 ---
