@@ -37,7 +37,7 @@ AIOM_Prose_Standard_v2.0.md bind from Stage 0 forward.
 
 Owner: Claude; Dan approves the plan (sitting 1)
 
-Status: [~]        Date cleared: 
+Status: [x]        Date cleared: 2026-12-08
 
 > v4 step 1 and 2. A one-page plan comes FIRST (Decision 77) and Dan approves it before a word is drafted, because a structural question is cheapest before the prose exists. Then Claude drafts against the fixed six-slot skeleton, with the craft standard binding from here, and clears the frequency sweep before anyone reads the draft (Decision 78). Sources verified live with an access date; no archival (Decision 48).
 
@@ -50,7 +50,7 @@ Findings:
 
 - S1-1 to S1-4: sitting 1 gates (opener, no adoption order, outcome pricing box, LEM-013 remap). All A, Decision 92. Plan approved as a whole, 2026-12-08.
 - S0-1: draft written, 6,800 words; voicecheck mechanical and house style PASS; 15 print gates PASS; registry check PASS; freqsweep 23 items disposed in AIOM_Ch04_freqsweep_dispositions.md.
-- S0-2: competency C5 and Assessment 5 still say "predict" and "ranked", which Decision 92 ruling 2 withdrew. Open for Dan.
+- S0-2: competency C5 and Assessment 5 still say "predict" and "ranked", which Decision 92 ruling 2 withdrew. Ruled A: reworded, Decision 93.
 
 ---
 
@@ -58,23 +58,25 @@ Findings:
 
 Owner: Claude
 
-Status: [ ]        Date cleared: 
+Status: [x]        Date cleared: 2026-12-08
 
 > Mechanical. Runs before Dan sees the chapter, so no reading time is spent on a draft with a defect a script could find.
 
-- [ ] All six slots present, in order, correctly headed
-- [ ] Opening case carries a provenance line under its title
-- [ ] Every exit competency assigned to this chapter is addressed
-- [ ] Every registry ID cited resolves in AIOM_Registry_Manifest.json AND is certified (Decision 72): run registry.py --check
-- [ ] Tier rules hold: one theorem callout, lemmas by ID, propositions by ID
-- [ ] Every empirical claim carries a citation; every source carries an access date (Decision 48, no archival)
-- [ ] Every Slot 5 key term appears defined in the body
-- [ ] Zero em dashes
-- [ ] Word count inside the chapter target band
-- [ ] Gloss-less lemmas carry a book-authored gloss, marked as such
-- [ ] voicecheck.py mechanical bans clean before anyone reads the draft
+- [x] All six slots present, in order, correctly headed
+- [x] Opening case carries a provenance line under its title
+- [x] Every exit competency assigned to this chapter is addressed
+- [x] Every registry ID cited resolves in AIOM_Registry_Manifest.json AND is certified (Decision 72): run registry.py --check
+- [x] Tier rules hold: one theorem callout, lemmas by ID, propositions by ID
+- [x] Every empirical claim carries a citation; every source carries an access date (Decision 48, no archival)
+- [x] Every Slot 5 key term appears defined in the body
+- [x] Zero em dashes
+- [x] Word count inside the chapter target band
+- [x] Gloss-less lemmas carry a book-authored gloss, marked as such
+- [x] voicecheck.py mechanical bans clean before anyone reads the draft
 
 Findings:
+
+- G1-1: six slots in order; provenance present; C5 addressed per Decision 93; registry.py --check PASS (5 IDs, all certified, panel name exact); one theorem panel, lemmas and propositions by ID; 23 cited keys, each with an access date; all six key terms defined in the body; 0 dashes; 6,800 words (band 6,000 to 7,500); LEM-008 and LEM-012 glossed in prose; voicecheck mechanical PASS. Panel statement read against dag.aiom 9d7ee50 by hand: logic unchanged, scope moved first per rule 6.
 
 ---
 

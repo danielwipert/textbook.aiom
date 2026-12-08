@@ -867,6 +867,11 @@ Decisions 22 onward live here.
   dated box after the five mechanisms, marked in the prose as beyond THM-007's
   list. (4) LEM-013 leaves Chapter 4 for Chapter 5 or 7, chosen at that
   chapter's plan. Plan: `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_Plan.md`.
+- **Decision 93. RULED 2026-12-08.** Competency C5 and Assessment 5 are reworded
+  to match Decision 92: no prediction and no ranking. C5 now asks which
+  mechanisms the provider's conditions make available; Assessment 5 asks for
+  the mechanisms the loss makes available, each tied to its THM-007 condition.
+  The Consolidated Spec's three matching lines changed with them. Ch4 finding S0-2.
 
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.

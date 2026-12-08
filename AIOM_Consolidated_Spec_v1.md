@@ -670,7 +670,7 @@ Purpose: what is true, before what to do. Fully worked examples throughout.
 **Big idea:** providers carry variable cost against often-fixed revenue; the resolution mechanisms (meters, tiers, limits, priority pricing) are economically derivable, not vendor pathologies.
 **Competency:** C5.
 **Anchor theorem:** THM-007 [REGISTRY PULL].
-**Prepares assessment:** 5 (stylized provider model with predicted mechanisms and one mapped documented episode).
+**Prepares assessment:** 5 (stylized provider model with the mechanisms its conditions make available and one mapped documented episode; Decision 93).
 
 #### Slot 1: Opening case
 Case 4.1, OpenAI's Pro subscription losses (January 2025). Sam Altman states publicly that OpenAI is losing money on the $200/month Pro plan because "people use it much more than we expected," and adds "I personally chose the price and thought we would make some money." The strongest possible opener for this chapter: the CEO of the industry's flagship provider conceding, in the first person, that the flat rate his own team set collided with the resource reality underneath. From that admission the chapter derives, rather than asserts, the mechanism menu that would rationally follow.
@@ -695,7 +695,7 @@ Case 4.1, OpenAI's Pro subscription losses (January 2025). Sam Altman states pub
 The stylized provider model. Procedure: given per-event cost c, subscription price p, and a consumption distribution F(x), (1) compute the break-even consumption x* = p/c; (2) compute the fraction of subscribers with x > x* (the unprofitable set); (3) compute the expected profit per subscriber and the expected total profit per 10,000 subscribers; (4) predict, from the shape of the loss, which mechanisms rational management adopts first; (5) map one dated real episode onto the prediction. Fully worked on a generic stylized distribution (per Decision 5: Part II is kept fully independent of the still-unbuilt Northmoor; the dataset's first appearance stays at the top of Part III with the construction note, and the Northmoor numerical build session retains its degrees of freedom).
 
 #### Slot 4: Chapter summary
-The provider's problem stated; the usage distribution problem quantified; the mechanism menu derived (not asserted) in order of adoption; each mechanism grounded in a dated real episode; the buyer implications named as later-chapter seeds.
+The provider's problem stated; the usage distribution problem quantified; the mechanism menu derived from THM-007's conditions, with no order of adoption (Decision 92); each mechanism grounded in a dated real episode; the buyer implications named as later-chapter seeds.
 
 #### Slot 5: Key terms
 Fixed revenue against variable cost; usage distribution; unprofitable subscriber; break-even consumption; meter, tier, limit; priority pricing; outcome pricing; mechanism menu.
@@ -1478,7 +1478,7 @@ The seventeen named craft artifacts the book contributes. Each is defined by (a)
 
 3. **The registry trace procedure** (C4; Ch3 home). Read a formal claim by tracing it through its dependencies; state what it does and does not establish; state what would falsify it.
 
-4. **The stylized provider model** (C5; Ch4 home). Compute break-even consumption, unprofitable subscriber fraction, and expected loss per 10,000 subscribers under skewed usage; predict rational mechanisms in order of adoption.
+4. **The stylized provider model** (C5; Ch4 home). Compute break-even consumption, unprofitable subscriber fraction, and expected loss per 10,000 subscribers under skewed usage; identify the mechanisms the conditions make available, each tied to its condition (Decision 93).
 
 5. **The TCO ledger** (C9; Ch5 home; recurring). Populate six cost categories against access price for a deployment; mark first-year vs steady-state; compute the ledger multiple over access price. Reused in Ch7 (sourcing at volume) and Ch12 (fully loaded cost for the netting).
 
