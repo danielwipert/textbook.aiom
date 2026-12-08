@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>AI Operations Management, Chapter 4</title>
+<link rel="stylesheet" href="AIOM_book.css">
+</head>
+<body>
+
+<p class="part-label">Part II · The Science</p>
+<h1 class="chapter-title">The Playing Field</h1>
+
+<p class="slot-label">Opening case</p>
+<h2 class="case-title">Ninety days of the two-hundred-dollar plan</h2>
+<p class="provenance">Dated: September to December 2026. Assembled from OpenAI’s release notes and help pages and from contemporaneous reporting, read December 2026.</p>
+
+<p>On September 3, 2026, <span class="nb">OpenAI</span> released a new model called Astra.<cite src="techcrunch-2026-pro-pause"><span class="ckey">[techcrunch-2026-pro-pause]</span> Astra’s launch date.</cite> Within a week, demand for it was straining the company’s systems. On September 9, the <span class="nb">OpenAI</span> product executive <span class="nb">Thibault Sottiaux</span> wrote that “Demand for Astra is really unprecedented.” He warned that the company “might have to pause new Pro subscriptions for a bit if this continues.”<cite src="techcrunch-2026-pro-pause"><span class="ckey">[techcrunch-2026-pro-pause]</span> Both quotations, from his post the day before the pause.</cite> The next day it did. <span class="nb">OpenAI</span> stopped selling new subscriptions to its two-hundred-dollar Pro plan, which offered twenty times the usage of the twenty-dollar Plus plan.<cite src="fortune-2026-pro-pause"><span class="ckey">[fortune-2026-pro-pause]</span> The pause, and the plan’s usage relative to Plus.</cite> The company’s explanation was that this plan put the most strain on its systems.<cite src="techcrunch-2026-pro-pause"><span class="ckey">[techcrunch-2026-pro-pause]</span> The stated reason, as reported.</cite></p>
+
+<p>The pause was narrow by design. Existing subscribers kept their plans, and the cheaper plans and the developer API stayed on sale. “Priority will always be to keep excellent service for existing users,” Sottiaux wrote. “We wanted to take the smallest step that allows us to continue giving the broadest access possible.”<cite src="techcrunch-2026-pro-pause"><span class="ckey">[techcrunch-2026-pro-pause]</span> Both quotations, and the plans that remained available.</cite></p>
+
+<p>On September 29, the plan returned at the same price with less inside it.<cite src="openai-2026-release-notes"><span class="ckey">[openai-2026-release-notes]</span> The company’s own entry for September 29.</cite> From October 30, the usage it included for the company’s agent tools, ChatGPT Work and Codex, would fall from twenty times the Plus allowance to ten times. The weekly allowance of messages to the most capable chat model fell from 200 to 100. On the same day, <span class="nb">OpenAI</span> introduced a five-hundred-dollar plan with the highest included usage of any of its subscriptions. It was the only Pro plan that offered Ultrafast, a faster service tier for Astra.<cite src="newstack-2026-pro-halved"><span class="ckey">[newstack-2026-pro-halved]</span> The reduction, its effective date, the chat allowance and the new plan.</cite> Existing subscribers kept their old limits through October 29 and were promised a one-time credit. Sottiaux argued that developers would “still get more work done than if you were on the Pro $200 subscription one month ago.”<cite src="newstack-2026-pro-halved"><span class="ckey">[newstack-2026-pro-halved]</span> The transition terms and the quotation.</cite></p>
+
+<p>Subscribers did not accept the argument. On October 29, one day before the reduction was due, <span class="nb">OpenAI</span> cancelled it. The company doubled the agent allowance on its one-hundred-dollar and five-hundred-dollar plans and restored the two-hundred-dollar plan to its earlier level.<cite src="openai-2026-release-notes"><span class="ckey">[openai-2026-release-notes]</span> The company’s own entry for October 29.</cite> Sottiaux wrote that the company had heard its subscribers’ feedback and would not reduce the plan’s limits.<cite src="newstack-2026-shared-limits"><span class="ckey">[newstack-2026-shared-limits]</span> The quotation, as reproduced.</cite></p>
+
+<p>The retreat did not end the adjustment. <span class="nb">OpenAI</span>’s help pages announced that from December, Plus, Pro and Business subscribers would draw on a single allowance shared across ChatGPT and Codex.<cite src="openai-2026-usage-limits-help"><span class="ckey">[openai-2026-usage-limits-help]</span> The company’s help article on the December change.</cite> The allowance would be counted in tokens, with more demanding models and more complex tasks consuming a greater share of it. Quick conversations with the fastest model would not count. The company did not say how large the new allowance would be.<cite src="newstack-2026-shared-limits"><span class="ckey">[newstack-2026-shared-limits]</span> The plans covered, the token count, the exemption and the undisclosed size.</cite></p>
+
+<p>Across the ninety days, the price of the plan never moved. Everything around the price did: who could buy the plan, how much it included, which faster service sat beside it, and the unit in which use was counted. Chapter 1 met the same plan in January 2025, when <span class="nb">OpenAI</span>’s chief executive said the company was losing money on it because subscribers used it more than the price had assumed.<cite src="altman-2025-pro"><span class="ckey">[altman-2025-pro]</span> The loss and its stated cause.</cite> Twenty months later the provider was still fitting the plan to the demand for it. The episode contains every instrument this chapter examines. It also contains a provider withdrawing one of those instruments under pressure from its customers. Both halves need explaining: why the instruments appear, and why their appearance is never automatic.</p>
+
+<h3 class="section"><span class="num">4.1</span>The provider’s problem</h3>
+
+<p>A provider of AI spends money every time a customer uses its service. Each request runs on processors the provider has bought or rented, draws electricity, occupies memory and moves data across a network. Chapter 1 called each such use a consumption event and examined it from the buyer’s seat. The same event looks different from the provider’s side. For the buyer, it is a piece of work completed. For the provider, it is a cost incurred.</p>
+
+<p>Conventional software did not force this distinction, because once a software company has written its product, serving one more user costs it very little. A spreadsheet program does not become more expensive to supply because its owner opens it ten times a day instead of once. That near-zero cost of additional use is what made the flat subscription a natural price for software. The seller could charge for access and ignore how much access was used, because use cost the seller almost nothing.</p>
+
+<p>AI breaks that arrangement. If each request costs the provider about the same to serve, a subscriber who sends ten times as many requests imposes ten times the cost. A subscriber who runs a long task imposes the cost of every step in it. Under a flat subscription, the provider fixes its revenue when the customer signs. The provider’s cost is then set by what the customer does afterward, which the provider does not control. What looks from the buyer’s seat like a purchase looks from the provider’s seat like an open obligation of unknown size.</p>
+
+<p>The registry states the condition in its own terms. A fixed buyer price can hide variable underlying service cost (PROP-014). The hiding runs in both directions. The buyer sees a fixed charge and reasonably concludes that use is free at the margin. The provider sees the same charge and knows that use is not free at all. Chapter 1’s meter relocation described the buyer’s half of this picture: the meter never disappears, it moves to the provider’s side of the contract. This chapter describes what the provider does with the meter it holds.</p>
+
+<p>A second constraint sits beside cost. A provider can serve only as much demand as its computing capacity allows at any moment. Where capacity is bought in large blocks and in advance, it cannot be expanded overnight when a popular model launches. When demand exceeds capacity, not every request can be served at once (PROP-132). The opening case shows the consequence. <span class="nb">OpenAI</span>’s stated reason for pausing sales was not the plan’s price. It was the strain the plan’s users placed on a capacity the company could not enlarge quickly enough.</p>
+
+<p>The resulting position has a name. <b>Provider cost exposure</b> is the extent to which a provider bears costs that rise and fall with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed. A provider selling metered access at a price above its serving cost carries little exposure: each unit of use brings in more than it costs. A provider selling flat subscriptions carries a great deal, because its revenue stays still while its cost moves.</p>
+
+<aside class="definition">
+<p class="lab">Definition</p>
+<p class="term">Provider cost exposure</p>
+<p>The extent to which a provider bears costs that vary with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed.</p>
+</aside>
+
+<p>Ongoing exposure of this kind creates pressure to do something about it. The registry’s lemma LEM-008 states the result: a provider carrying ongoing cost to deliver a service is under pressure to recover, reduce, manage, or offset that cost. The lemma is careful about what it does not say. It does not say the provider is losing money, that it will act, or that it will act in any particular way. Pressure is a reason to act, not a decision. That distinction becomes important when the chapter turns to the instruments providers use and to the occasions when they decline to use them.</p>
+
+<div class="dated">
+<p class="date">Dated: November 2026</p>
+<p><span class="nb">Anthropic</span>’s registration statement for its initial public offering described the company’s exposure in its own words, because securities law required the company to set out its risks. The amended statement, filed in November 2026, describes most of the company’s revenue as consumption-based and “metered in tokens.” It reports that “demand for compute has historically exceeded available capacity.” It warns that agentic products involve “sustained inference sessions that consume significantly more compute per user interaction than single-turn API” requests, so that compute costs “could increase disproportionately relative to the associated revenue.” It also states plainly: “We have also changed, and may in the future change, usage limits, rate limits, or model and product capabilities.”<cite src="anthropic-2026-s1a"><span class="ckey">[anthropic-2026-s1a]</span> Each quotation, from the prospectus summary and the risk factors.</cite></p>
+<p>The same filing reported revenue of about $17 billion for the third quarter of 2026. Operating expenses rose from $10.6 billion in the second quarter to $17.5 billion in the third, and the company moved from an operating profit of $974 million to an operating loss of $567 million.<cite src="fortune-2026-anthropic-q3"><span class="ckey">[fortune-2026-anthropic-q3]</span> Quarterly revenue, operating expenses and operating result, as reported from the amended filing.</cite></p>
+</div>
+
+<p>The filing matters less for its figures than for its sentences. A provider has told its prospective investors, in a document it is legally responsible for, three things. Its costs move with how its customers use the product. Its capacity has run short. It has changed its limits before and may do so again. Every element of the provider’s problem appears there in the provider’s own words. Agentic work sharpens the problem further. A person typing questions consumes capacity at the speed of a person. An agent working through a task consumes it at the speed of a machine, and a flat price does not change when the work does.</p>
+
+<h3 class="section"><span class="num">4.2</span>The usage distribution problem</h3>
+
+<p>A flat price is set against expected use, and expected use is an average. Averages hide the problem. A provider can be profitable on the average subscriber and still lose money on a minority of subscribers whose use dwarfs everyone else’s. When that minority uses more, the whole plan can turn unprofitable without the average subscriber changing anything.</p>
+
+<p>A gym membership shows the structure. A gym charges every member the same monthly fee. Its costs rise with visits: more members on the floor mean more staff, more equipment wear and more space. If the gym prices the membership on the assumption that most members will visit rarely, those members pay for the few who come every day. The arrangement works because even the most devoted member is limited by the hours in a day and the stamina of a body.</p>
+
+<p>The same logic applies to an AI subscription, up to the point where the analogy stops. An AI subscriber is not limited by stamina. A person can start an agent before leaving the office and let it work all night. A person can run several agents at once. The heaviest subscriber’s use has no natural ceiling, and the provider’s cost follows that use wherever it goes. The question that matters to the provider is therefore not what the average subscriber does. It is what the heaviest subscribers do, and how many of them there are.</p>
+
+<p>Figure 4.1 draws the problem. Each bar shows the monthly cost of serving one subscriber in a band of the subscriber base, from the lightest users to the heaviest. The horizontal line is the subscription price, the same for every band. Every band whose bar stays below the line earns the provider a margin. Every band whose bar rises above it costs the provider money. The heaviest band does not fit on the page.</p>
+
+<p>Two quantities turn the picture into numbers. The first is <b>break-even consumption</b>: the amount of use at which the cost of serving a subscriber equals the subscription price. If the price is <i>p</i> and each unit of use costs the provider <i>c</i>, break-even consumption is <i>p</i>&#8202;/&#8202;<i>c</i>. A subscriber who uses less earns the provider a margin. A subscriber who uses more costs it money. The second quantity is the <b>unprofitable subscriber fraction</b>: the share of subscribers whose use exceeds break-even consumption. It tells the provider how much of its subscriber base it is serving at a loss.</p>
+
+<figure>
+<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg">
+<g font-family="Plex" font-size="6" fill="#6E6353" letter-spacing="1.1">
+<text x="0" y="9">MONTHLY COST TO SERVE ONE SUBSCRIBER</text>
+</g>
+<g stroke="#6E6353" stroke-width="0.7" fill="none">
+<path d="M40 140 L352 140"/>
+<path d="M40 22 L40 140"/>
+</g>
+<g font-family="Plex" font-size="6" fill="#6E6353" text-anchor="end">
+<text x="36" y="142.0">$0</text>
+<text x="36" y="115.0">$30</text>
+<text x="36" y="88.0">$60</text>
+<text x="36" y="61.0">$90</text>
+<text x="36" y="34.0">$120</text>
+</g>
+<rect x="52" y="136.4" width="44" height="3.6" fill="#E7DECB"/>
+<rect x="110" y="126.5" width="44" height="13.5" fill="#E7DECB"/>
+<rect x="168" y="104.0" width="44" height="36.0" fill="#C0521A" fill-opacity="0.55"/>
+<rect x="226" y="32.0" width="44" height="108.0" fill="#C0521A" fill-opacity="0.75"/>
+<rect x="284" y="22" width="44" height="118" fill="#C0521A"/>
+<g stroke="#FFFFFF" stroke-width="2.2">
+<path d="M282 46 L330 40"/>
+<path d="M282 52 L330 46"/>
+</g>
+<g stroke="#2B2620" stroke-width="0.9" stroke-dasharray="4 2" fill="none">
+<path d="M40 113.0 L352 113.0"/>
+</g>
+<text x="44" y="109.0" font-family="Plex" font-size="6.6" fill="#2B2620">price $30</text>
+<g font-family="Plex" font-size="6.6" fill="#2B2620" text-anchor="middle">
+<text x="74" y="132.4">$4</text>
+<text x="132" y="122.5">$15</text>
+<text x="190" y="100.0">$40</text>
+<text x="248" y="28.0">$120</text>
+<text x="306" y="18">$500</text>
+</g>
+<g font-family="Plex" font-size="6" fill="#6E6353" text-anchor="middle">
+<text x="74" y="150">lightest</text>
+<text x="74" y="158">50%</text>
+<text x="132" y="150">moderate</text>
+<text x="132" y="158">30%</text>
+<text x="190" y="150">heavy</text>
+<text x="190" y="158">15%</text>
+<text x="248" y="150">very heavy</text>
+<text x="248" y="158">4%</text>
+<text x="306" y="150">heaviest</text>
+<text x="306" y="158">1%</text>
+</g>
+</svg>
+<figcaption><span class="fignum">Figure 4.1</span>Skewed usage under a flat price. The bars show the monthly cost of serving one subscriber in each band of a stylized subscriber base, with each band’s share of subscribers beneath it. The price is the same for every band. The two lightest bands earn a margin, the three heaviest lose money, and the heaviest band’s bar is broken because it is too tall to draw to scale. Constructed for illustration; the same figures are worked in the craft section.</figcaption>
+</figure>
+
+<p>A small example shows how the two quantities interact with the average. Suppose a subscription costs $30 a month, and each unit of use costs the provider ten cents to serve. Break-even consumption is 300 units. Suppose nine subscribers in ten use 100 units a month, costing $10 each to serve. The tenth uses 1,200 units, costing $120. The average cost of serving a subscriber is $21, so the provider earns $9 a subscriber on average. One subscriber in ten is unprofitable, and that subscriber alone loses the provider $90 a month.</p>
+
+<p>Now suppose the heaviest subscribers adopt a tool that lets them run work in the background, and their use doubles to 2,400 units. Nothing changes for the other nine. The average cost of serving a subscriber rises to $33, and the plan that earned $9 a subscriber now loses $3. The unprofitable subscriber fraction is still one in ten. The size of that tenth’s consumption is what changed. A provider watching only its average subscriber would see a slow drift. A provider watching the distribution would see the cause.</p>
+
+<p>The example is constructed. The shape it assumes is not. Real usage data from the buyer side and the provider side shows the same pattern: a small share of users accounts for most of the consumption.</p>
+
+<div class="dated">
+<p class="date">Dated: June to December 2026</p>
+<p>In September 2026, <span class="nb">Cursor</span>, which sells a subscription coding tool, published its own usage data. Over the preceding 28 days, the top 10 percent of its users had consumed 64 percent of all tokens. Among its most engaged users, 86.6 percent had opened a new agent session while another was still running.<cite src="cursor-2026-asymmetry"><span class="ckey">[cursor-2026-asymmetry]</span> The token share, the period and the concurrent-agent figure.</cite> In June 2026, <span class="nb">Bain &amp; Company</span> reported early data suggesting that the top 5 percent of users in each company “often consume more tokens than the other 95% combined.”<cite src="bain-2026-token-economics"><span class="ckey">[bain-2026-token-economics]</span> The quotation and its framing as early data.</cite> Ramp, which processes payments to AI vendors for businesses, reported AI spending per employee for October 2026. The median business spent $16.22 per employee per month. The top 10 percent of businesses began at $361, and the top 1 percent began at $4,467. Ramp did not publish its sample size.<cite src="ramp-2026-token-cost"><span class="ckey">[ramp-2026-token-cost]</span> The three figures, their month and the data source.</cite></p>
+</div>
+
+<p>These figures measure different populations, and none of them is a provider’s whole subscriber base. Together they show a consistent shape. Use is concentrated, and the heaviest users in the one provider’s data are running several agents at once. For a provider selling a flat price, that shape is the whole problem. The mean subscriber can be comfortably profitable while the top of the distribution consumes the pool. The provider’s exposure is decided by its heaviest subscribers.</p>
+
+<h3 class="section"><span class="num">4.3</span>What the economics supports</h3>
+
+<p>A provider facing this problem has a short list of responses. It can count use and charge for it. It can offer different plans for different levels of use. It can cap use. It can decide whose requests are served first when not all can be. Each response is available only when certain conditions hold, and the registry states those conditions exactly.</p>
+
+<div class="theorem">
+<p class="lab">Theorem 3 · THM-007</p>
+<p class="stmt">Provider Cost Exposure Supports Metered or Constrained Access Design</p>
+<p class="cond">Within the relevant service boundary, if:</p>
+<ol class="ante">
+<li><span class="mk">(i)</span>a provider incurs ongoing cost exposure in delivering an AI service;</li>
+<li><span class="mk">(ii)</span>cost-recovery pressure may exist;</li>
+<li><span class="mk">(iii)</span>usage or access can be measured or differentiated; and</li>
+<li><span class="mk">(iv)</span>finite capacity requires allocation under excess demand;</li>
+</ol>
+<p class="conseq">then metered pricing, differentiated access, limits, priority systems, or allocation mechanisms are economically supported mechanisms for recovering, managing, or allocating provider exposure.</p>
+</div>
+
+<p>Each condition has a plain business meaning. The first says that serving customers keeps costing the provider money, period after period, rather than once at the start. The second says that this cost creates a reason to recover it, the pressure LEM-008 describes. The third says that the provider can tell how much each customer uses, or can tell one kind of customer or request from another. The fourth says that the provider’s capacity can run short, so that someone must decide who is served when demand exceeds it.</p>
+
+<p>The consequence lists five instruments. Each one rests on particular conditions, and reading the theorem that way shows why each instrument exists. The order below follows the conditions, not any sequence in which providers adopt the instruments.</p>
+
+<p>Metered pricing depends on measurement. A provider that can count each customer’s use can convert that count into a charge, or into an allowance that the charge covers. <b>Metered pricing</b>, in the registry’s definition, records measured units of use and converts them into charges according to stated rates or rules. Measurement also underlies every other instrument. A provider cannot cap what it cannot count, and it cannot sell a heavier plan to customers it cannot tell apart from lighter ones.</p>
+
+<p>Differentiated access depends on the provider’s ability to tell customers apart. A provider that knows its users fall into bands of consumption can offer a plan for each band and price each plan to the band’s cost. The subscriber who uses ten times as much can be offered a plan that costs more, rather than being carried by everyone else. The registry’s lemma LEM-012 states the general result: where costs must be recovered and usage can be measured or told apart, pricing mechanisms are available to recover, manage, or allocate that exposure.</p>
+
+<p>Limits depend on pressure and measurement together. A limit stops a subscriber’s use from running past a set point, which caps the provider’s cost for that subscriber. The registry distinguishes two forms. A rate limit constrains how many requests can be made within a period, such as five hours. A usage cap constrains the total amount of use within a period, such as a week. Both convert an open obligation into a bounded one.</p>
+
+<p>Priority systems and allocation mechanisms depend on finite capacity. When a provider cannot serve every request at once, someone decides which requests go first. A provider can make that decision by rule, by price or by plan. It can sell faster and more reliable service as a separate product. It can give one plan precedence over another at busy times. In the extreme, it can stop admitting new customers to the plan that loads its systems most, as the opening case shows.</p>
+
+<p>The theorem’s boundaries matter as much as its content. It says that these instruments are economically supported, meaning that the provider has an economic reason to use them. It does not say that any provider will use them, or that it should. It does not rank them, or claim that one comes before another. It does not claim that the instruments are fair, efficient or profitable, or that customers accept them. A provider weighing a limit also weighs the subscribers it might lose, the competitor who has not imposed one, and the reputation it will carry afterward. The opening case’s October reversal is that weighing made visible. The economics supported the reduction. The provider’s customers and its competitive position supported withdrawing it, and the provider withdrew it.</p>
+
+<p>The theorem therefore explains rather than predicts. It tells a reader why meters, plans, caps and queues keep appearing around AI services, and why they are not the invention of a greedy or careless vendor. It does not tell a reader which instrument a given provider will use next month. That restraint is what makes the result reliable. A theorem that predicted provider behavior would be refuted by the first provider that chose differently. A theorem that states when an instrument has an economic basis survives every such choice.</p>
+
+<h3 class="section"><span class="num">4.4</span>The instruments in the market</h3>
+
+<p>Each instrument the theorem names can be found in the market in a recognizable form. The opening case alone contains four of the five. Table 4.1 places each event from the case against the instrument it represents and the condition that made the instrument available.</p>
+
+<table class="inv">
+<thead><tr><th>Event in the opening case</th><th>Instrument</th><th>Condition that makes it available</th></tr></thead>
+<tbody>
+<tr><td>New sign-ups to the plan that loaded the systems most were paused</td><td>Allocation</td><td>(iv) Capacity ran short of demand</td></tr>
+<tr><td>Three plans at three prices, each with a different allowance</td><td>Differentiated access</td><td>(iii) Customers can be told apart by consumption</td></tr>
+<tr><td>A faster service tier sold only with the most expensive plan</td><td>Priority system</td><td>(iv) Capacity is finite, so speed is scarce</td></tr>
+<tr><td>The allowance in the middle plan was cut, then restored</td><td>Limit</td><td>(i) and (ii) Ongoing cost and the pressure to recover it</td></tr>
+<tr><td>One allowance counted in tokens across two products</td><td>Metered pricing</td><td>(iii) Use can be measured in a common unit</td></tr>
+</tbody>
+</table>
+
+<p>Chapter 1 named four instruments a provider can use when consumption exceeds the assumption built into a flat price. It can raise the subscription price, charge for usage above an allowance, redefine the allowance in tokens or credits, or cap consumption outright. Each belongs to one of the theorem’s categories. A higher price on a heavier plan is differentiated access. A charge above an allowance and an allowance redefined in tokens are both forms of metered pricing. An outright cap is a limit. The table shows that a single provider used most of them within one quarter.</p>
+
+<p>Of the five instruments, metered pricing is the one that moves the variation in cost onto the buyer. Under a flat price, the buyer’s cost is known in advance and the provider carries the variation. Under metered pricing, the variation moves to the buyer. A provider can apply the instrument not only to individual subscribers but to whole companies, by pricing a seat for access and charging separately for everything the seat consumes.</p>
+
+<div class="dated">
+<p class="date">Dated: December 2026</p>
+<p>In December 2026, <span class="nb">Anthropic</span>’s pricing page described its Enterprise plan as “Seat price + usage at API rates.” Each seat cost twenty dollars a month, billed annually, with a minimum of twenty seats, and the page noted that “Usage cost scales with model and task.”<cite src="anthropic-2026-pricing"><span class="ckey">[anthropic-2026-pricing]</span> The plan description, seat price, minimum and both quotations.</cite> The seat buys access. Everything done with the access is metered separately at the same rates the company charges developers.</p>
+</div>
+
+<p>Priority systems take a different form for developers than for subscribers. A developer sending requests through an API can choose, request by request, how quickly the provider should serve each one. Slower service costs less, because the provider can run it when capacity is idle. Faster and more reliable service costs more, because it takes precedence over other work. The menu turns the provider’s capacity problem into a set of prices, and it hands the buyer a decision about which work is worth paying to hurry.</p>
+
+<div class="dated">
+<p class="date">Dated: December 2026</p>
+<p>In December 2026, <span class="nb">OpenAI</span>’s API pricing documentation listed Standard, Batch, Flex, Fast and Ultrafast processing. Fast mode, renamed from Priority processing on July 30, 2026, was invoked request by request through a parameter named service_tier and billed “at a premium relative to Standard processing rates.” Its rate limits were shared with the other tiers.<cite src="openai-2026-fast-mode"><span class="ckey">[openai-2026-fast-mode]</span> The description, the invocation, the premium, the rename and the shared limits.</cite> The same documentation described Flex as winding down and listed a discount for background requests that could wait two or eight hours.<cite src="openai-2026-api-pricing-docs"><span class="ckey">[openai-2026-api-pricing-docs]</span> The tiers listed, Flex’s status and the background discount.</cite> <span class="nb">Google</span>’s Gemini API pricing page listed Standard, Batch, Flex and Priority processing for its paid models and described Batch as a “50% cost reduction.”<cite src="google-2026-gemini-pricing"><span class="ckey">[google-2026-gemini-pricing]</span> The four processing modes and the Batch description.</cite></p>
+</div>
+
+<p>The market has also moved beyond the theorem’s list. THM-007 names five instruments, and every one of them leaves the provider charging for use or for access. A sixth arrangement inverts that relationship. Under <b>outcome pricing</b>, the provider charges for a result, such as a resolved customer inquiry, and absorbs the cost of whatever use the result required. The provider takes on the variable cost that the other instruments push toward the buyer. In exchange, the provider defines the unit that is billed.</p>
+
+<div class="dated">
+<p class="date">Dated: June to July 2026</p>
+<p>In June 2026, <span class="nb">Salesforce</span> announced a customer-service agent priced at $2 per successful resolution, generally available from July. A company executive told <span class="nb">CIO.com</span> that <span class="nb">Salesforce</span> would count a resolution as successful when the customer’s question did not need to be escalated to a human. Activity within a ten-minute window on a call counted as a single resolution, however many questions the agent answered, and customers bought resolutions in prepaid packs of at least 1,000.<cite src="cio-2026-help-agent"><span class="ckey">[cio-2026-help-agent]</span> The price, the definition, the window, the minimum and the availability.</cite></p>
+</div>
+
+<p>Outcome pricing removes the buyer’s exposure to consumption and replaces it with exposure to a definition. If the provider’s definition of a resolution matches the buyer’s, the arrangement aligns their interests. If the definitions differ, the buyer pays for outcomes it would not have counted, or fails to pay for outcomes it values. THM-007 makes no claim about this arrangement. The chapter records it because a reader will meet it in the market and should recognize it as a response to the same provider problem, carried one step further than the theorem’s list.</p>
+
+<h3 class="section"><span class="num">4.5</span>What the buyer can do with this</h3>
+
+<p>This chapter has looked at the market from the provider’s seat, the only chapter in the book that does. The view has consequences for the buyer, and the rest of the book develops three of them. First, the provider’s meter can be duplicated. If the provider counts every unit of use, the buyer can count it too, and a buyer that counts its own use is no longer dependent on the provider’s bill to know what it consumed. Chapter 8 builds that record.</p>
+
+<p>Second, instruments that follow predictably from the provider’s economics can be written into a contract. A buyer that knows a limit has an economic basis can negotiate its terms, its notice period and its remedies before signing. Chapter 7 develops the evaluation, and Chapter 14 builds the contract. Chapter 11 shows how a buyer reallocates its work when a provider tightens a limit in the middle of a quarter.</p>
+
+<p>Third, when the billable unit becomes an outcome, the party that defines the outcome holds the leverage. A buyer able to state precisely what counts as a resolution, a completed task or a closed case can contest a provider’s definition, and Chapter 14 equips it to. Under outcome pricing, that ability is the buyer’s leverage.</p>
+
+<p class="slot-label">Craft section</p>
+<h2 class="case-title">The stylized provider model</h2>
+
+<p>The <b>stylized provider model</b> is a five-step calculation that shows how a flat price performs against a distribution of use, and which instruments the shape of the result makes available. It needs three inputs: the subscription price, the cost of serving one unit of use, and the share of subscribers at each level of use. A real provider does not publish its distribution, so the model is a tool for reasoning about a provider’s position rather than a forecast of its accounts. Its value to a buyer is that it explains why a provider’s terms change, and which change is coming.</p>
+
+<p>The worked example uses the stylized subscriber base drawn in Figure 4.1. The subscription price is $30 a month. Each unit of use costs the provider ten cents. Table 4.2 sets out the five bands of subscribers. The figures are constructed for illustration.</p>
+
+<table class="inv">
+<thead><tr><th>Band</th><th>Share of subscribers</th><th>Units per month</th><th>Cost to serve</th><th>Margin per subscriber</th></tr></thead>
+<tbody>
+<tr><td>Lightest</td><td>50%</td><td>40</td><td>$4</td><td>$26</td></tr>
+<tr><td>Moderate</td><td>30%</td><td>150</td><td>$15</td><td>$15</td></tr>
+<tr><td>Heavy</td><td>15%</td><td>400</td><td>$40</td><td>-$10</td></tr>
+<tr><td>Very heavy</td><td>4%</td><td>1,200</td><td>$120</td><td>-$90</td></tr>
+<tr><td>Heaviest</td><td>1%</td><td>5,000</td><td>$500</td><td>-$470</td></tr>
+</tbody>
+</table>
+
+<p class="diagnostic">Step 1. Compute break-even consumption. Divide the price by the cost of serving one unit. Here, $30 divided by ten cents is 300 units a month. Every subscriber who uses more than 300 units is served at a loss.</p>
+
+<p class="diagnostic">Step 2. Compute the unprofitable subscriber fraction. Add the shares of every band above break-even. The heavy, very heavy and heaviest bands all exceed 300 units, so 20 percent of subscribers are unprofitable.</p>
+
+<p class="diagnostic">Step 3. Compute the expected profit, per subscriber and per 10,000 subscribers. Weight each band’s cost by its share: 0.50 × $4 + 0.30 × $15 + 0.15 × $40 + 0.04 × $120 + 0.01 × $500 = $22.30. The expected profit is $30 less $22.30, or $7.70 a subscriber, and $77,000 a month for every 10,000 subscribers. The total hides the split. The lightest and moderate bands earn $175,000. The three heavy bands lose $98,000, and the heaviest 1 percent alone lose $47,000.</p>
+
+<p class="diagnostic">Step 4. Identify which instruments the shape of the loss makes available, and the condition each one requires. Start with the concentration. The top 5 percent of subscribers account for 44 percent of the provider’s serving cost, and the top 1 percent for 22 percent. Then test the plan’s sensitivity to that concentration. If the heaviest band’s use triples to 15,000 units, which agents running in the background make plausible, the expected cost rises to $32.30 and the plan loses $23,000 a month for every 10,000 subscribers. One subscriber in a hundred has turned the plan from profit to loss. A loss concentrated this narrowly makes metered pricing available if the provider can measure each subscriber’s use, and differentiated access if it can tell the heavy bands apart from the light ones. A limit set above the moderate band’s use would bound the loss without touching most subscribers, and it requires the same measurement. Priority and allocation become available only if the heavy bands also strain the provider’s capacity at busy times. The model’s figures say nothing about capacity, so that condition has to be established separately.</p>
+
+<p class="diagnostic">Step 5. Map one dated episode onto the analysis. Name the instruments the episode contains, and the condition each one relied on. The opening case is a complete example. A plan whose heaviest users strained capacity had sales paused (allocation, condition iv). A higher-priced plan was added for those users (differentiated access, condition iii). The middle plan’s allowance was cut and then restored (a limit, conditions i and ii, withdrawn under pressure from customers). The allowance was then recounted in tokens (metered pricing, condition iii). Record what the episode does not show as well: the provider’s distribution of use and its cost per unit are not public, so the mapping identifies the instruments without confirming the provider’s numbers.</p>
+
+<p>Two disciplines make the model useful rather than decorative. First, keep the inputs explicit, so that a reader can see which assumption drives the result. In this example, the conclusion turns on the size of the heaviest band, not on the price. Second, keep step 4 tied to the conditions. The model shows which instruments the economics supports. It does not show which one a provider will choose, and a step 4 that names a single inevitable response has claimed more than the theorem allows.</p>
+
+<section class="summary-sec">
+<h3 class="tail-head">Chapter summary</h3>
+<div class="summary">
+
+<p>A provider of AI incurs a cost every time a customer uses its service. Under a flat subscription, the provider’s revenue is fixed when the customer signs, while its cost is set by what the customer does afterward. Its capacity is finite and is bought long in advance. Together these conditions create provider cost exposure and the pressure to manage it.</p>
+
+<p>Usage is concentrated. A small share of users accounts for most of the consumption, and the heaviest users in the reported data run several agents at once. A flat price set against average use can therefore be profitable on the average subscriber and still lose money on the plan, because the heaviest subscribers decide the provider’s exposure.</p>
+
+<p>Break-even consumption and the unprofitable subscriber fraction turn the distribution into numbers. A change in the use of a small minority can turn a profitable plan unprofitable without any change in the average subscriber’s behavior.</p>
+
+<p>THM-007 states the conditions under which metered pricing, differentiated access, limits, priority systems and allocation have an economic basis. Each instrument rests on particular conditions: measurement, the ability to tell customers apart, ongoing cost and the pressure to recover it, or finite capacity. The theorem explains why the instruments appear. It does not predict which one a provider will use, rank them, or claim that customers accept them.</p>
+
+<p>Every instrument can be found in the market, and one provider used four of them within one quarter. Outcome pricing goes beyond the theorem’s list: the provider absorbs the cost of use and, in exchange, defines the unit it bills.</p>
+
+<p>The provider’s position gives the buyer three openings, which later chapters develop. The provider’s meter can be duplicated, the instruments can be contracted for, and the party that defines an outcome holds the leverage when outcomes are billed.</p>
+
+</div>
+</section>
+
+<section class="keyterms">
+<h3 class="keyterms-head">Key terms</h3>
+<div class="kt-list">
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Provider cost exposure</span></div>
+<p>The extent to which a provider bears costs that vary with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed.</p></div>
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Break-even consumption</span></div>
+<p>The amount of use at which the cost of serving a subscriber equals the subscription price: the price divided by the cost of serving one unit of use. A subscriber who uses more is served at a loss.</p></div>
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Unprofitable subscriber fraction</span></div>
+<p>The share of a provider’s subscribers whose use exceeds break-even consumption. It shows how much of the subscriber base the provider serves at a loss, though not how large that loss is.</p></div>
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Metered pricing</span></div>
+<p>Pricing that records measured units of use and converts them into charges, or into an allowance the charge covers, according to stated rates or rules. It moves the variation in cost from the provider to the buyer.</p></div>
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Outcome pricing</span></div>
+<p>Pricing in which the provider charges for a defined result rather than for use or access, and absorbs the cost of the use the result required. The provider takes on the variable cost and, in exchange, defines the unit that is billed.</p></div>
+
+<div class="kt"><div class="kt-h"><span class="kt-t">Stylized provider model</span></div>
+<p>The five-step calculation that tests a flat price against a distribution of use: break-even consumption, the unprofitable subscriber fraction, expected profit, the instruments the shape of the loss makes available, and the mapping of one dated episode onto the result.</p></div>
+
+</div>
+</section>
+
+<section class="problems-sec">
+<h3 class="tail-head">Discussion questions and problems</h3>
+<p class="slot-label">Discussion questions</p>
+<div class="dq-list">
+
+<div class="dq"><div class="dq-n">1</div><div class="dq-b"><p>In the opening case, the economics supported reducing the two-hundred-dollar plan’s allowance, and the provider withdrew the reduction anyway. Using what THM-007 does and does not claim, explain why a provider might decline an instrument the theorem supports. What would have to be true for the reduction to return?</p></div></div>
+
+<div class="dq"><div class="dq-n">2</div><div class="dq-b"><p>Two providers sell the same subscription at the same price, and their average subscribers use the same amount. One provider’s use is spread evenly. The other’s is concentrated in its top 5 percent. Which provider is more exposed, and what single piece of data would you ask each provider for before signing a multi-year contract?</p></div></div>
+
+<div class="dq"><div class="dq-n">3</div><div class="dq-b"><p>Under outcome pricing, the provider defines the billable unit. List the questions a buyer should have answered in writing before accepting a provider’s definition of a resolved inquiry. Which of them would you refuse to leave to the provider?</p></div></div>
+
+<div class="dq"><div class="dq-n">4</div><div class="dq-b"><p>Chapter 1 argued that a flat price relocates the meter to the provider rather than abolishing it. Trace where the meter sat at each stage of the opening case. At which stage did the buyer first see the unit the provider had been counting all along?</p></div></div>
+
+<div class="dq"><div class="dq-n">5</div><div class="dq-b"><p>From December 2026, the opening case’s subscribers drew on one allowance counted in tokens across two products. Using Chapter 2’s record flow, explain what a company buying these subscriptions for its staff would need to record in order to know which teams were consuming the allowance, and why the provider’s usage page would not be enough.</p></div></div>
+
+</div>
+
+<p class="slot-label">Problems</p>
+
+<div class="problem">
+<p class="plab">P1 · Worked</p>
+<p class="ptitle">A thin margin and a heavy tail</p>
+<p>A provider sells a subscription at $20 a month. Each unit of use costs it four cents to serve, and its capacity comfortably exceeds demand at all hours. Its subscribers fall into five bands: 60 percent use 150 units a month, 25 percent use 400, 10 percent use 900, 4 percent use 2,500 and 1 percent use 10,000. Run the stylized provider model.</p>
+<p>Step 1. Break-even consumption is $20 divided by four cents, or 500 units a month.</p>
+<p>Step 2. The bands using 900, 2,500 and 10,000 units exceed break-even, so the unprofitable subscriber fraction is 15 percent.</p>
+<p>Step 3. The costs of serving one subscriber in each band are $6, $16, $36, $100 and $400. The weighted average is 0.60 × $6 + 0.25 × $16 + 0.10 × $36 + 0.04 × $100 + 0.01 × $400 = $19.20. Expected profit is 80 cents a subscriber, or $8,000 a month for every 10,000 subscribers. The two profitable bands earn $94,000, and the three unprofitable bands lose $86,000.</p>
+<p>Step 4. The plan is barely profitable, and its losses are concentrated. The top 5 percent of subscribers lose $70,000 of the $86,000, and they account for about 42 percent of the provider’s serving cost. A small increase in their use would turn the plan unprofitable. Because the provider can presumably measure each subscriber’s use, metered pricing is available, for example an allowance with charges beyond it. Differentiated access is available if the heavy bands can be offered a separate plan. A limit set well above 900 units would bound the loss while leaving 95 percent of subscribers untouched. Priority and allocation have no basis in this case, because the problem states that capacity exceeds demand at all hours, so condition (iv) does not hold.</p>
+<p>Step 5. The opening case is the closest dated match: a provider added a higher-priced plan and recounted its allowance in tokens, using differentiated access and metered pricing. The case also contains allocation, which this provider’s figures do not support. The mismatch is informative. It indicates that the opening case’s provider faced a capacity constraint that this provider does not.</p>
+</div>
+
+<div class="problem">
+<p class="plab">P2 · Guided</p>
+<p class="ptitle">A plan that fills the building at peak hours</p>
+<p>A provider sells a subscription at $100 a month. Each unit of use costs it twenty cents to serve. Seventy percent of subscribers use 200 units a month, 20 percent use 450, 8 percent use 1,500 and 2 percent use 6,000. At peak hours, the provider’s capacity is fully used, and requests from every band wait in the same queue.</p>
+<p>Steps 1 to 3 are completed for you. Break-even consumption is 500 units. The unprofitable subscriber fraction is 10 percent. The expected cost of serving a subscriber is $94, so expected profit is $6 a subscriber, or $60,000 a month for every 10,000 subscribers.</p>
+<p>Complete steps 4 and 5. For step 4, identify every instrument the shape of the loss and the capacity constraint make available, and name the condition from THM-007 that each instrument requires. Explain why this provider has a basis for a priority system that the provider in P1 does not. For step 5, choose one dated episode from this chapter, map it onto your analysis, and state one thing the episode does not show.</p>
+</div>
+
+<div class="problem">
+<p class="plab">P3 · Independent</p>
+<p class="ptitle">Reading a provider’s plan menu</p>
+<p>In December 2026, <span class="nb">Anthropic</span>’s pricing page listed a Max plan at $100 a month with five times the usage of its Pro plan every five hours and every week, priority access at high traffic times, and $100 a month in API credits. It listed an Ultra plan at $200 a month with ten times the Pro plan’s weekly usage and no five-hour limit for verified accounts.<cite src="anthropic-2026-pricing"><span class="ckey">[anthropic-2026-pricing]</span> The Max and Ultra plan descriptions.</cite> Classify each feature of the two plans as one of the five instruments THM-007 names, and state the condition each one relies on. Then identify which feature is a response to finite capacity rather than to cost alone. Finally, list two facts about the provider’s position that the plan menu does not reveal, and explain why a buyer negotiating a contract would want them.</p>
+</div>
+
+<p class="pnote">Interleaving: question 4 requires Chapter 1’s meter relocation, and question 5 requires Chapter 2’s record flow.</p>
+</section>
+
+<section id="aiom-sources">
+<p class="slot-label">Sources for this chapter</p>
+<p>Every claim in this chapter cites a key listed below. This block travels with the draft so the chapter can be read and audited as a single file (Decision 51). It is replaced by numbered footnotes and a formatted source list when the chapter is built for print.</p>
+<pre id="aiom-sources-data">{
+  "_README": [
+    "SOURCES FOR THIS CHAPTER. Decision 51: sources live with the draft, never",
+    "separate. This block is the chapter's complete source register.",
+    "",
+    "STAGE 0, 2026-12-08. Each note records what Claude actually opened. READ means",
+    "Claude fetched the page and the figures or quotations were checked against",
+    "what it returned. SNIPPET means Claude saw the page's text only in search",
+    "results and could not fetch the page: Grade C until the fact check reads it.",
+    "The fact check stays external (CLAUDE.md section 9). No entry here is",
+    "verified by an outside reader yet.",
+    "",
+    "altman-2025-pro comes from Chapter 1 with its verified note."
+  ],
+  "techcrunch-2026-pro-pause": {
+    "type": "news",
+    "authors": [{"given": "Sarah", "family": "Perez"}],
+    "title": "OpenAI puts Pro subscriptions on hold due to Astra demand",
+    "container": "TechCrunch",
+    "date": "2026-09-10",
+    "url": "https://www.techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-due-to-astra-demand",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "Sottiaux's posts on X of 2026-09-09 and 2026-09-10, the primary for both quotations.",
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: Astra launched September 3; the pause of new $200 Pro subscriptions citing strain on infrastructure; Pro 'puts the most strain on its systems' is the article's paraphrase, so the chapter reports it as the company's explanation, not as a quotation; the three Sottiaux quotations are as the article reproduces them, and the 'Demand' and 'might have to pause' lines come from the post the article dates to Wednesday, which is September 9; API, Go and Plus remained available."
+  },
+  "fortune-2026-pro-pause": {
+    "type": "news",
+    "authors": [{"given": "Mia", "family": "Osmonbekov"}],
+    "title": "OpenAI has paused its $200 ChatGPT sign-ups as ‘unprecedented’ demand for new model Astra strains its system",
+    "container": "Fortune",
+    "date": "2026-09-11",
+    "url": "https://fortune.com/2026/09/11/openai-astra-chatgpt-pro-pause/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, SNIPPET. The search result text carries the pause announced on Thursday (September 10) and the plan 'provides 20 times the usage of the Plus tier below it'. Not fetched. Grade C until read."
+  },
+  "newstack-2026-pro-halved": {
+    "type": "news",
+    "authors": [{"org": "The New Stack"}],
+    "title": "OpenAI halves $200 plan allowance, launches $500 plan",
+    "container": "The New Stack",
+    "date": "2026-09-29",
+    "url": "https://thenewstack.io/openai-halves-200-plan/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "A named byline if the publisher adds one; the page shows none.",
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: Work and Codex allowance from 20x Plus to 10x, starting October 30; GPT-6 Pro chat allowance from 200 messages a week to 100; the $500 plan with the highest included usage and access to the Ultrafast tier for GPT-6 Astra; existing subscribers keep limits through October 29 and receive a one-time credit (62,500 usage credits expiring December 31, 2026, not used in the chapter); the Sottiaux quotation. The page names no author."
+  },
+  "openai-2026-release-notes": {
+    "type": "web",
+    "authors": [{"org": "OpenAI"}],
+    "title": "ChatGPT release notes",
+    "container": "OpenAI Help Center",
+    "date": "2026-10-29",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "A fetched copy of the September 29 and October 29 entries.",
+    "note": "STAGE 0, 2026-12-08, SNIPPET. Two direct fetches failed with a client error. Search results returned the help center's own text: September 29, 'A new Pro plan with Astra Ultrafast', Pro 200 available again at $200 a month with changing included allowances, Pro 500 'with the highest included usage of the Pro plans and access to Astra Ultrafast'; October 29, 'Pro 100 and Pro 500 plans now include twice their previous Work and Codex allowance', Pro 200 subscribers on the lower allowance doubled 'bringing them up to the same limit', and 'We've also canceled the Pro 200 reduction announced in our September 29 email.' The chapter's October 29 sentence rests on that text. Grade C until read."
+  },
+  "newstack-2026-shared-limits": {
+    "type": "news",
+    "authors": [{"org": "The New Stack"}],
+    "title": "From December, ChatGPT and Codex will draw from a shared token allowance",
+    "container": "The New Stack",
+    "date": "2026-11-02",
+    "url": "https://thenewstack.io/openai-chatgpt-codex-shared-limits/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: Plus, Pro and Business; ChatGPT and Codex draw from a common pool of tokens, with 'more demanding models and complex tasks consuming a greater share'; Instant chat exempt; the size not disclosed; OpenAI declined the publication's questions; the Sottiaux post ('We heard your kind feedback and won't be reducing usage limits for Pro 200'), which the chapter gives as reported speech because voicecheck bans contractions inside quotations (the fix-between-chapters item; Dan ruled reported speech for the Ch2 Amazon box). The title field is the article's headline as summarized; confirm the exact headline at the fact check."
+  },
+  "openai-2026-usage-limits-help": {
+    "type": "web",
+    "authors": [{"org": "OpenAI"}],
+    "title": "Understanding ChatGPT and Codex usage limits",
+    "container": "OpenAI Help Center",
+    "date": "2026-11-02",
+    "url": "https://help.openai.com/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "The article's exact URL, not identified.",
+    "note": "STAGE 0, 2026-12-08, SNIPPET. Several outlets quote this article (updated November 2): from December, Plus, Pro and Business share one allowance across ChatGPT and Codex, measured in tokens, Instant chat excluded. Not fetched. Grade C until read."
+  },
+  "altman-2025-pro": {
+    "type": "social",
+    "authors": [{"family": "Altman", "given": "Sam", "handle": "@sama"}],
+    "title": "Post on X on ChatGPT Pro subscription economics",
+    "date": "2025-01-05",
+    "url": "https://x.com/sama/status/1876104315296968813",
+    "perishable": true,
+    "accessed": "2026-07-28",
+    "upgrade": null,
+    "note": "FROM CHAPTER 1, verified there; see the Chapter 1 register for the full note and the SF1 ruling. Chapter 4 uses only what Chapter 1's verified sentence carries: the company was losing money on the Pro plan because subscribers used it more than the price had assumed. No superlative about the firm."
+  },
+  "anthropic-2026-s1a": {
+    "type": "report",
+    "authors": [{"org": "Anthropic, PBC"}],
+    "title": "Form S-1/A, Registration Statement (Amendment No. 1)",
+    "container": "U.S. Securities and Exchange Commission, EDGAR",
+    "date": "2026-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ IN PART. The filing is about 1.6 million characters; Claude read characters 0 to 200,000. Confirmed verbatim: consumption revenue 'metered in tokens' (Select Defined Terms); 'Because demand for compute has historically exceeded available capacity' and the agentic passage 'sustained inference sessions that consume significantly more compute per user interaction than single-turn API' with 'could increase disproportionately relative to the associated revenue' (risk factor on securing adequate compute); 'We have also changed, and may in the future change, usage limits, rate limits, or model and product capabilities' (risk factor on new models and capabilities). The chapter's 'most of the company's revenue as consumption-based' rests on 'our revenue is primarily consumption-based' in the same read. The filing date is the amendment's, per Fortune."
+  },
+  "fortune-2026-anthropic-q3": {
+    "type": "news",
+    "authors": [{"given": "Beatrice", "family": "Nolan"}],
+    "title": "Anthropic’s growth slowed and costs jumped in the third quarter, updated IPO filing shows",
+    "container": "Fortune",
+    "date": "2026-11-02",
+    "url": "https://fortune.com/2026/11/02/anthropics-growth-slowed-and-costs-jumped-in-the-third-quarter-updated-ipo-filing-shows/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "The amended S-1's income statement, to cite the figures to the filing directly.",
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: $17 billion revenue for the three months ended September 30; total operating expenses $17.5 billion, up from $10.6 billion in Q2; operating loss of $567 million after a $974 million operating profit in Q2. The article gives no quarterly compute figure, so the chapter carries none."
+  },
+  "cursor-2026-asymmetry": {
+    "type": "blog",
+    "authors": [{"given": "Dan", "family": "Hollick"}],
+    "title": "The asymmetry of token consumption",
+    "container": "Cursor Insights",
+    "date": "2026-09-01",
+    "url": "https://cursor.com/insights/the-asymmetry-of-token-consumption",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: over the last four weeks (28 days), 'the top 10% of users accounted for nearly two-thirds of all tokens'; the page's description gives 64%; among the most engaged users, 86.6% opened a new agent chat while another was running. The chapter uses 64 percent, from the page's own description; the page's body text says 'nearly two-thirds'. Fact check: confirm the 64 percent is the company's figure. Company-reported data about its own users."
+  },
+  "bain-2026-token-economics": {
+    "type": "web",
+    "authors": [{"given": "Jue", "family": "Wang"}, {"given": "Anne", "family": "Hoecker"}, {"given": "Ann", "family": "Bosche"}, {"given": "Tamara", "family": "Lewis"}, {"given": "Peter", "family": "Bowen"}],
+    "title": "How Token Economics Will Change Opex",
+    "container": "Bain & Company",
+    "date": "2026-06-10",
+    "url": "https://www.bain.com/insights/how-token-economics-will-change-opex/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed verbatim: 'Early data suggests that the top 5% of users in each company often consume more tokens than the other 95% combined.' The chapter keeps 'early data' and 'often', which are the source's qualifications."
+  },
+  "ramp-2026-token-cost": {
+    "type": "web",
+    "authors": [{"org": "Ramp"}],
+    "title": "How much do AI tokens cost businesses? 2026 spending benchmarks",
+    "container": "Ramp",
+    "date": "2026-12-01",
+    "url": "https://ramp.com/blog/ai-token-cost-for-businesses",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: AI spend per employee per month, October 2026: median business $16.22; top 10% starts at $361; top 1% starts at $4,467. Source: the Ramp AI Index, aggregated and anonymized spend data across businesses on Ramp, excluding businesses that opted out. The page shows only 'Updated: December 1, 2026' and states no sample size; the chapter says so."
+  },
+  "anthropic-2026-pricing": {
+    "type": "web",
+    "authors": [{"org": "Anthropic"}],
+    "title": "Plans and pricing",
+    "container": "Claude",
+    "date": "2026-12-08",
+    "url": "https://claude.com/pricing",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: Enterprise 'Seat price + usage at API rates', 'US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.' Max at $100 a month: '5x Pro usage' every 5 hours and every week, 'Priority access at high traffic times', '$100 a month in API credits'. Ultra at $200 a month: '10x Pro usage' every week, no 5-hour limit for verified accounts. The date of the Enterprise change is not on the page; the chapter dates only what the page showed in December 2026."
+  },
+  "openai-2026-fast-mode": {
+    "type": "web",
+    "authors": [{"org": "OpenAI"}],
+    "title": "Fast mode for API customers",
+    "container": "OpenAI",
+    "date": "2026-07-30",
+    "url": "https://openai.com/api-fast-mode/",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: invoked with service_tier = 'fast' (and 'priority' still accepted); billed 'on a per-token basis, priced at a premium relative to Standard processing rates'; 'Priority processing was renamed Fast mode on July 30, 2026'; 'Fast mode rate limits are shared with other service tiers.'"
+  },
+  "openai-2026-api-pricing-docs": {
+    "type": "web",
+    "authors": [{"org": "OpenAI"}],
+    "title": "API pricing",
+    "container": "OpenAI Developers",
+    "date": "2026-12-08",
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: tiers shown are Standard, Batch, Flex (beta), Fast and Ultrafast; Flex 'remains available on the models listed here as we wind down the beta'; background requests 30% below Standard for a 2-hour window and 40% below for an 8-hour window. The page carries no written Batch description, so the chapter gives no Batch discount for OpenAI."
+  },
+  "google-2026-gemini-pricing": {
+    "type": "web",
+    "authors": [{"org": "Google"}],
+    "title": "Gemini Developer API pricing",
+    "container": "Google AI for Developers",
+    "date": "2026-12-08",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": null,
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: four processing modes per model, Standard, Batch, Flex and Priority, and 'Batch API (50% cost reduction)'. The fetched copy did not show the scheduled Gemini 4 price changes reported elsewhere, so the chapter does not mention them."
+  },
+  "cio-2026-help-agent": {
+    "type": "news",
+    "authors": [{"given": "Thor", "family": "Olavsrud"}],
+    "title": "Salesforce unveils AI Help Agent with pay-per-resolution pricing",
+    "container": "CIO.com",
+    "date": "2026-06-25",
+    "url": "https://www.cio.com/article/4189183/salesforce-unveils-ai-help-agent-with-pay-per-resolution-pricing.html",
+    "perishable": true,
+    "accessed": "2026-12-08",
+    "upgrade": "Salesforce's own announcement (regional newsroom copies seen in search results carry pay-per-resolution pricing and July 2026 availability; the U.S. page was not fetched).",
+    "note": "STAGE 0, 2026-12-08, READ. Confirmed: '$2 per successful resolution'; Kishan Chetan: 'We define successful resolution as the user's question doesn't need a human escalation', given in the chapter as reported speech for the same contraction rule; actions within a 10-minute window on a call count as one resolution; pre-purchase packets of at least 1,000; general availability expected in July. The chapter calls Chetan 'a company executive'; his title in the Salesforce announcement is EVP and GM of Agentforce Service."
+  }
+}</pre>
+</section>
+
+</body>
+</html>

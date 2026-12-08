@@ -10,7 +10,9 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
 
 - **Session 2026-12-08, branch `claude/ch04-plan`:** Chapter 4 plan v1 written
   (Process v4 step 1) and sitting 1's four gates ruled, all A (Decision 92).
-  Plan approval as a whole waits on Dan; no checklist generated yet.
+  Plan approved 2026-12-08. Checklist generated; Stage 0 draft written
+  (`AIOM_Ch04_draft.html`, 6,800 words), all mechanical checks run. Waiting on
+  Dan: finding S0-2 (C5 and Assessment 5 wording vs Decision 92), then G1.
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -33,10 +35,11 @@ checklist keeps v3 step LABELS so the tools bind unchanged; see its preamble.
 
 ## Next actions, in order
 
-1. **Chapter 4.** Plan at `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_Plan.md`.
-   On Dan's approval: `gen_checklists.py 4`, tick Stage 0's plan line, read the
-   snippet-only sources (S1 to S6, S8, S12 to S17), then draft. Paywalled for
-   Dan: The Information (OpenAI and Anthropic margins); SemiAnalysis (Oct 2026).
+1. **Chapter 4.** Draft at `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_draft.html`.
+   Next: Dan rules S0-2, then close Stage 0 and G1 and build the Stage 4
+   review package. Four sources remain snippet-only (Fortune pause, OpenAI
+   release notes, OpenAI usage-limits help article, Salesforce newsroom).
+   Paywalled for Dan: The Information (margins); SemiAnalysis (Oct 2026).
 
 **Decision 84 (2026-10-11): every decision goes to Dan as logic gates**, one at a
 time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
@@ -57,20 +60,18 @@ time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
 - Old H4, the copy-edit row of the re-run matrix: Decision 75 moves the large
   edit before the fact check, and after it only the mechanical checks re-run.
 
-## Carry into Chapter 3
-
-- **Opening case 14.1 (State of FinOps 2026) is unsourced**: the case bank holds
-  it only as a research target. WebSearch can find it; nothing here can read it,
-  so it enters at Grade C until an external reader confirms it.
-- Part I cumulative case: Klarna, February 2024, Grade A in the case bank.
-- Three continuity promises are owed to Chapter 3 (`AIOM_Continuity_Ledger.md`
-  lines 126, 137, 138).
-- Consolidated Spec section 3.1 quotes stale registry counts (now 201
-  propositions, 21 lemmas, 11 theorems).
-
 ## Fix-between-chapters list (Decision 79)
 
-Chapter 3 is in flight: add here, one line each, and fix only what blocks.
+Chapter 4 is in flight: add here, one line each, and fix only what blocks.
+
+- **`typographic_quotes.py` curls the apostrophe after `</span>` as an OPENING
+  quote** ("OpenAI‘s"): found on Ch4, eight cases, fixed by hand. The span.nb
+  rule again; add a control.
+- **Two adjacent `<cite>` elements break print gate 8 and drop a footnote**
+  (marks read as "67"; 27 expected, 23 rendered). Ch4 worked around it by
+  moving one cite per pair. Merge adjacent calls or document the rule.
+- **The page-fill advisory missed Ch4 p7** (about 170pt short before Figure
+  4.1); same defect as the Ch3 entry below.
 
 - **`git_hygiene.py` crashes when only `origin` is listed as merged** (found
   2026-12-05): the remote's HEAD ref is read as a branch named `origin`, and
