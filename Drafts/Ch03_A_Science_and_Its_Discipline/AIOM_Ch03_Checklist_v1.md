@@ -462,3 +462,4 @@ was already exercised. Written by `amend.py`.
 **2026-10-19.** Review of Chapters 1 to 3 (Decision 87): two dated boxes added in section 3.2, ServiceNow at metering and attribution, AT&T at allocation and routing, with four new sources; wording as checked by the outside check and ruled at the sitting of 2026-10-19.
 **2026-12-05.** Decision 90, item 2: section 3.1 credits the diligence sentence to Chapter 2 ('Chapter 2 drew the practical reading: ...'), since THM-004 does not state it (B8); the continuity ledger's THM-004 gloss keeps the theorem's reading only.
 **2026-12-08.** Figure fill moved to the mauve tint-fig #E0D2D4 (Decision 95); no text change.
+**2026-12-08.** Figure fill follows the lightened mauve tint-fig #E3D8DA (Decision 95); no text change.
