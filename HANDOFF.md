@@ -8,6 +8,9 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
 
 ## Repository state
 
+- **Session 2026-12-08, branch `claude/ch04-plan`:** Chapter 4 plan v1 written
+  (Process v4 step 1) and sitting 1's four gates ruled, all A (Decision 92).
+  Plan approval as a whole waits on Dan; no checklist generated yet.
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -30,10 +33,10 @@ checklist keeps v3 step LABELS so the tools bind unchanged; see its preamble.
 
 ## Next actions, in order
 
-1. **Chapter 4.** The review of Chapters 1 to 3 (Decisions 83, 87) is DONE:
-   eleven sources checked by an outside model, no major red flags, ten
-   additions applied. Record: `Drafts/Review_Decision83/` (decision package,
-   check results, sitting package).
+1. **Chapter 4.** Plan at `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_Plan.md`.
+   On Dan's approval: `gen_checklists.py 4`, tick Stage 0's plan line, read the
+   snippet-only sources (S1 to S6, S8, S12 to S17), then draft. Paywalled for
+   Dan: The Information (OpenAI and Anthropic margins); SemiAnalysis (Oct 2026).
 
 **Decision 84 (2026-10-11): every decision goes to Dan as logic gates**, one at a
 time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.

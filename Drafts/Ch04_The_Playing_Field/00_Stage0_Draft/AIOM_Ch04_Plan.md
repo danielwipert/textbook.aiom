@@ -32,8 +32,8 @@ Competency C5. Anchor theorem THM-007 (certified). Opens Part II.
 | Slot | Content | Source or object |
 |---|---|---|
 | 1 Opening case | **"Ninety days of the Pro 200 plan" (September to December 2026), dated.** One week after launching a new model, OpenAI pauses sign-ups to its $200 plan because it "puts the most strain" on its systems (Sept 10); reopens it at half the included usage and adds a $500 plan whose extra is a faster service tier (Sept 29); cancels the cut and doubles the other Pro allowances after backlash (Oct 29); and moves Plus, Pro and Business to one allowance counted in tokens (December). A sequel to Chapter 1's Altman case: the same plan, twenty months on. | S1 to S6 |
-| 2 Teaching body | **4.1 The provider's problem** (~1,400 words). Revenue fixed at signature, cost set by customer behavior. Anchored in the provider's own words: Anthropic's S-1 on demand historically exceeding compute, on agentic sessions consuming "significantly more compute per user interaction", and on having "changed, and may in the future change, usage limits". Mirror of Chapter 1. **4.2 The usage distribution problem** (~1,500). Figure 4.1 (skewed usage against a flat revenue line). Why the mean subscriber can be profitable while the top tail consumes the pool. Real shape: Cursor's top 10% used 64% of tokens in 28 days; Bain's top 5% of users often out-consume the other 95%; Ramp's median versus top 1% spend per employee. Fully worked example on a stylized distribution (Decision 5). **4.3 What the economics supports** (~1,300). THM-007 panel, set as a structured conditional (rule 6): four antecedents, each given a plain-English twin. Each mechanism derived from the antecedent that makes it available. **4.4 The mechanism menu, evidenced** (~1,600). One dated box per mechanism: meters (OpenAI's token allowance; Anthropic Enterprise seat plus usage at API rates), tiers (Pro 100/200/500), limits (the Pro 200 cut and its reversal), priority (OpenAI Batch, Flex, Fast, Reserved; Google Batch, Flex, Priority), allocation (the sign-up pause). Chapter 1's four instruments are named and paid here. **4.5 The buyer implications** (~400). One paragraph, three seeds deferred to Chapters 7, 8 and 14 (spec text, kept). | S7 to S17; THM-007; LEM-008, LEM-012 by ID |
-| 3 Craft section | **The stylized provider model**, five steps (spec, kept): break-even consumption x* = p/c; the unprofitable fraction; expected profit per subscriber and per 10,000; which mechanism the shape of the loss makes available; map one dated episode onto it. Worked on a generic distribution (Decision 5). Step 4 rewording depends on gate 2. | Constructed, labelled |
+| 2 Teaching body | **4.1 The provider's problem** (~1,400 words). Revenue fixed at signature, cost set by customer behavior. Anchored in the provider's own words: Anthropic's S-1 on demand historically exceeding compute, on agentic sessions consuming "significantly more compute per user interaction", and on having "changed, and may in the future change, usage limits". Mirror of Chapter 1. **4.2 The usage distribution problem** (~1,500). Figure 4.1 (skewed usage against a flat revenue line). Why the mean subscriber can be profitable while the top tail consumes the pool. Real shape: Cursor's top 10% used 64% of tokens in 28 days; Bain's top 5% of users often out-consume the other 95%; Ramp's median versus top 1% spend per employee. Fully worked example on a stylized distribution (Decision 5). **4.3 What the economics supports** (~1,300). THM-007 panel, set as a structured conditional (rule 6): four antecedents, each given a plain-English twin. Each mechanism derived from the antecedent that makes it available. **4.4 The mechanism menu, evidenced** (~1,600). One dated box per mechanism: meters (OpenAI's token allowance; Anthropic Enterprise seat plus usage at API rates), tiers (Pro 100/200/500), limits (the Pro 200 cut and its reversal), priority (OpenAI Batch, Flex, Fast, Reserved; Google Batch, Flex, Priority), allocation (the sign-up pause). Then one further dated box, **outcome pricing** (Salesforce's $2 per resolution, vendor-defined), marked in the prose as going beyond THM-007's list (ruling 3). Chapter 1's four instruments are named and paid here. **4.5 The buyer implications** (~400). One paragraph, three seeds deferred to Chapters 7, 8 and 14 (spec text, kept). | S7 to S17; THM-007; LEM-008, LEM-012 by ID |
+| 3 Craft section | **The stylized provider model**, five steps (spec, kept): break-even consumption x* = p/c; the unprofitable fraction; expected profit per subscriber and per 10,000; which mechanisms the shape of the loss makes available, each tied to the THM-007 condition behind it, with no order claimed (ruling 2); map one dated episode onto it. Worked on a generic distribution (Decision 5). | Constructed, labelled |
 | 4 Summary | The provider's problem; the distribution problem quantified; the mechanisms derived from THM-007's conditions; each grounded in a dated box; the three seeds | none |
 | 5 Key terms | Provider cost exposure; break-even consumption; unprofitable subscriber fraction; usage distribution; service tier; priority processing; usage allowance; outcome pricing (if gate 3 keeps it). Check against `AIOM_Inherited_Vocabulary.md` before drafting | Inherited vocabulary |
 | 6 Questions and problems | Discussion: why a provider might cancel a limit the economics supports (the Oct 29 reversal); which mechanism a buyer can contract against; the provider's definition of a "resolution". Problems: **P1 worked** stylized model; **P2 completion** model with steps 4 and 5 open; **P3** map a dated episode not used in the chapter. Interleaving: one question each reaching back to Chapters 1 and 2. | Cases per gate 1 |
@@ -51,8 +51,7 @@ cut as a constraint scenario (Ch11).
 
 **Registry objects, all certified in the pinned manifest (dag.aiom `9d7ee50`):**
 THM-007 rendered as the one panel. Cited by ID in prose: LEM-008, LEM-012,
-PROP-014, PROP-132. Not used: LEM-013 (the Workplan maps it to Ch4, but it is
-about deployment architecture and fits Chapter 5 or 7 better; flag only).
+PROP-014, PROP-132. Not used: LEM-013, remapped to Chapter 5 or 7 (ruling 4).
 THM-001 ("AI Pricing Tends Toward Metered or Constrained Access") is uncertified
 and stays out.
 
@@ -91,9 +90,13 @@ are Grade C and the chapter does not rest on them.
 **Cut before drafting, for want of a source:** any sentence on how often
 providers adopt a mechanism, or in what order (Decision 78).
 
-## Decisions for Dan at sitting 1 (put as gates, one at a time)
+## Rulings at sitting 1, 2026-12-08 (all A; Decision 92)
 
-1. The opening case.
-2. The adoption-order claim in spec 4.3.
-3. Outcome pricing, which THM-007 does not name.
-4. LEM-013: leave for a later chapter, or carry here.
+1. Opening case: OpenAI's Pro 200 plan, September to December 2026.
+2. No adoption order. Each mechanism is tied to the THM-007 condition that
+   makes it available; craft step 4 reworded to match.
+3. Outcome pricing: one dated box after the five mechanisms, marked as beyond
+   THM-007's list.
+4. LEM-013 moves to Chapter 5 or 7, chosen at that chapter's plan.
+
+Plan approval as a whole: pending Dan.

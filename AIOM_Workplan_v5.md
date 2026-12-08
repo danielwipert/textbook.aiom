@@ -857,6 +857,16 @@ Decisions 22 onward live here.
   model inventory, key terms, questions and problems untouched. Dan approved
   the typeset draft (gate A). Applied through `amend.py`. Pages 10 and 15 run
   short before unsplittable dated boxes, accepted as DR3a is.
+- **Decision 92. RULED 2026-12-08.** Chapter 4's plan, sitting 1, four gates,
+  all A. (1) The opening case is OpenAI's Pro 200 plan, September to December
+  2026, replacing spec Case 4.1, which Chapter 1 already tells. (2) The spec's
+  claim that providers adopt mechanisms in a predictable order is dropped:
+  THM-007 excludes any preference among mechanisms, and no source measures
+  adoption order. Each mechanism is tied to the theorem condition that makes it
+  available, and craft step 4 is reworded to match. (3) Outcome pricing is one
+  dated box after the five mechanisms, marked in the prose as beyond THM-007's
+  list. (4) LEM-013 leaves Chapter 4 for Chapter 5 or 7, chosen at that
+  chapter's plan. Plan: `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_Plan.md`.
 
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.
@@ -928,7 +938,7 @@ Logged so they are not silently reintroduced by a later edit.
 | LEM-003, LEM-004 | Ch11 | Rule-based differentiated treatment; capacity constraints require allocation |
 | LEM-010 | Ch7 | Model substitution constrained by adequacy and switching cost |
 | LEM-018 | Ch5 | Pilot cost structure is not deployment cost structure |
-| LEM-013 | Ch4 | Deployment architecture influences economics |
+| LEM-013 | Ch5 or Ch7 (Decision 92) | Deployment architecture influences economics |
 | LEM-014 | Ch5, Ch7 | Resource requirement differences produce cost-exposure differences |
 | LEM-005 | Ch2 | Production is operated, not merely accessed |
 | LEM-017 | Ch7, Ch12 | Workflow integration creates scoped operational dependency |
