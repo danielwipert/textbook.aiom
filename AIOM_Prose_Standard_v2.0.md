@@ -13,7 +13,62 @@
 > conflicts between them, and worked examples taken from this book rather than
 > invented.
 
-# AIOM Prose Standard v2.0
+# AIOM Prose Standard v2.1
+
+## Style governance, Dan's text (Decision 94, 2026-12-08)
+
+> Supplied by Dan on 2026-12-08 as the statement of what the prose is ultimately
+> for, and kept verbatim for the same reason his guide is kept verbatim below. It
+> leads this document. Everything after it is the operating detail of the house
+> style it names. Where the overlay needs rules this file did not have, section
+> 33 supplies them.
+
+### Governing House Style
+
+**Concrete Management Prose v2** is the governing style guide for the AI Operations Management textbook.
+
+Use it for all primary explanatory prose, including chapters, definitions, frameworks, transitions, managerial analysis, and conclusions. The book should explain AI through visible organizations, actors, decisions, workflows, costs, risks, and outcomes. Paragraphs should generally begin with their main business claim and move in a smooth line from claim to mechanism, concrete case, and consequence.
+
+The prose must be clear on the first read, calm in rhythm, concrete in language, and disciplined about evidence. It should avoid abstraction for its own sake, choppy LinkedIn-style cadence, rhetorical inflation, ornamental punctuation, and em dashes.
+
+### Narrative Overlay: *The Big Short*
+
+The *Big Short* style system is a limited narrative overlay, not a competing house style. Use it selectively in chapter openings, case studies, and moments where a real person's encounter with a system makes the system easier to understand.
+
+The overlay may contribute:
+
+- Concrete details, dates, numbers, and proper nouns
+- Plain-English translations of technical terms
+- Definitional reversals and euphemism-unmasking when the evidence supports them
+- Dry understatement and occasional earned humor
+- A short concluding sentence that lands an already-established point
+
+Do not import the following features into the textbook's ordinary explanatory prose:
+
+- Character-first structure as the default way to explain an idea
+- Paragraphs that delay the thesis until the end
+- Frequent fragments, one-line paragraphs, or punchline-driven cadence
+- A contemptuous or prosecutorial narrator
+- Dense dialogue or quotation as a substitute for explanation
+- The ban on headings, lists, tables, and other teaching devices
+- Frequent em dashes or parenthetical asides
+
+### Precedence Rule
+
+When the two systems point in different directions, **Concrete Management Prose v2 governs**. The *Big Short* overlay may add texture and narrative energy only when it preserves the textbook's clarity, smoothness, precision, and managerial purpose.
+
+### Practical Test
+
+Before retaining a narrative flourish, ask:
+
+1. Does it make the mechanism easier to see?
+2. Does it preserve the paragraph's clear business claim and logical movement?
+3. Is the force earned by the facts and explanation?
+4. Would removing it make the passage less concrete or less memorable, rather than simply less stylish?
+
+If the answer is no, revise toward Concrete Management Prose v2.
+
+---
 
 ## The voice is Concrete Management Prose
 
@@ -787,6 +842,8 @@ Before approving a passage, ask:
 - Has unnecessary jargon been replaced with ordinary business language?
 - Is the conclusion earned by the explanation?
 - Could an MBA reader understand the passage on the first read?
+- In an opening case or dated box, does each cluster of facts say what it shows,
+  and are the stakes clear by the end of the second paragraph (section 33)?
 
 ---
 
@@ -812,6 +869,12 @@ silently, and because each of these was a live contradiction on `main` before to
    voice. They taught texture, and this book needs managerial clarity. What they
    contributed survives inside C1 through C6. **The exemplar of this voice is the
    locked Chapter 1.**
+5. **Texture, revisited (Decision 94, 2026-12-08).** Dan's style governance brings
+   one narrative model back, *The Big Short*, as a LIMITED overlay for openings,
+   cases and moments where a person's encounter with a system makes it easier to
+   see. This does not reverse conflict 4: the journalism exemplars stay retired as
+   models for the teaching body, and Concrete Management Prose governs wherever the
+   two disagree. Section 33 sets the overlay's operating rules.
 
 ---
 
@@ -829,8 +892,52 @@ silently, and because each of these was a live contradiction on `main` before to
 
 ---
 
+## 33. Openings, cases and dated boxes: the overlay in operation
+
+Added 2026-12-08 under Decision 94. Dan's governance text above says where the
+overlay may be used and what it may bring. This section says how, because the
+rules in sections 3 to 11 were written for the teaching body and nothing in this
+file addressed a case. The gap showed on Chapter 4's first draft: its opening case
+ran five paragraphs of dates and quotations before the reader learned why any of
+them mattered, and it passed every rule here.
+
+**1. A fact in a case carries its meaning with it.** Every cluster of facts (a
+date, a figure, a quotation) is followed, within a sentence or two, by a sentence
+that says what the fact shows. The facts stay. What they need is the connective
+tissue section 18 already requires of the teaching body. A chronology that stores
+its interpretation for the final paragraph is the thesis-delay the governance text
+bans, applied to a whole case.
+
+**2. The case states its stakes early.** By the end of its second paragraph an
+opening case has told the reader what is at stake and why this episode belongs in
+this chapter. It does not announce the chapter's argument (section 18's ban on
+signposting stands). It shows the business consequence the chapter will explain.
+
+**3. The overlay's tools, inside the guard.** Concrete detail, plain-English
+translation, dry understatement and a short landing sentence are welcome in
+openings, cases and dated boxes. Each is held to the practical test above and to
+C6: understatement never becomes contempt, and euphemism-unmasking names what a
+term hides only where the cited evidence shows it. Actors stay neutral (section
+20). The force comes from the facts, never from the narrator's attitude.
+
+**4. Dated boxes follow the same rule at small scale.** A dated box opens with the
+sentence that says why the evidence is there, then gives the evidence. A box that
+is only a list of dated facts fails rule 1.
+
+**5. How Stage 4 reads it.** The review reads the opening case and every dated box
+against rules 1 to 4 and the practical test, and quotes the weakest passage, as it
+does for C1 to C7. This is graded inside C2 (context and stakes) and C3 (claim
+first), whose wording in the checklists is unchanged.
+
+---
+
 ## Changelog
 
+- **v2.1, 2026-12-08.** Decision 94. Dan's style governance placed at the head of
+  the file verbatim: Concrete Management Prose governs, with *The Big Short* as a
+  limited narrative overlay. Adds section 33 (openings, cases and dated boxes),
+  conflict 5 in section 31, and one line to the section 29 checklist. Filename kept
+  at v2.0 so every reference binds unchanged.
 - **v2.0, 2026-08-19.** Adopted as Decision 71. Consolidates Dan's Concrete
   Management Prose guide with the surviving material from the two retired v1 files.
   Retires the magisterial register, adds C7, restates C3 and C6, resolves the four

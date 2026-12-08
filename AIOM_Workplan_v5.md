@@ -872,6 +872,14 @@ Decisions 22 onward live here.
   mechanisms the provider's conditions make available; Assessment 5 asks for
   the mechanisms the loss makes available, each tied to its THM-007 condition.
   The Consolidated Spec's three matching lines changed with them. Ch4 finding S0-2.
+- **Decision 94. RULED 2026-12-08.** Dan's style governance is folded into the
+  prose standard (v2.1, same file): Concrete Management Prose governs, and *The
+  Big Short* is a limited narrative overlay for openings, cases and dated boxes.
+  His text leads the file verbatim; new section 33 adds the operating rules,
+  chief among them that every cluster of facts in a case says what it shows.
+  Raised from Ch4's opening case, which ran five paragraphs of facts before its
+  point. Re-run matrix: voice standard change, so review applies to unlocked
+  chapters (Ch4, not yet reviewed); Ch1 to Ch3 change only by Dan's amendments.
 
 Also settled, not numbered: theorem panels are labeled "Theorem n" while prose
 cites registry IDs.

@@ -96,6 +96,10 @@ Consolidated Spec B.2 are pointers to it. The rules that bite:
   words, never stack two in one sentence (section 15).
 - **Fifty-year rule:** body prose is timeless. Perishable specifics are
   quarantined in dated cases.
+- **Narrative overlay (Decision 94).** *The Big Short* is a limited overlay for
+  openings, cases and dated boxes; Concrete Management Prose governs where they
+  disagree. Every cluster of facts in a case says what it shows, and the stakes
+  are clear by the second paragraph (standard section 33).
 
 ### Craft: the seven criteria
 
@@ -518,7 +522,7 @@ Each rule below has its incident in `LESSONS.md`.
 | `renumber_stage_folders*.py` | One-time folder migrations (v2, v3, v4). |
 | `AIOM_Prose_Standard_v2.0.md` | THE prose standard. |
 | `AIOM_Process_v4_Proposal_v1.0.md` | The process in force and why. |
-| `AIOM_Workplan_v5.md` | Tracker and **the decision-numbering authority**. Decisions run to 93. |
+| `AIOM_Workplan_v5.md` | Tracker and **the decision-numbering authority**. Decisions run to 94. |
 | `AIOM_Consolidated_Spec_v1.md`, `AIOM_Structure_v1.md`, `AIOM_Exit_Competencies_v1.md` | Specification, structure, the twenty-four competencies. |
 | `AIOM_DESIGN_SPEC.md`, `AIOM_Design_QA_Spec_v1.md` | Design spec; gate spec. |
 | `AIOM_Continuity_Ledger.md`, `AIOM_Claim_Ledger.md`, `AIOM_Source_Ledger.md` | G3 record; W14 record; sources. |
