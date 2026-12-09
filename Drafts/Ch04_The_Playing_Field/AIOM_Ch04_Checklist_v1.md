@@ -106,6 +106,8 @@ Status: [ ]        Date cleared:
 
 Findings:
 
+- S4-0: review package built 2026-12-09 (02_Stage4_Review/AIOM_Ch04_Review_package.md, by build_review.py); waiting on the second-model reply.
+
 ---
 
 ## Stage 6. Author pass

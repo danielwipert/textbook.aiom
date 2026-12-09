@@ -18,6 +18,10 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   print and web (Decision 95); Ch1 to Ch3 figure fills amended via amend.py.
   Web gates and both selftests PASS (115 and 23 controls). Merged to main
   2026-12-09; branch `claude/ch04-plan` is retired once Dan deletes it.
+- **Session 2026-12-09, branch `claude/ch04-review`:** table captions added to
+  Ch4 (print gates PASS); Stage 4 review package built. Waiting on Dan to run it
+  in a second model and save the reply as
+  `02_Stage4_Review/AIOM_Ch04_Review_secondmodel_review.md`.
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -41,8 +45,7 @@ checklist keeps v3 step LABELS so the tools bind unchanged; see its preamble.
 ## Next actions, in order
 
 1. **Chapter 4.** Draft at `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_draft.html`.
-   Next: build the Stage 4 review package (one file, second model, no Claude
-   findings inside), then Dan's sitting 2. Four sources remain snippet-only (Fortune pause, OpenAI
+   Next: the second-model reply, then the sitting 2 package (group gates). Four sources remain snippet-only (Fortune pause, OpenAI
    release notes, OpenAI usage-limits help article, Salesforce newsroom).
    Paywalled for Dan: The Information (margins); SemiAnalysis (Oct 2026).
 
