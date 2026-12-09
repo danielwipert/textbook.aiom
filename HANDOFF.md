@@ -16,8 +16,8 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   Prose standard v2.1 with Dan's style governance (Decision 94); Ch4 opener
   and dated boxes rewritten to it. Paper changed to mauve archive #EFE0E3,
   print and web (Decision 95); Ch1 to Ch3 figure fills amended via amend.py.
-  Web gates and both selftests PASS (115 and 23 controls). Merge to main to
-  publish the new paper.
+  Web gates and both selftests PASS (115 and 23 controls). Merged to main
+  2026-12-09; branch `claude/ch04-plan` is retired once Dan deletes it.
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -69,6 +69,9 @@ time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
 
 Chapter 4 is in flight: add here, one line each, and fix only what blocks.
 
+- **`git_hygiene.py` crashes printing a delete hint** when its merged list holds
+  only the bare `origin` ref (IndexError after the filter). Report above it is
+  right; filter `origin` and `origin/HEAD` too.
 - **`typographic_quotes.py` curls the apostrophe after `</span>` as an OPENING
   quote** ("OpenAI‘s"): found on Ch4, eight cases, fixed by hand. The span.nb
   rule again; add a control.
