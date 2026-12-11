@@ -1,0 +1,3583 @@
+{
+ "source_html": "Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_draft.html",
+ "source_pdf": "build/Ch04.pdf",
+ "block_count": 238,
+ "excluded": [
+  "<section id=\"aiom-sources\">, the Decision 51 source register: machine-read apparatus, deliberately not exposed to a copy edit"
+ ],
+ "figure_text_counts": [
+  22
+ ],
+ "blocks": [
+  {
+   "i": 0,
+   "kind": "PART LABEL",
+   "class": "part-label",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    200,
+    221
+   ],
+   "sha1": "48b83649205858999153ca0de67e01e047e7ab27",
+   "text": "Part II · The Science"
+  },
+  {
+   "i": 1,
+   "kind": "CHAPTER TITLE",
+   "class": "chapter-title",
+   "tag": "h1",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    252,
+    269
+   ],
+   "sha1": "2b68a7ba4b7fbd588a2cfe83321739be030112f2",
+   "text": "The Playing Field"
+  },
+  {
+   "i": 2,
+   "kind": "SLOT",
+   "class": "slot-label",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    298,
+    310
+   ],
+   "sha1": "180538463d11c0f7ea1903cf657cb1a084bcfbd6",
+   "text": "Opening case"
+  },
+  {
+   "i": 3,
+   "kind": "CASE TITLE",
+   "class": "case-title",
+   "tag": "h2",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    338,
+    380
+   ],
+   "sha1": "5b1bf17ec259e8befb90fb1bf7860dd69275125f",
+   "text": "Ninety days of the two-hundred-dollar plan"
+  },
+  {
+   "i": 4,
+   "kind": "PROVENANCE",
+   "class": "provenance",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    408,
+    551
+   ],
+   "sha1": "415a73ed8e7d33ef15dc7398f636f5f20eeab15a",
+   "text": "Dated: September to December 2026. Assembled from OpenAI’s release notes and help pages and from contemporaneous reporting, read December 2026."
+  },
+  {
+   "i": 5,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    561,
+    1953
+   ],
+   "sha1": "6f7e6c45a1e48bd4fb4ce94f3f2403eab753abd4",
+   "text": "In the second week of September 2026, OpenAI stopped selling its most expensive subscription, because the people who already had it were using too much of it. The plan cost two hundred dollars a month and offered twenty times the usage of the twenty-dollar Plus plan. On September 3, the company had released a new model called Astra. Six days later, the OpenAI product executive Thibault Sottiaux wrote that “Demand for Astra is really unprecedented.” He warned that the company “might have to pause new Pro subscriptions for a bit if this continues.” On September 10 it did, explaining that the two-hundred-dollar plan put the most strain on its systems. For a business, it was an odd problem to have: a product used so heavily that selling more of it had become the risk."
+  },
+  {
+   "i": 6,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "fortune-2026-pro-pause",
+   "figure": null,
+   "string": null,
+   "span": [
+    887,
+    987
+   ],
+   "sha1": "dbee47e2881e775174e3281d242c0cc267e13be0",
+   "text": "The pause, and the plan’s usage relative to Plus."
+  },
+  {
+   "i": 7,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "techcrunch-2026-pro-pause",
+   "figure": null,
+   "string": null,
+   "span": [
+    1099,
+    1173
+   ],
+   "sha1": "f4b0729eec878a7ebb0cba83e596bde14f6534bf",
+   "text": "Astra’s launch date."
+  },
+  {
+   "i": 8,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "techcrunch-2026-pro-pause",
+   "figure": null,
+   "string": null,
+   "span": [
+    1484,
+    1594
+   ],
+   "sha1": "4c086d08b45e5ca6d76ff8a4a49977c008efbcb7",
+   "text": "Both quotations, from his post the day before the pause."
+  },
+  {
+   "i": 9,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "techcrunch-2026-pro-pause",
+   "figure": null,
+   "string": null,
+   "span": [
+    1743,
+    1828
+   ],
+   "sha1": "b57ec62b3f093b8ab651c6d22db89d71b02099b8",
+   "text": "The stated reason, as reported."
+  },
+  {
+   "i": 10,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    1962,
+    2871
+   ],
+   "sha1": "63c2c3758052e95389f0beb6df681fcd09547a2a",
+   "text": "The pause was narrow, and the narrowness showed what was scarce. Existing subscribers kept their plans, and the cheaper plans and the developer API stayed on sale. “Priority will always be to keep excellent service for existing users,” Sottiaux wrote. “We wanted to take the smallest step that allows us to continue giving the broadest access possible.” OpenAI was not short of customers. It was short of computing capacity, and it was rationing that capacity by choosing who could buy the plan that consumed the most of it. Over the next ninety days it would adjust the plan in four more ways, and the price would never move. That is Chapter 1’s problem seen from the other side of the counter: a fixed price sitting on top of a cost that moves with use."
+  },
+  {
+   "i": 11,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "techcrunch-2026-pro-pause",
+   "figure": null,
+   "string": null,
+   "span": [
+    2353,
+    2438
+   ],
+   "sha1": "6f3285896bbc31c9e493d84f8c1cad1d17db618e",
+   "text": "Quotations; plans left on sale."
+  },
+  {
+   "i": 12,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    2880,
+    3746
+   ],
+   "sha1": "c27f1428ebacaecbc13624ce9752e839fa39c200",
+   "text": "The plan came back on September 29 at the same price, with less promised inside it. OpenAI announced two cuts, both due on October 30. The usage included for its agent tools, ChatGPT Work and Codex, would fall from twenty times the Plus allowance to ten times. The weekly allowance of messages to the most capable chat model would fall from 200 to 100. The same day, OpenAI introduced a five-hundred-dollar plan with the highest included usage of any of its subscriptions. It was the only Pro plan with Ultrafast, a faster service tier for Astra."
+  },
+  {
+   "i": 13,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "openai-2026-release-notes",
+   "figure": null,
+   "string": null,
+   "span": [
+    3001,
+    3096
+   ],
+   "sha1": "d6843f5fb8b6808e901ba29f68761961ad57f0f6",
+   "text": "The company’s own entry for September 29."
+  },
+  {
+   "i": 14,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "newstack-2026-pro-halved",
+   "figure": null,
+   "string": null,
+   "span": [
+    3651,
+    3739
+   ],
+   "sha1": "bafc8626c99359c6f5d84fa0994dcb85825edee0",
+   "text": "The cut, its date and the new plan."
+  },
+  {
+   "i": 15,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    3755,
+    4198
+   ],
+   "sha1": "a0374a71c6176560100859184e75a42f2630e7c4",
+   "text": "In one announcement the company had done three things: announced a lower cap on what the middle plan covered, offered its heaviest users a plan priced for them, and started selling speed as a separate good. Sottiaux argued that developers would “still get more work done than if you were on the Pro $200 subscription one month ago.”"
+  },
+  {
+   "i": 16,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "newstack-2026-pro-halved",
+   "figure": null,
+   "string": null,
+   "span": [
+    4124,
+    4191
+   ],
+   "sha1": "90eb6fdc4adfc7c9521f643a649e9b7007e465c2",
+   "text": "The quotation."
+  },
+  {
+   "i": 17,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    4207,
+    5104
+   ],
+   "sha1": "ca14b748cdcea571ec0075e108be18644c2b7280",
+   "text": "Subscribers were not persuaded. On October 29, one day before the cuts were due, OpenAI cancelled the reduction to the two-hundred-dollar plan’s agent allowance and doubled the agent allowance on its one-hundred-dollar and five-hundred-dollar plans. Sottiaux wrote that the company had heard its subscribers’ feedback and would not reduce the plan’s limits. The capacity shortage that started the episode had given the provider a reason to cut. The provider withdrew the cut anyway, and gave its subscribers’ reaction as the reason. An instrument a provider has reason to use is not one it is obliged to use."
+  },
+  {
+   "i": 18,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "openai-2026-release-notes",
+   "figure": null,
+   "string": null,
+   "span": [
+    4518,
+    4611
+   ],
+   "sha1": "28cf5411399011e5315efe3c1c7cd862c4ea24b0",
+   "text": "The company’s own entry for October 29."
+  },
+  {
+   "i": 19,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "newstack-2026-shared-limits",
+   "figure": null,
+   "string": null,
+   "span": [
+    4766,
+    4846
+   ],
+   "sha1": "e6488533985181f199c8ac51fd0cc1214a5d817d",
+   "text": "The post, as reproduced."
+  },
+  {
+   "i": 20,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    5113,
+    6140
+   ],
+   "sha1": "031a8a764103872ce2b5573770aadd089b580d7d",
+   "text": "The adjustments did not stop there. OpenAI’s help pages announced that from December, Plus, Pro and Business subscribers would draw on a single allowance shared across ChatGPT and Codex. The allowance would be counted in tokens, with more demanding models and more complex tasks consuming a greater share of it. Quick conversations with the fastest model would not count. The company did not say how large the new allowance would be. Counting in tokens meant counting in the unit in which the provider’s own work is measured. Demanding work would now draw the allowance down faster, and demanding work is where serving a subscriber is likely to cost the provider most."
+  },
+  {
+   "i": 21,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "openai-2026-usage-limits-help",
+   "figure": null,
+   "string": null,
+   "span": [
+    5365,
+    5473
+   ],
+   "sha1": "a9f20e4d8f35940afb8ab8f9da5cc695237f2edc",
+   "text": "The company’s help article on the December change."
+  },
+  {
+   "i": 22,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "newstack-2026-shared-limits",
+   "figure": null,
+   "string": null,
+   "span": [
+    5767,
+    5898
+   ],
+   "sha1": "d56a940a8e4894ab227c4e6e6ea5e235aba654c6",
+   "text": "The plans covered, the token count, the exemption and the undisclosed size."
+  },
+  {
+   "i": 23,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    6149,
+    6947
+   ],
+   "sha1": "f962beef49111824995ad06f705c3401f9cd814f",
+   "text": "Across the ninety days the price never moved, and nearly everything around it did: who could buy the plan, how much it included, which faster service sat beside it, and the unit in which use was counted. Chapter 1 met the same plan in January 2025, when OpenAI’s chief executive said the company was losing money on it because subscribers used it more than the price had assumed. Twenty months later the provider was still fitting the plan to the demand for it. The episode contains four of the five instruments this chapter examines, and one withdrawal. Both need explaining: why providers reach for these instruments, and why reaching for them is never automatic."
+  },
+  {
+   "i": 24,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "altman-2025-pro",
+   "figure": null,
+   "string": null,
+   "span": [
+    6580,
+    6654
+   ],
+   "sha1": "aa4c590bb85c22f15fb12f6264f000f81ef8122a",
+   "text": "The loss and its stated cause."
+  },
+  {
+   "i": 25,
+   "kind": "SECTION HEAD",
+   "class": "section",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    6973,
+    7023
+   ],
+   "sha1": "8c733207ee4bfe595907157e3d7d500e65560da5",
+   "text": "4.1 The provider’s problem"
+  },
+  {
+   "i": 26,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    7033,
+    7473
+   ],
+   "sha1": "3e06e50e11227e8553a4bf790be95132e44bb960",
+   "text": "A provider of AI spends money every time a customer uses its service. Each request runs on processors the provider has bought or rented, draws electricity, occupies memory and moves data across a network. Chapter 1 called each such use a consumption event and examined it from the buyer’s seat. The same event looks different from the provider’s side. For the buyer, it is a piece of work completed. For the provider, it is a cost incurred."
+  },
+  {
+   "i": 27,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    7482,
+    7862
+   ],
+   "sha1": "2452d87917190f2d99b217a04904e26d06ddd256",
+   "text": "Conventional software did not force this distinction, because once a software company has written its product, serving one more user costs it very little. A spreadsheet program does not become more expensive to supply because its owner opens it ten times a day instead of once. That near-zero cost of additional use is what made the flat subscription a natural price for software."
+  },
+  {
+   "i": 28,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    7871,
+    8418
+   ],
+   "sha1": "4a3738cb5490bc7240f892146fe62b6ca20922a6",
+   "text": "AI breaks that arrangement. If each request costs the provider about the same to serve, a subscriber who sends ten times as many requests imposes ten times the cost. A subscriber who runs a long task imposes the cost of every step in it. Under a flat subscription, the provider fixes its revenue when the customer signs. The provider’s cost is then set by what the customer does afterward, which the provider does not control. What looks from the buyer’s seat like a purchase looks from the provider’s seat like an open obligation of unknown size."
+  },
+  {
+   "i": 29,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    8427,
+    8879
+   ],
+   "sha1": "cd18d8650853c15d47445c0b74dca1e918abc4a0",
+   "text": "The registry states the condition in its own terms. A fixed buyer price can hide variable underlying service cost (PROP-014). The buyer sees a fixed charge and concludes that use is free at the margin. The provider knows it is not. Chapter 1’s meter relocation described the buyer’s half of this picture: the meter never disappears, it moves to the provider’s side of the contract. This chapter describes what the provider does with the meter it holds."
+  },
+  {
+   "i": 30,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    8888,
+    9449
+   ],
+   "sha1": "ff894fe041e73c61ae4f3b3bd014c7142e920f0a",
+   "text": "A second constraint sits beside cost. A provider can serve only as much demand as its computing capacity allows at any moment. Where capacity is bought in large blocks and in advance, it cannot be expanded overnight when a popular model launches. When demand exceeds capacity, not every request can be served at once (PROP-132). The opening case shows the consequence. OpenAI’s stated reason for pausing sales was not the plan’s price. It was the strain the plan’s users placed on a capacity the company could not enlarge quickly enough."
+  },
+  {
+   "i": 31,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    9458,
+    9968
+   ],
+   "sha1": "5139a2b07d85a3e19acc467fd3b9a0a594a41c8a",
+   "text": "The resulting position has a name. Provider cost exposure is the extent to which a provider bears costs that rise and fall with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed. A provider selling metered access at a price above its serving cost carries little exposure: each unit of use brings in more than it costs. A provider selling flat subscriptions carries a great deal, because its revenue stays still while its cost moves."
+  },
+  {
+   "i": 32,
+   "kind": "LABEL",
+   "class": "lab",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10016,
+    10026
+   ],
+   "sha1": "bf1be2b7ad07bae2fe92475d10173eb638774def",
+   "text": "Definition"
+  },
+  {
+   "i": 33,
+   "kind": "TERM",
+   "class": "term",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10047,
+    10069
+   ],
+   "sha1": "3a562de42085ad6dc21cad01a0d8a44f7973648f",
+   "text": "Provider cost exposure"
+  },
+  {
+   "i": 34,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10077,
+    10256
+   ],
+   "sha1": "954e074a8a1bbdf11bd2b49bdd7e0634a945baf6",
+   "text": "The extent to which a provider bears costs that vary with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed."
+  },
+  {
+   "i": 35,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10274,
+    10716
+   ],
+   "sha1": "fe62e21da1894202eb83a6138b99b9a2d1ce58cd",
+   "text": "Ongoing exposure of this kind creates pressure to do something about it. The registry’s lemma LEM-008 states the result: a provider carrying ongoing cost to deliver a service is under pressure to recover, reduce, manage, or offset that cost. The lemma is careful about what it does not say. It does not say the provider is losing money, that it will act, or that it will act in any particular way. Pressure is a reason to act, not a decision."
+  },
+  {
+   "i": 36,
+   "kind": "DATED",
+   "class": "date",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10758,
+    10778
+   ],
+   "sha1": "57eafaec2e79445ea2db562df97cbd243b49576c",
+   "text": "Dated: November 2026"
+  },
+  {
+   "i": 37,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    10786,
+    11777
+   ],
+   "sha1": "c091238ee12c82c6728689bc8f809d51a219931f",
+   "text": "Agentic work can raise a provider’s serving cost faster than its revenue, and one provider said so in a document it was legally required to make accurate. Anthropic’s registration statement for its initial public offering, amended in November 2026, warns that agentic products involve “sustained inference sessions that consume significantly more compute per user interaction than single-turn API” requests, so that compute costs “could increase disproportionately relative to the associated revenue.” It reports that “demand for compute has historically exceeded available capacity,” and it describes most of the company’s revenue as consumption-based and “metered in tokens.” It also states plainly: “We have also changed, and may in the future change, usage limits, rate limits, or model and product capabilities.”"
+  },
+  {
+   "i": 38,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "anthropic-2026-s1a",
+   "figure": null,
+   "string": null,
+   "span": [
+    11658,
+    11770
+   ],
+   "sha1": "51923c25dfe3efdef21e79558fa9eefbd7a5cfd8",
+   "text": "Each quotation, from the prospectus summary and the risk factors."
+  },
+  {
+   "i": 39,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    11785,
+    12406
+   ],
+   "sha1": "c67bc8bf4200c8d9ab03182d1e079957647ddc30",
+   "text": "The same filing reported company-wide results for the third quarter of 2026: revenue of about $17 billion, and operating expenses that rose from $10.6 billion in the second quarter to $17.5 billion in the third, turning an operating profit of $974 million into an operating loss of $567 million. These are results for the whole company. They show the scale at which the provider operates, not the cost of serving any one plan."
+  },
+  {
+   "i": 40,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "fortune-2026-anthropic-q3",
+   "figure": null,
+   "string": null,
+   "span": [
+    12118,
+    12268
+   ],
+   "sha1": "de83b7bb226ec042f4ccbb2746f6b8309aa826ab",
+   "text": "Quarterly revenue, operating expenses and operating result, as reported from the amended filing."
+  },
+  {
+   "i": 41,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    12422,
+    12650
+   ],
+   "sha1": "1c2905d6915a3511c954214429e862912dbcbb37",
+   "text": "Agentic work sharpens the problem. A person typing questions consumes capacity at the speed of a person. An agent working through a task consumes it at the speed of a machine, and a flat price does not change when the work does."
+  },
+  {
+   "i": 42,
+   "kind": "SECTION HEAD",
+   "class": "section",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    12676,
+    12734
+   ],
+   "sha1": "d9f27fd6a28b90fc151c0e5b878d1ea75b6d0e9b",
+   "text": "4.2 The usage distribution problem"
+  },
+  {
+   "i": 43,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    12744,
+    13083
+   ],
+   "sha1": "4f4331974658bcb5f43ae51fa2a490d206501ad1",
+   "text": "A flat price is set against expected use, and expected use is an average. Averages hide the problem. A plan can earn a margin across its subscribers as a whole while losing money on a minority whose use dwarfs everyone else’s. When that minority uses more, the whole plan can turn unprofitable while most subscribers change nothing at all."
+  },
+  {
+   "i": 44,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    13092,
+    13542
+   ],
+   "sha1": "5505afec620c7814515396c203d52b642cc073b6",
+   "text": "A gym membership shows the structure. A gym charges every member the same monthly fee. Its costs rise with visits: more members on the floor mean more staff, more equipment wear and more space. If the gym prices the membership on the assumption that most members will visit rarely, those members pay for the few who come every day. The arrangement works because even the most devoted member is limited by the hours in a day and the stamina of a body."
+  },
+  {
+   "i": 45,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    13551,
+    14073
+   ],
+   "sha1": "3d632c94ad986fc6bc2f8bd36da2d091ee2a11c3",
+   "text": "The same logic applies to an AI subscription, up to the point where the analogy stops. An AI subscriber is not limited by stamina. A person can start an agent before leaving the office and let it work all night. A person can run several agents at once. The heaviest subscriber’s use has no natural ceiling, and the provider’s cost follows that use wherever it goes. The question that matters to the provider is therefore not what most subscribers do. It is what the heaviest subscribers do, and how many of them there are."
+  },
+  {
+   "i": 46,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    14082,
+    14561
+   ],
+   "sha1": "44e6b8a5966f5a167f1b1623e93a90551ce90a1f",
+   "text": "Figure 4.1 draws the problem as a usage distribution: the share of subscribers at each level of use, and what each level costs to serve. Each bar shows the monthly cost of serving one subscriber in a band of that distribution, from the lightest users to the heaviest. The horizontal line is the subscription price, the same for every band. Every band whose bar stays below the line earns the provider a margin. Every band whose bar rises above it costs the provider money."
+  },
+  {
+   "i": 47,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    14570,
+    15197
+   ],
+   "sha1": "de6d21ba2ff8416c6bfb6e1053d6c17cbaec9b48",
+   "text": "Two quantities turn the picture into numbers. The first is break-even consumption: the amount of use at which the cost of serving a subscriber equals the subscription price. If the price is p and each unit of use costs the provider c, break-even consumption is p / c. A subscriber who uses less earns the provider a margin. A subscriber who uses more costs it money. The second quantity is the unprofitable subscriber fraction: the share of subscribers whose use exceeds break-even consumption. It tells the provider how much of its subscriber base it is serving at a loss."
+  },
+  {
+   "i": 48,
+   "kind": "FIGURE CAPTION",
+   "class": "",
+   "tag": "figcaption",
+   "sources": null,
+   "figure": 1,
+   "string": null,
+   "span": [
+    17136,
+    17623
+   ],
+   "sha1": "f98e795c69fb5fc4783acbe576e61adb0f8d4f29",
+   "text": "Figure 4.1 Skewed usage under a flat price. The bars show the monthly cost of serving one subscriber in each band of a stylized subscriber base, with each band’s share of subscribers beneath it. The price is the same for every band. The two lightest bands earn a margin, the three heaviest lose money, and the heaviest band’s bar is broken because it is too tall to draw to scale. Constructed for illustration; the same figures are worked in the craft section."
+  },
+  {
+   "i": 49,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 0,
+   "span": [
+    15366,
+    15402
+   ],
+   "sha1": "da37d807e126e00b2e72ec526d2dd87d1fe81455",
+   "text": "MONTHLY COST TO SERVE ONE SUBSCRIBER"
+  },
+  {
+   "i": 50,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 1,
+   "span": [
+    15621,
+    15623
+   ],
+   "sha1": "67fcfaddec4102c49977fd17a1731a9d061fc054",
+   "text": "$0"
+  },
+  {
+   "i": 51,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 2,
+   "span": [
+    15654,
+    15657
+   ],
+   "sha1": "1c114f28cee8b62b2eca49a887a648f8489b63dc",
+   "text": "$30"
+  },
+  {
+   "i": 52,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 3,
+   "span": [
+    15687,
+    15690
+   ],
+   "sha1": "279beb50defead49d9ee86206f40ae60f9dce668",
+   "text": "$60"
+  },
+  {
+   "i": 53,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 4,
+   "span": [
+    15720,
+    15723
+   ],
+   "sha1": "87b3bc30112e64af07f76354336eedd914d1c361",
+   "text": "$90"
+  },
+  {
+   "i": 54,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 5,
+   "span": [
+    15753,
+    15757
+   ],
+   "sha1": "a72ec34d8ffda420ea4bc0e454f1a2613cb1f5bd",
+   "text": "$120"
+  },
+  {
+   "i": 55,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 6,
+   "span": [
+    16421,
+    16430
+   ],
+   "sha1": "e2e442107456b5f256700cceeb6542431fdaab09",
+   "text": "price $30"
+  },
+  {
+   "i": 56,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 7,
+   "span": [
+    16536,
+    16538
+   ],
+   "sha1": "e7487f5266258c93aaa4ecd6536df2d0d88d67ad",
+   "text": "$4"
+  },
+  {
+   "i": 57,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 8,
+   "span": [
+    16570,
+    16573
+   ],
+   "sha1": "2e984e501c67d7ba2772044d91bcf278f85122af",
+   "text": "$15"
+  },
+  {
+   "i": 58,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 9,
+   "span": [
+    16605,
+    16608
+   ],
+   "sha1": "8cfa1c14061487b1bec3d573e487f5123ef446c4",
+   "text": "$40"
+  },
+  {
+   "i": 59,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 10,
+   "span": [
+    16639,
+    16643
+   ],
+   "sha1": "a72ec34d8ffda420ea4bc0e454f1a2613cb1f5bd",
+   "text": "$120"
+  },
+  {
+   "i": 60,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 11,
+   "span": [
+    16672,
+    16676
+   ],
+   "sha1": "bfe2bb5bbae73258b3cde1c362157ab4478624e9",
+   "text": "$500"
+  },
+  {
+   "i": 61,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 12,
+   "span": [
+    16783,
+    16791
+   ],
+   "sha1": "b2a2eddb9f29563becf9ab7b0f07496ff69da5df",
+   "text": "lightest"
+  },
+  {
+   "i": 62,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 13,
+   "span": [
+    16820,
+    16823
+   ],
+   "sha1": "b46da6ec370309b911815fe6408207ff6503e6b6",
+   "text": "50%"
+  },
+  {
+   "i": 63,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 14,
+   "span": [
+    16853,
+    16861
+   ],
+   "sha1": "78cd1257c37fda821c7ab40fa6cff7339858ddba",
+   "text": "moderate"
+  },
+  {
+   "i": 64,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 15,
+   "span": [
+    16891,
+    16894
+   ],
+   "sha1": "842543af295fbc61bab399f67e8baf8fad5354de",
+   "text": "30%"
+  },
+  {
+   "i": 65,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 16,
+   "span": [
+    16924,
+    16929
+   ],
+   "sha1": "7e85183c21f800c0290d27f5c832b77e70a59045",
+   "text": "heavy"
+  },
+  {
+   "i": 66,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 17,
+   "span": [
+    16959,
+    16962
+   ],
+   "sha1": "2b01c5b342fcf518a57727afe96a45be0eddfd2b",
+   "text": "15%"
+  },
+  {
+   "i": 67,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 18,
+   "span": [
+    16992,
+    17002
+   ],
+   "sha1": "296969852cf61c02b1cbe650c30b3ade838599f7",
+   "text": "very heavy"
+  },
+  {
+   "i": 68,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 19,
+   "span": [
+    17032,
+    17034
+   ],
+   "sha1": "24271f9c947655f59a200acffe2fa2edae50e000",
+   "text": "4%"
+  },
+  {
+   "i": 69,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 20,
+   "span": [
+    17064,
+    17072
+   ],
+   "sha1": "f9fcb8f680ab396f9dc54782d83b830077013de0",
+   "text": "heaviest"
+  },
+  {
+   "i": 70,
+   "kind": "FIGURE TEXT",
+   "class": "svg-text",
+   "tag": "text",
+   "sources": null,
+   "figure": 1,
+   "string": 21,
+   "span": [
+    17102,
+    17104
+   ],
+   "sha1": "a78a731c5a6e500a99ac9aab58e38e2b342e4f0d",
+   "text": "1%"
+  },
+  {
+   "i": 71,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    17651,
+    18189
+   ],
+   "sha1": "0ffbef99f2835d4e51d912c5e2658948f3cf80bb",
+   "text": "A small example shows how the two quantities interact with the average. Suppose a subscription costs $30 a month, and each unit of use costs the provider ten cents to serve. Break-even consumption is 300 units. Suppose nine subscribers in ten use 100 units a month, costing $10 each to serve. The tenth uses 1,200 units, costing $120. The average cost of serving a subscriber is $21, so the provider keeps $9 a subscriber after serving cost. One subscriber in ten is unprofitable, and that subscriber alone loses the provider $90 a month."
+  },
+  {
+   "i": 72,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    18198,
+    18724
+   ],
+   "sha1": "9d6f4f75bb109ca73feab400b537233f9eae0bd6",
+   "text": "Now suppose the heaviest subscribers adopt a tool that lets them run work in the background, and their use doubles to 2,400 units. Nothing changes for the other nine. The average cost of serving a subscriber rises to $33, and the plan that earned $9 a subscriber now loses $3. The unprofitable subscriber fraction is still one in ten. The size of that tenth’s consumption is what changed. A provider watching only its average cost would see it rise without seeing why. A provider watching the distribution would see the cause."
+  },
+  {
+   "i": 73,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    18733,
+    18789
+   ],
+   "sha1": "1fb458f08a56f3f30e98fcf7e71934d629fe3978",
+   "text": "The example is constructed. The shape it assumes is not."
+  },
+  {
+   "i": 74,
+   "kind": "DATED",
+   "class": "date",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    18831,
+    18859
+   ],
+   "sha1": "d5153b375a6019c4052262c4c96a717562bdf82f",
+   "text": "Dated: June to December 2026"
+  },
+  {
+   "i": 75,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    18867,
+    19991
+   ],
+   "sha1": "ba793b692a3b332eb1afabdd9154b58c49b75835",
+   "text": "The concentration the example assumes appears in data from a provider, a consultancy and a payments company, each measuring something different. In September 2026, Cursor, which sells a subscription coding tool, published usage data on its own subscribers, the closest of the three to the model in this chapter. Over the preceding 28 days, the top 10 percent of its users had consumed 64 percent of all tokens. Among its most engaged users, 86.6 percent had opened a new agent session while another was still running. In June 2026, Bain & Company reported early data suggesting that the top 5 percent of users in each company “often consume more tokens than the other 95% combined.” Its measure is concentration among a company’s own employees, not among a provider’s customers."
+  },
+  {
+   "i": 76,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "cursor-2026-asymmetry",
+   "figure": null,
+   "string": null,
+   "span": [
+    19442,
+    19552
+   ],
+   "sha1": "30aa1619a01efd72c68fd5ceadbd387561cacc8b",
+   "text": "The token share, the period and the concurrent-agent figure."
+  },
+  {
+   "i": 77,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "bain-2026-token-economics",
+   "figure": null,
+   "string": null,
+   "span": [
+    19790,
+    19888
+   ],
+   "sha1": "ab8a45e50be9c14525b8dc22e39be7347dba8bb2",
+   "text": "The quotation and its framing as early data."
+  },
+  {
+   "i": 78,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    19999,
+    20445
+   ],
+   "sha1": "4904a73adab9bd893cf48f1d57310c46f96561bc",
+   "text": "Ramp, which processes payments to AI vendors, measures something else again: AI spending per employee across businesses. For October 2026, the median business spent $16.22 per employee per month, the top 10 percent began at $361, and the top 1 percent began at $4,467. Ramp did not publish its sample size."
+  },
+  {
+   "i": 79,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "ramp-2026-token-cost",
+   "figure": null,
+   "string": null,
+   "span": [
+    20338,
+    20438
+   ],
+   "sha1": "1c36b006a67ff11a3dcfe47c4b7751aa1c347791",
+   "text": "The three figures, their month and the data source."
+  },
+  {
+   "i": 80,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    20461,
+    20783
+   ],
+   "sha1": "f3e6d6d6b02afb10ba9ce309e77c2dff59a98522",
+   "text": "Together the figures show a consistent shape. Use is concentrated, and the heaviest users in the one provider’s data are running several agents at once. For a provider selling a flat price, that shape is the whole problem: most subscribers can be comfortably profitable while the top of the distribution consumes the pool."
+  },
+  {
+   "i": 81,
+   "kind": "SECTION HEAD",
+   "class": "section",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    20809,
+    20864
+   ],
+   "sha1": "c5ca5c350ef81aeea2b83bfe5c12ce1dd67ee441",
+   "text": "4.3 What the economics supports"
+  },
+  {
+   "i": 82,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    20874,
+    21224
+   ],
+   "sha1": "730136ef066839477da083e821862ca9e6dde501",
+   "text": "A provider facing this problem has a short list of responses. It can count use and charge for it. It can offer different plans for different levels of use. It can cap use. It can decide whose requests are served first when not all can be. Each response is available only when certain conditions hold, and the registry states those conditions exactly."
+  },
+  {
+   "i": 83,
+   "kind": "LABEL",
+   "class": "lab",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    21267,
+    21286
+   ],
+   "sha1": "aaa5317b36efe017073c094f5738b7f2a0413fda",
+   "text": "Theorem 3 · THM-007"
+  },
+  {
+   "i": 84,
+   "kind": "THEOREM STATEMENT",
+   "class": "stmt",
+   "tag": "p",
+   "sources": "registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21307,
+    21375
+   ],
+   "sha1": "d126097e8751a7e4ff37332e8982d56bcb05c837",
+   "text": "Provider Cost Exposure Supports Metered or Constrained Access Design"
+  },
+  {
+   "i": 85,
+   "kind": "THEOREM SCOPE",
+   "class": "cond",
+   "tag": "p",
+   "sources": "registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21396,
+    21437
+   ],
+   "sha1": "96a46d8fc1ba078e8e54aa69ea9d9e4417528fd8",
+   "text": "Within the relevant service boundary, if:"
+  },
+  {
+   "i": 86,
+   "kind": "THEOREM ANTECEDENT",
+   "class": "",
+   "tag": "li",
+   "sources": "i, registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21491,
+    21559
+   ],
+   "sha1": "6be68211e08a9f49319e9428ba85268c2e08f2d3",
+   "text": "a provider incurs ongoing cost exposure in delivering an AI service;"
+  },
+  {
+   "i": 87,
+   "kind": "THEOREM ANTECEDENT",
+   "class": "",
+   "tag": "li",
+   "sources": "ii, registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21597,
+    21630
+   ],
+   "sha1": "a49be737c07d55f34e4c8e838d90b44b317cb053",
+   "text": "cost-recovery pressure may exist;"
+  },
+  {
+   "i": 88,
+   "kind": "THEOREM ANTECEDENT",
+   "class": "",
+   "tag": "li",
+   "sources": "iii, registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21669,
+    21723
+   ],
+   "sha1": "1eeb991470572c08afbf5ad7e3da1895ee67f1a8",
+   "text": "usage or access can be measured or differentiated; and"
+  },
+  {
+   "i": 89,
+   "kind": "THEOREM ANTECEDENT",
+   "class": "",
+   "tag": "li",
+   "sources": "iv, registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21761,
+    21817
+   ],
+   "sha1": "86adb99efc35ebdf7b4e5e693e122de379f6a903",
+   "text": "finite capacity requires allocation under excess demand;"
+  },
+  {
+   "i": 90,
+   "kind": "THEOREM CONSEQUENT",
+   "class": "conseq",
+   "tag": "p",
+   "sources": "registry verbatim, do not edit",
+   "figure": null,
+   "string": null,
+   "span": [
+    21847,
+    22039
+   ],
+   "sha1": "db018490b159fa2774be4d5931341ca64fc4e8f8",
+   "text": "then metered pricing, differentiated access, limits, priority systems, or allocation mechanisms are economically supported mechanisms for recovering, managing, or allocating provider exposure."
+  },
+  {
+   "i": 91,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    22055,
+    22573
+   ],
+   "sha1": "972a3bea037efa8b9df3548bc3cdddb953919971",
+   "text": "Each condition has a plain business meaning. The first says that serving customers keeps costing the provider money, period after period, rather than once at the start. The second says that this cost creates a reason to recover it, the pressure LEM-008 describes. The third says that the provider can tell how much each customer uses, or can tell one kind of customer or request from another. The fourth says that the provider’s capacity can run short, so that someone must decide who is served when demand exceeds it."
+  },
+  {
+   "i": 92,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    22582,
+    23313
+   ],
+   "sha1": "affe1719ddcc84a2e19d81c7dd6da62c7c785906",
+   "text": "The theorem is one claim: when all four conditions hold, all five instruments have an economic basis. To analyze a single instrument, it helps to separate two things the conditions supply. Conditions (i) and (ii) supply the business reason, which is the same for every instrument: an ongoing cost the provider is under pressure to recover. The operating prerequisite differs. Meters, plan tiers and limits need condition (iii), because a provider cannot count, price or cap what it cannot measure or tell apart. Priority and allocation need condition (iv), because deciding who is served first only matters when not everyone can be. The order below follows the conditions, not any sequence in which providers adopt the instruments."
+  },
+  {
+   "i": 93,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    23322,
+    23993
+   ],
+   "sha1": "fa47670723328e3f7642477ba05d28441dfdb329",
+   "text": "Metered pricing depends on measurement, and it takes two forms that move different things. A usage allowance is the amount of use a flat price includes. When the provider counts that allowance in units, such as tokens, it becomes a measured allowance: the subscriber pays the same, but heavier work uses the allowance up faster. A usage charge adds to the invoice for each unit used. Both are metered pricing, which in the registry’s definition records measured units of use and converts them into charges according to stated rates or rules. A measured allowance changes what the flat price buys. A usage charge changes what the customer pays."
+  },
+  {
+   "i": 94,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    24002,
+    24668
+   ],
+   "sha1": "8e491312281742bacb7e1e77d8dd76bdf9fc20c0",
+   "text": "Differentiated access depends on the provider’s ability to tell customers apart. A provider that knows its users fall into bands of consumption can offer a plan for each band and price each plan to the band’s cost. The subscriber who uses ten times as much can be offered a plan that costs more, rather than being carried by everyone else. The provider can also reserve a better grade of the same service, faster or more reliable, for its most expensive plan. The registry’s lemma LEM-012 states the general result: where costs must be recovered and usage can be measured or told apart, pricing mechanisms are available to recover, manage, or allocate that exposure."
+  },
+  {
+   "i": 95,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    24677,
+    25320
+   ],
+   "sha1": "2e3a3bbca6e9ca99ddcf88916383fa59969d302b",
+   "text": "Limits rest on the same prerequisite as meters, because a provider can only stop what it can count. The registry distinguishes two forms. A rate limit counts requests within a short window, such as five hours, and makes the subscriber wait once the count is reached. A usage cap counts total use, in units such as tokens, within a longer window, such as a week, and stops or slows service once it is reached. The two can run side by side over the same period. Enforced as a hard stop, a cap puts a ceiling on what one subscriber can cost the provider. A softer limit, one that slows service or invites an upgrade, bounds that cost less firmly."
+  },
+  {
+   "i": 96,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    25329,
+    26035
+   ],
+   "sha1": "ca78a0bbe1d62a5ae10e8c9496db45d77e745501",
+   "text": "Priority and allocation depend on finite capacity, and they are two different decisions about the same shortage. Picture a provider at its busiest hour. Requests from subscribers already admitted are waiting to be served, and new customers can still sign up. A priority system decides which waiting requests go first, by rule, by price or by plan: a developer who pays more is served sooner, and the rest wait longer. An allocation mechanism decides who gets in at all. The provider can stop admitting new customers to the plan that loads its systems most, as the opening case shows, and so protect service for those already inside. Priority changes the order of the queue. Allocation changes who joins it."
+  },
+  {
+   "i": 97,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    26044,
+    26713
+   ],
+   "sha1": "e62d2aeca3100d00cdf28bd775fbdf32b860dc2c",
+   "text": "The theorem’s boundaries matter as much as its content. It says that these instruments are economically supported, meaning that the provider has an economic reason to use them. It does not say that any provider will or should use them, and it neither ranks them nor claims that they are fair, efficient, profitable or accepted by customers. A provider weighing a limit also weighs other things: the subscribers it might lose, the competitor that has not imposed one, the reputation it will carry. The opening case’s October reversal shows how that weighing can come out. The economics supported the reduction. The provider withdrew it, citing its subscribers’ feedback."
+  },
+  {
+   "i": 98,
+   "kind": "SECTION HEAD",
+   "class": "section",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    26739,
+    26796
+   ],
+   "sha1": "3054957a705e00505f6f56b0995e31d20cbfd008",
+   "text": "4.4 The instruments in the market"
+  },
+  {
+   "i": 99,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    26806,
+    26985
+   ],
+   "sha1": "0be9660423a8c6cfddfcfb9b223106707697187b",
+   "text": "The opening case alone contains four of the five instruments. Table 4.1 places each event from the case against the instrument it represents and the condition it needs to operate."
+  },
+  {
+   "i": 100,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27026,
+    27051
+   ],
+   "sha1": "a277f58658586df6e5faeb118c48e5d1b6fd88cf",
+   "text": "Event in the opening case"
+  },
+  {
+   "i": 101,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27060,
+    27070
+   ],
+   "sha1": "f05f363353e33158013fc10345da8b9e9beb7bad",
+   "text": "Instrument"
+  },
+  {
+   "i": 102,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27079,
+    27101
+   ],
+   "sha1": "2116e41ee9f017dd3ef03a31366e2f19f993e4fa",
+   "text": "Operating prerequisite"
+  },
+  {
+   "i": 103,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27136,
+    27201
+   ],
+   "sha1": "bee694a278737c5cf4ca73d7ffeaac0b044320a4",
+   "text": "New sign-ups to the plan that loaded the systems most were paused"
+  },
+  {
+   "i": 104,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27210,
+    27220
+   ],
+   "sha1": "1b5c021aee14bea734803bc4262d3ac794a7f664",
+   "text": "Allocation"
+  },
+  {
+   "i": 105,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27229,
+    27262
+   ],
+   "sha1": "5b7053688266dcd75e0345f5c0b84e9154e139fe",
+   "text": "(iv) Capacity ran short of demand"
+  },
+  {
+   "i": 106,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27281,
+    27342
+   ],
+   "sha1": "2b64e76e40fd6196df03655e34967e49beb15570",
+   "text": "Plans at $100, $200 and $500, each with a different allowance"
+  },
+  {
+   "i": 107,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27351,
+    27372
+   ],
+   "sha1": "6108e651f968f8f8b435ccd6aa6ec6ef3aa0180f",
+   "text": "Differentiated access"
+  },
+  {
+   "i": 108,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27381,
+    27429
+   ],
+   "sha1": "43dd4677c9eae4ffc67cc6850ed1b67bcec6cdc1",
+   "text": "(iii) Customers can be told apart by consumption"
+  },
+  {
+   "i": 109,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27448,
+    27508
+   ],
+   "sha1": "03079dc71fa9a9aab43bfbe33eb3ddd420fd878b",
+   "text": "A faster service tier sold only with the most expensive plan"
+  },
+  {
+   "i": 110,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27517,
+    27538
+   ],
+   "sha1": "6108e651f968f8f8b435ccd6aa6ec6ef3aa0180f",
+   "text": "Differentiated access"
+  },
+  {
+   "i": 111,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27547,
+    27601
+   ],
+   "sha1": "0f1c1032c9b0ce417bc90de5eb586c3e6a4ade29",
+   "text": "(iii) Speed can be sold as a separate grade of service"
+  },
+  {
+   "i": 112,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27620,
+    27698
+   ],
+   "sha1": "e26bfd3a0219662a0d2caf3c3c9a5d774a4e4006",
+   "text": "A lower cap on the middle plan’s agent allowance, announced and then withdrawn"
+  },
+  {
+   "i": 113,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27707,
+    27712
+   ],
+   "sha1": "24d948e4bdbe5b8224bbc0dfbab1923fab00b98e",
+   "text": "Limit"
+  },
+  {
+   "i": 114,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27721,
+    27775
+   ],
+   "sha1": "e9f32577829168ba2401263de7c3c7288f3775ca",
+   "text": "(iii) Each subscriber’s use can be counted and stopped"
+  },
+  {
+   "i": 115,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27794,
+    27845
+   ],
+   "sha1": "5664b1dd11a925c63ccb262dc8c456e8d76ac530",
+   "text": "One allowance counted in tokens across two products"
+  },
+  {
+   "i": 116,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27854,
+    27892
+   ],
+   "sha1": "6599daf838e0bdf316798bec0d84a0fd3dfdd7fb",
+   "text": "Metered pricing (a measured allowance)"
+  },
+  {
+   "i": 117,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27901,
+    27943
+   ],
+   "sha1": "fa06668e1220296aa08656bc08bcd14560c358a7",
+   "text": "(iii) Use can be measured in a common unit"
+  },
+  {
+   "i": 118,
+   "kind": "BODY",
+   "class": "caption",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    27991,
+    28162
+   ],
+   "sha1": "e894fd9c4431d16ddbb31ff8ef1342852c530645",
+   "text": "Table 4.1. The opening case, event by event. Conditions (i) and (ii) supply the reason for every instrument; the last column shows the condition each one needs to operate."
+  },
+  {
+   "i": 119,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    28171,
+    28603
+   ],
+   "sha1": "e1e1a18de7e0c2f94931083af80ca1797eed1980",
+   "text": "Each row records a distinct decision. The tiers priced heavier use separately instead of spreading it across every subscriber. The limit, announced and then withdrawn, would have changed what the middle plan delivered without changing its price. The pause gave scarce capacity to existing subscribers ahead of new ones. Priority, the fifth instrument, does not appear in the case. It appears in the developer market described below."
+  },
+  {
+   "i": 120,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    28612,
+    29509
+   ],
+   "sha1": "47c41b8f5871c96abfd4888e7cc3414e47d0e6ba",
+   "text": "Chapter 1 named four instruments a provider can use when consumption outruns the assumption built into a flat price: raise the subscription price, charge for usage above an allowance, redefine the allowance in tokens or credits, or cap consumption outright. Each changes the existing bargain in a different way. Repricing the same plan changes what every subscriber pays and leaves what they get untouched. Offering a different tier leaves the old bargain in place and gives heavy users a new one to move to, which is differentiated access. Charging for units beyond an included allowance keeps the price for most subscribers and bills only the use that exceeds it, which is a usage charge. Redefining the allowance in tokens creates a measured allowance, and an outright cap is a limit. The opening case used a new tier, a measured allowance and a proposed limit, and held the price itself fixed."
+  },
+  {
+   "i": 121,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    29518,
+    30042
+   ],
+   "sha1": "3063190f3f60051ebff441092991f52225b2b47a",
+   "text": "Priority takes a sharper form for developers than for subscribers. Providers sell their capacity to developers at several speeds, called service tiers, each with its own price. Priority processing, the fastest standard tier, serves a request ahead of standard work at a premium. Slower tiers cost less, because the provider can run that work when capacity is idle. The menu turns the provider’s capacity problem into a set of prices, and it hands the buyer a decision about which work is worth paying to hurry."
+  },
+  {
+   "i": 122,
+   "kind": "DATED",
+   "class": "date",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    30084,
+    30104
+   ],
+   "sha1": "7c7f10b327df4eabeee186961b20a950bb3f88bd",
+   "text": "Dated: December 2026"
+  },
+  {
+   "i": 123,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    30112,
+    31519
+   ],
+   "sha1": "07ba0f9f367f700aa67cad366eafb843cd802645",
+   "text": "Two providers sell their capacity at different speeds and prices. In December 2026, OpenAI’s API pricing documentation listed Standard, Batch, Flex, Fast and Ultrafast processing. Fast mode, renamed from Priority processing on July 30, 2026, was chosen request by request through a parameter named service_tier and billed “at a premium relative to Standard processing rates.” The premium bought speed, not volume: Fast mode’s rate limits were shared with the other tiers, so paying more did not raise how many requests a developer could send. Waiting worked the other way. The same documentation listed a discount for background requests that could wait two or eight hours, and described its Flex tier as winding down. Google’s Gemini API pricing page listed Standard, Batch, Flex and Priority processing for its paid models and described Batch as a “50% cost reduction.”"
+  },
+  {
+   "i": 124,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "openai-2026-fast-mode",
+   "figure": null,
+   "string": null,
+   "span": [
+    30712,
+    30841
+   ],
+   "sha1": "49ee3cfaab0b7b661b7d2d948727797c1b9e6807",
+   "text": "The description, the invocation, the premium, the rename and the shared limits."
+  },
+  {
+   "i": 125,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "openai-2026-api-pricing-docs",
+   "figure": null,
+   "string": null,
+   "span": [
+    31065,
+    31182
+   ],
+   "sha1": "24a2776dca27b8385eed1b60c30a7b46fca2038d",
+   "text": "The tiers listed, Flex’s status and the background discount."
+  },
+  {
+   "i": 126,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "google-2026-gemini-pricing",
+   "figure": null,
+   "string": null,
+   "span": [
+    31405,
+    31512
+   ],
+   "sha1": "a2ca24c2d09fc502ae2ce0915dfc58a799c997db",
+   "text": "The four processing modes and the Batch description."
+  },
+  {
+   "i": 127,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    31535,
+    31961
+   ],
+   "sha1": "b1df689430711fa022096b97a2229b12c405d59c",
+   "text": "A usage charge is the form of metered pricing that moves the variation in cost onto the buyer’s invoice. Under a flat price, the buyer’s cost is known in advance and the provider carries the variation. Under a usage charge, the buyer carries it. A provider can apply a usage charge not only to individual subscribers but to whole companies, by pricing a seat for access and charging separately for the use each seat generates."
+  },
+  {
+   "i": 128,
+   "kind": "DATED",
+   "class": "date",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    32003,
+    32023
+   ],
+   "sha1": "7c7f10b327df4eabeee186961b20a950bb3f88bd",
+   "text": "Dated: December 2026"
+  },
+  {
+   "i": 129,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    32031,
+    32608
+   ],
+   "sha1": "3c10d5d7fe1000c82ac47dec42e89bc01932dcde",
+   "text": "One provider now meters a whole company’s use while still charging for its seats. In December 2026, Anthropic’s pricing page described its Enterprise plan as “Seat price + usage at API rates.” Each seat cost twenty dollars a month, billed annually, with a minimum of twenty seats, and the page noted that “Usage cost scales with model and task.” The seat buys access. Billable usage is charged separately, at API rates."
+  },
+  {
+   "i": 130,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "anthropic-2026-pricing",
+   "figure": null,
+   "string": null,
+   "span": [
+    32435,
+    32527
+   ],
+   "sha1": "3ff23c1a93e1f1885d5c97a806179707d4b7d784",
+   "text": "The Enterprise terms and both quotations."
+  },
+  {
+   "i": 131,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    32623,
+    33137
+   ],
+   "sha1": "257dfc97bf164b6142ff2fb2e7a56a60c1b42619",
+   "text": "The market has also moved beyond the theorem’s list. THM-007 names five instruments, and every one of them leaves the provider charging for use or for access. A sixth arrangement inverts that relationship. Under outcome pricing, the provider charges for a result, such as a resolved customer inquiry, and absorbs the cost of whatever use the result required. The provider takes on the variable cost that the other instruments push toward the buyer. In exchange, the provider defines the unit that is billed."
+  },
+  {
+   "i": 132,
+   "kind": "DATED",
+   "class": "date",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    33179,
+    33203
+   ],
+   "sha1": "dfe134c713695de40840a99ef773db1c918de129",
+   "text": "Dated: June to July 2026"
+  },
+  {
+   "i": 133,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    33211,
+    34276
+   ],
+   "sha1": "fd6961c3356ab238fc28bc6f20d78407a4b50f03",
+   "text": "Outcome pricing hands the provider the definition of what is billed, and one provider’s terms show how much that definition carries. In June 2026, Salesforce announced a customer-service agent priced at $2 per successful resolution, generally available from July. A company executive told CIO.com that Salesforce would count a resolution as successful when the customer’s question did not need to be escalated to a human. Activity within a ten-minute window on a call counted as a single resolution, however many questions the agent answered, and customers bought resolutions in prepaid packs of at least 1,000. Each term does a job. Escalation decides which conversations are billable, the clock decides how many resolutions a conversation counts as, and the minimum pack sets how much the buyer commits before any resolution occurs."
+  },
+  {
+   "i": 134,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "cio-2026-help-agent",
+   "figure": null,
+   "string": null,
+   "span": [
+    33926,
+    34046
+   ],
+   "sha1": "1bd95865ec2d1e976a0dd15c39a4ce8dd89b30ca",
+   "text": "The price, the definition, the window, the minimum and the availability."
+  },
+  {
+   "i": 135,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    34292,
+    34787
+   ],
+   "sha1": "e9b9003dbd6a35f97331bdd6f6247beff80e9086",
+   "text": "Outcome pricing removes the buyer’s exposure to consumption and replaces it with exposure to a definition. If the provider’s definition of a resolution matches the buyer’s, the two agree on what can be billed, though the prepaid commitment remains. If the definitions differ, the buyer pays for outcomes it would not have counted, or fails to pay for outcomes it values. THM-007 makes no claim about this arrangement. It is the same provider problem, answered one step beyond the theorem’s list."
+  },
+  {
+   "i": 136,
+   "kind": "SECTION HEAD",
+   "class": "section",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    34813,
+    34872
+   ],
+   "sha1": "f94d8f78cc99c3d74ad991b8438aa9ed01768a82",
+   "text": "4.5 What the buyer can do with this"
+  },
+  {
+   "i": 137,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    34882,
+    35711
+   ],
+   "sha1": "e5ef763008e2e410aeeb19698e468a931e93d4c7",
+   "text": "This chapter has looked at the market from the provider’s seat, and the view leaves the buyer three questions that later chapters answer. The first is whether the buyer can keep its own count of what it consumes, in tokens, requests or completed tasks, instead of relying on the provider’s bill. Chapter 8 builds that record. The second is which of the provider’s instruments to evaluate and negotiate before signing. Chapter 7 takes up the evaluation and Chapter 14 the contract, and Chapter 11 shows how a buyer reallocates its work when a provider tightens a limit in the middle of a quarter. The third is who defines the billable unit when a provider charges for outcomes, which Chapter 14 also takes up. All three start from the same place: a buyer that records its own use can see what the provider’s terms are doing to it."
+  },
+  {
+   "i": 138,
+   "kind": "SLOT",
+   "class": "slot-label",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    35739,
+    35752
+   ],
+   "sha1": "d487cd15437494b45d1fc396dd6ebc686ab6428c",
+   "text": "Craft section"
+  },
+  {
+   "i": 139,
+   "kind": "CASE TITLE",
+   "class": "case-title",
+   "tag": "h2",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    35780,
+    35807
+   ],
+   "sha1": "1980cdf14784ed230facdfa7375b6e542259b93d",
+   "text": "The stylized provider model"
+  },
+  {
+   "i": 140,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    35817,
+    36664
+   ],
+   "sha1": "ef8bf95f02c58c8e7c55437997de4ae1e3fce202",
+   "text": "A provider deciding whether a flat price still works needs to know whether that price covers the use it must serve, across every subscriber who pays it. The stylized provider model is a five-step calculation that answers that question and shows which instruments the shape of the answer makes available. It needs three inputs: the subscription price, the cost of serving one unit of use, and the share of subscribers at each level of use. Its result is contribution after serving cost: revenue less the cost of serving the use, before capacity commitments and the provider’s other costs. A real provider does not publish its distribution, so the model is a tool for reasoning about a provider’s position, not a forecast of its accounts. Its value to a buyer is that it explains the terms a provider sets and the pressure behind them."
+  },
+  {
+   "i": 141,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    36673,
+    36928
+   ],
+   "sha1": "17c30f6086c6bb24e568c2c98766a6e96d589e0c",
+   "text": "The worked example uses the stylized subscriber base drawn in Figure 4.1. The subscription price is $30 a month. Each unit of use costs the provider ten cents. Table 4.2 sets out the five bands of subscribers. The figures are constructed for illustration."
+  },
+  {
+   "i": 142,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    36969,
+    36973
+   ],
+   "sha1": "895f49cf2852b3d72847bd8f71a7dbf57ebe0148",
+   "text": "Band"
+  },
+  {
+   "i": 143,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    36982,
+    37002
+   ],
+   "sha1": "6e40e18ef7459d582cfe14589d12a86b80b7d866",
+   "text": "Share of subscribers"
+  },
+  {
+   "i": 144,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37011,
+    37026
+   ],
+   "sha1": "4ccbba503f26cccd6ed996f56b3a5802cd66dc1c",
+   "text": "Units per month"
+  },
+  {
+   "i": 145,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37035,
+    37048
+   ],
+   "sha1": "dbcdbfdcab616235f272eb31a4a4484858d05a96",
+   "text": "Cost to serve"
+  },
+  {
+   "i": 146,
+   "kind": "TABLE HEADING",
+   "class": "",
+   "tag": "th",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37057,
+    37084
+   ],
+   "sha1": "9582b42f2f798b1a7b13a321cd058bc55695fc26",
+   "text": "Contribution per subscriber"
+  },
+  {
+   "i": 147,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37119,
+    37127
+   ],
+   "sha1": "1bcd5e0054a57a890b60f600b2983e97b82a0980",
+   "text": "Lightest"
+  },
+  {
+   "i": 148,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37136,
+    37139
+   ],
+   "sha1": "b46da6ec370309b911815fe6408207ff6503e6b6",
+   "text": "50%"
+  },
+  {
+   "i": 149,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37148,
+    37150
+   ],
+   "sha1": "af3e133428b9e25c55bc59fe534248e6a0c0f17b",
+   "text": "40"
+  },
+  {
+   "i": 150,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37159,
+    37161
+   ],
+   "sha1": "e7487f5266258c93aaa4ecd6536df2d0d88d67ad",
+   "text": "$4"
+  },
+  {
+   "i": 151,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37170,
+    37173
+   ],
+   "sha1": "9300da66e3d029ef4c6923aef72a7ebc9a7ceadf",
+   "text": "$26"
+  },
+  {
+   "i": 152,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37192,
+    37200
+   ],
+   "sha1": "ea8b09c2354b17c2a83673437d6380be0e7b8c73",
+   "text": "Moderate"
+  },
+  {
+   "i": 153,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37209,
+    37212
+   ],
+   "sha1": "842543af295fbc61bab399f67e8baf8fad5354de",
+   "text": "30%"
+  },
+  {
+   "i": 154,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37221,
+    37224
+   ],
+   "sha1": "13682ac418603aa0966369d46bbf282f562acf47",
+   "text": "150"
+  },
+  {
+   "i": 155,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37233,
+    37236
+   ],
+   "sha1": "2e984e501c67d7ba2772044d91bcf278f85122af",
+   "text": "$15"
+  },
+  {
+   "i": 156,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37245,
+    37248
+   ],
+   "sha1": "2e984e501c67d7ba2772044d91bcf278f85122af",
+   "text": "$15"
+  },
+  {
+   "i": 157,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37267,
+    37272
+   ],
+   "sha1": "84d7adf04f3b68b48109b36e75126dd866ae0479",
+   "text": "Heavy"
+  },
+  {
+   "i": 158,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37281,
+    37284
+   ],
+   "sha1": "2b01c5b342fcf518a57727afe96a45be0eddfd2b",
+   "text": "15%"
+  },
+  {
+   "i": 159,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37293,
+    37296
+   ],
+   "sha1": "ab7f7b955330dc8dcd7f8ae3d9689ffa32bf10d5",
+   "text": "400"
+  },
+  {
+   "i": 160,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37305,
+    37308
+   ],
+   "sha1": "8cfa1c14061487b1bec3d573e487f5123ef446c4",
+   "text": "$40"
+  },
+  {
+   "i": 161,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37317,
+    37321
+   ],
+   "sha1": "d2cf996425f9617c1e84e341e59b6f561863019d",
+   "text": "-$10"
+  },
+  {
+   "i": 162,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37340,
+    37350
+   ],
+   "sha1": "5b5f53b0ca91a30ab70dcc7dc5b9204df0289be3",
+   "text": "Very heavy"
+  },
+  {
+   "i": 163,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37359,
+    37361
+   ],
+   "sha1": "24271f9c947655f59a200acffe2fa2edae50e000",
+   "text": "4%"
+  },
+  {
+   "i": 164,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37370,
+    37375
+   ],
+   "sha1": "65be5d363d5354f76af4106c829bdf180153565d",
+   "text": "1,200"
+  },
+  {
+   "i": 165,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37384,
+    37388
+   ],
+   "sha1": "a72ec34d8ffda420ea4bc0e454f1a2613cb1f5bd",
+   "text": "$120"
+  },
+  {
+   "i": 166,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37397,
+    37401
+   ],
+   "sha1": "dc94618f8b438bbaf81ce575b8dfd50dd12ea0e3",
+   "text": "-$90"
+  },
+  {
+   "i": 167,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37420,
+    37428
+   ],
+   "sha1": "4bc8aaa274c91c2b6654a33f5766b278a45c2c48",
+   "text": "Heaviest"
+  },
+  {
+   "i": 168,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37437,
+    37439
+   ],
+   "sha1": "a78a731c5a6e500a99ac9aab58e38e2b342e4f0d",
+   "text": "1%"
+  },
+  {
+   "i": 169,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37448,
+    37453
+   ],
+   "sha1": "23a6fe5ed1d2cc070e4e45b92e4e5018e55ea278",
+   "text": "5,000"
+  },
+  {
+   "i": 170,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37462,
+    37466
+   ],
+   "sha1": "bfe2bb5bbae73258b3cde1c362157ab4478624e9",
+   "text": "$500"
+  },
+  {
+   "i": 171,
+   "kind": "TABLE CELL",
+   "class": "",
+   "tag": "td",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37475,
+    37480
+   ],
+   "sha1": "63f874d2cea377bb4f687b2937bcc3dae5bc339a",
+   "text": "-$470"
+  },
+  {
+   "i": 172,
+   "kind": "BODY",
+   "class": "caption",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37528,
+    37640
+   ],
+   "sha1": "0caaca31480c10de109c2098780b935ec3532843",
+   "text": "Table 4.2. The stylized subscriber base. Constructed for illustration; the same figures are drawn in Figure 4.1."
+  },
+  {
+   "i": 173,
+   "kind": "BODY",
+   "class": "diagnostic",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37668,
+    37877
+   ],
+   "sha1": "9fc92b3d88fb1c03570d86ee40dbdda30aac1393",
+   "text": "Step 1. Compute break-even consumption. Divide the price by the cost of serving one unit. Here, $30 divided by ten cents is 300 units a month. Every subscriber who uses more than 300 units is served at a loss."
+  },
+  {
+   "i": 174,
+   "kind": "BODY",
+   "class": "diagnostic",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    37905,
+    38115
+   ],
+   "sha1": "be651fdcf71cd45b78ec0c6a7061cbc964c36516",
+   "text": "Step 2. Compute the unprofitable subscriber fraction. Add the shares of every band above break-even. The heavy, very heavy and heaviest bands all exceed 300 units, so 20 percent of subscribers are unprofitable."
+  },
+  {
+   "i": 175,
+   "kind": "BODY",
+   "class": "diagnostic",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    38143,
+    38631
+   ],
+   "sha1": "7586d70c67a38cadd2f7b09f53861a016d10c5ed",
+   "text": "Step 3. Compute the expected contribution after serving cost, per subscriber and per 10,000 subscribers. Weight each band’s cost by its share: 0.50 × $4 + 0.30 × $15 + 0.15 × $40 + 0.04 × $120 + 0.01 × $500 = $22.30. Expected contribution is $30 less $22.30, or $7.70 a subscriber, and $77,000 a month for every 10,000 subscribers. The total hides the split. The lightest and moderate bands earn $175,000. The three heavy bands lose $98,000, and the heaviest 1 percent alone lose $47,000."
+  },
+  {
+   "i": 176,
+   "kind": "BODY",
+   "class": "diagnostic",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    38659,
+    39879
+   ],
+   "sha1": "4ac16b8b2a97192913ec9e6f97de047fceecb5c3",
+   "text": "Step 4. Identify which instruments the shape of the loss makes available, and the operating prerequisite each one needs. Start with the concentration. The top 5 percent of subscribers account for 44 percent of the provider’s serving cost, and the top 1 percent for 22 percent. Then test the plan’s sensitivity to that concentration. If the heaviest band’s use triples to 15,000 units, which agents running in the background make plausible, the expected cost rises to $32.30 and the plan loses $23,000 a month for every 10,000 subscribers. One subscriber in a hundred has turned the plan’s contribution from positive to negative. Now assume the provider can see and enforce each subscriber’s use. That prerequisite, condition (iii), makes three instruments available: a measured allowance or a usage charge, a separate plan for the heavy bands, and a limit set above the moderate band’s use, which would bound the loss without touching most subscribers. Priority and allocation need a different fact, condition (iv): that demand exceeds capacity at some hour. Monthly usage shares cannot show that, and excess demand at a peak can come from any mix of subscribers, not only the heaviest. It has to be observed separately."
+  },
+  {
+   "i": 177,
+   "kind": "BODY",
+   "class": "diagnostic",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    39907,
+    40764
+   ],
+   "sha1": "0cd4f7ba52bcb830b521ecd4388bdac61cc211f6",
+   "text": "Step 5. Map one dated episode onto the analysis. Name the instruments the episode contains, and the condition each one needed. The opening case shows four. A plan whose users strained capacity had sales paused (allocation, condition iv). A higher-priced plan with a faster service tier was added for heavy users (differentiated access, condition iii). The middle plan’s agent allowance was to be cut, and the cut was withdrawn before it took effect (a limit, condition iii, withdrawn after subscribers objected). The allowance was then recounted in tokens (a measured allowance, condition iii). Conditions (i) and (ii) supplied the reason for all four. Record what the episode does not show as well: the provider’s distribution of use and its cost per unit are not public, so the mapping identifies the instruments without confirming the provider’s numbers."
+  },
+  {
+   "i": 178,
+   "kind": "SECTION HEAD",
+   "class": "tail-head",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    40822,
+    40837
+   ],
+   "sha1": "95c5839deff5a70961a66d3289da93102d108a3f",
+   "text": "Chapter summary"
+  },
+  {
+   "i": 179,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    40869,
+    41193
+   ],
+   "sha1": "4802ca91f0ef04144b9a3d85eac78493dd63c4ed",
+   "text": "A provider of AI incurs a cost every time a customer uses its service. Under a flat subscription, the provider’s revenue is fixed when the customer signs, while its cost is set by what the customer does afterward. Its capacity is finite. Together these conditions create provider cost exposure and the pressure to manage it."
+  },
+  {
+   "i": 180,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    41202,
+    41517
+   ],
+   "sha1": "55837a596abad093a3cc9d406ddeb217431b9d5c",
+   "text": "Usage is concentrated. A small share of users accounts for most of the consumption, and the heaviest users in the reported data run several agents at once. A flat price can therefore earn a margin across its subscribers as a whole while losing money on the heaviest, and the heaviest decide the provider’s exposure."
+  },
+  {
+   "i": 181,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    41526,
+    41873
+   ],
+   "sha1": "045f17b311a9d373079469160f2f9600a9c8a713",
+   "text": "Break-even consumption and the unprofitable subscriber fraction turn the distribution into numbers, and the numbers show where the risk sits. In the chapter’s example, one subscriber in ten stays loss-making while the plan swings from a $9 margin to a $3 loss per subscriber, because that tenth’s use doubled while everyone else’s stayed the same."
+  },
+  {
+   "i": 182,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    41882,
+    42337
+   ],
+   "sha1": "e79ca925e29d6c7895dac16f7138405fcebfae82",
+   "text": "THM-007 states the conditions under which metered pricing, differentiated access, limits, priority systems and allocation have an economic basis. Ongoing cost and the pressure to recover it supply the reason for every instrument. Meters, tiers and limits also need use that can be measured or told apart, and priority and allocation need capacity that runs short. The theorem explains why the instruments appear. It does not predict, rank or endorse them."
+  },
+  {
+   "i": 183,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    42346,
+    42709
+   ],
+   "sha1": "3ebf89a47490b04785fba8ced7fb26f1e47b9d02",
+   "text": "Every instrument can be found in the market, and one provider used four of them within one quarter. Metered pricing takes two forms: a measured allowance changes what a flat price buys, and a usage charge changes what the buyer pays. Outcome pricing goes beyond the theorem’s list: the provider absorbs the cost of use and, in exchange, defines the unit it bills."
+  },
+  {
+   "i": 184,
+   "kind": "SECTION HEAD",
+   "class": "keyterms-head",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    42787,
+    42796
+   ],
+   "sha1": "b1fd76d6a6f39d6b99354a8017678be77dbfab6d",
+   "text": "Key terms"
+  },
+  {
+   "i": 185,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    42878,
+    42900
+   ],
+   "sha1": "3a562de42085ad6dc21cad01a0d8a44f7973648f",
+   "text": "Provider cost exposure"
+  },
+  {
+   "i": 186,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    42917,
+    43096
+   ],
+   "sha1": "954e074a8a1bbdf11bd2b49bdd7e0634a945baf6",
+   "text": "The extent to which a provider bears costs that vary with its customers’ use, and with the capacity that use requires, rather than with the revenue those customers have committed."
+  },
+  {
+   "i": 187,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43161,
+    43183
+   ],
+   "sha1": "6d8a0681a3006b877499865d755a6a6f3fdd3411",
+   "text": "Break-even consumption"
+  },
+  {
+   "i": 188,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43200,
+    43348
+   ],
+   "sha1": "712e48a62f83bcecaf7dacf32b7ae9973802ca11",
+   "text": "The amount of use at which the cost of serving a subscriber equals the subscription price: the price divided by the cost of serving one unit of use."
+  },
+  {
+   "i": 189,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43413,
+    43445
+   ],
+   "sha1": "b08662851fd0708063a048e8f447ece63c923ff1",
+   "text": "Unprofitable subscriber fraction"
+  },
+  {
+   "i": 190,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43462,
+    43648
+   ],
+   "sha1": "e29d19c4acd671d98ae58606193d7edaee772955",
+   "text": "The share of a provider’s subscribers whose use exceeds break-even consumption. It shows how much of the subscriber base the provider serves at a loss, though not how large that loss is."
+  },
+  {
+   "i": 191,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43713,
+    43731
+   ],
+   "sha1": "a0350dcdaf3496be91f3f4fed73a8af7d2ed8726",
+   "text": "Usage distribution"
+  },
+  {
+   "i": 192,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43748,
+    43843
+   ],
+   "sha1": "ad58011796fec6488709944bc6ee422a8e640d4a",
+   "text": "The share of a provider’s subscribers at each level of use, and what each level costs to serve."
+  },
+  {
+   "i": 193,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43908,
+    43923
+   ],
+   "sha1": "6a95b40eee7fdefba604f1965dcce7bb4043ef56",
+   "text": "Metered pricing"
+  },
+  {
+   "i": 194,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    43940,
+    44110
+   ],
+   "sha1": "7d340d04224d0c3cfa524f4c5330feca0c778212",
+   "text": "Pricing that records measured units of use and converts them into charges according to stated rates or rules. It takes two forms: a measured allowance and a usage charge."
+  },
+  {
+   "i": 195,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44175,
+    44190
+   ],
+   "sha1": "c65563e7e096478dca5740a73a4979549f51a3f3",
+   "text": "Usage allowance"
+  },
+  {
+   "i": 196,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44207,
+    44352
+   ],
+   "sha1": "13cd33216a2fe84a445e459f9c76f5c820535bec",
+   "text": "The amount of use a flat price includes. What happens when it runs out (a wait, a slower service, an upgrade or a charge) is part of the bargain."
+  },
+  {
+   "i": 197,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44417,
+    44435
+   ],
+   "sha1": "481a77e8622b29f42d441cb1a3c43fc5470dd776",
+   "text": "Measured allowance"
+  },
+  {
+   "i": 198,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44452,
+    44586
+   ],
+   "sha1": "55b2277693a07093dfef683ec5bf41e7abe2cf07",
+   "text": "A usage allowance counted in units, such as tokens. The subscriber pays the same price, but heavier work uses the allowance up faster."
+  },
+  {
+   "i": 199,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44651,
+    44663
+   ],
+   "sha1": "9e047aee7eaf0ef496f19008acf1e18eeebb5d1c",
+   "text": "Usage charge"
+  },
+  {
+   "i": 200,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44680,
+    44841
+   ],
+   "sha1": "27cbb185753bf9c952f7b70ea3be63098d29f140",
+   "text": "A charge added to the invoice for each unit of use, or for each unit beyond an included allowance. It moves the variation in cost from the provider to the buyer."
+  },
+  {
+   "i": 201,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44906,
+    44918
+   ],
+   "sha1": "ab956fbdc548740d7b78b46592a7ffea24f64089",
+   "text": "Service tier"
+  },
+  {
+   "i": 202,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    44935,
+    45035
+   ],
+   "sha1": "d94fc434c2b84ecb01472b3f5b860c4aa298cb22",
+   "text": "One of several speeds or grades at which a provider sells the same service, each with its own price."
+  },
+  {
+   "i": 203,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45100,
+    45119
+   ],
+   "sha1": "b9068c8c9ee827e7ce17307a6b69fddfb4465ea0",
+   "text": "Priority processing"
+  },
+  {
+   "i": 204,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45136,
+    45233
+   ],
+   "sha1": "31e77186d9ef01db2e624072e1449c0703da0e25",
+   "text": "A service tier that serves a request ahead of standard work, at a premium over the standard rate."
+  },
+  {
+   "i": 205,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45298,
+    45313
+   ],
+   "sha1": "1c26da8f7da5f3ec6641ebb03975b017137c3256",
+   "text": "Outcome pricing"
+  },
+  {
+   "i": 206,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45330,
+    45505
+   ],
+   "sha1": "487f2067c9f9ea6c77d0bb741625ca8efe22be13",
+   "text": "Pricing in which the provider charges for a defined result rather than for use or access, absorbs the cost of the use the result required, and defines the unit that is billed."
+  },
+  {
+   "i": 207,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45570,
+    45601
+   ],
+   "sha1": "a9c851692705b1b89589773a07e460465d7dd9e0",
+   "text": "Contribution after serving cost"
+  },
+  {
+   "i": 208,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45618,
+    45769
+   ],
+   "sha1": "c3287def892880067c03ec9891e5de68c09444ad",
+   "text": "Revenue less the cost of serving the use it pays for, before capacity commitments and the provider’s other costs. The stylized provider model’s result."
+  },
+  {
+   "i": 209,
+   "kind": "KEY TERM",
+   "class": "kt-t",
+   "tag": "span",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45834,
+    45857
+   ],
+   "sha1": "2a364b5ba336b6f8acc8b03862e842212e641886",
+   "text": "Stylized provider model"
+  },
+  {
+   "i": 210,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    45874,
+    46167
+   ],
+   "sha1": "657cacf3f379f6f1300ab8987819530f730d8da5",
+   "text": "The five-step calculation that tests a flat price against a distribution of use: break-even consumption, the unprofitable subscriber fraction, expected contribution after serving cost, the instruments the shape of the loss makes available, and the mapping of one dated episode onto the result."
+  },
+  {
+   "i": 211,
+   "kind": "SECTION HEAD",
+   "class": "tail-head",
+   "tag": "h3",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    46251,
+    46284
+   ],
+   "sha1": "305252cb9f52bfd7e3ee3d0ed69183a8aa48861c",
+   "text": "Discussion questions and problems"
+  },
+  {
+   "i": 212,
+   "kind": "SLOT",
+   "class": "slot-label",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    46312,
+    46332
+   ],
+   "sha1": "ce7ea53b301fdc341bca7534134faebfa159a2e3",
+   "text": "Discussion questions"
+  },
+  {
+   "i": 213,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    46422,
+    46842
+   ],
+   "sha1": "a91652f01f240aa35264668b06558c70c0da6977",
+   "text": "In the opening case, the economics supported reducing the two-hundred-dollar plan’s allowance, and the provider withdrew the reduction anyway. Using what THM-007 does and does not claim, explain why a provider might decline an instrument the theorem supports. What would have to be true for the reduction to return, and which observable change to a limit would you, as a buyer, want addressed in your agreement, and why?"
+  },
+  {
+   "i": 214,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    46922,
+    47387
+   ],
+   "sha1": "d8099be0ba6db4002e9c5130eccde6ad83bf1ae1",
+   "text": "Two providers sell the same subscription at the same price, face the same cost per unit of use, and serve the same average use per subscriber. One provider’s use is spread evenly. The other’s is concentrated in its top 5 percent. Compare their expected contribution today. Then suppose use in each provider’s top 5 percent doubles. Whose contribution falls further, and what single piece of data would you ask each provider for before signing a multi-year contract?"
+  },
+  {
+   "i": 215,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    47467,
+    47709
+   ],
+   "sha1": "30da6e784a1072703988a2c300b5c5e6a5850732",
+   "text": "Under outcome pricing, the provider defines the billable unit. List the questions a buyer should have answered in writing before accepting a provider’s definition of a resolved inquiry. Which of them would you refuse to leave to the provider?"
+  },
+  {
+   "i": 216,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    47789,
+    48037
+   ],
+   "sha1": "b2dc78ba4a114d6205b66e8c1739bc3360c5bbe7",
+   "text": "Chapter 1 argued that a flat price relocates the meter to the provider rather than abolishing it. Trace where the meter sat at each stage of the opening case. At which stage did the buyer first see the unit the provider had been counting all along?"
+  },
+  {
+   "i": 217,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    48117,
+    48443
+   ],
+   "sha1": "8905b4ea858c241b09e188cae1ace956b07bc379",
+   "text": "From December 2026, the opening case’s subscribers drew on one allowance counted in tokens across two products. Using Chapter 2’s record flow, explain what a company buying these subscriptions for its staff would need to record to know which teams consumed the allowance, and why the provider’s usage page would not be enough."
+  },
+  {
+   "i": 218,
+   "kind": "SLOT",
+   "class": "slot-label",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    48491,
+    48499
+   ],
+   "sha1": "8e6b86dce8c4fbace004e330925fe8345d92db90",
+   "text": "Problems"
+  },
+  {
+   "i": 219,
+   "kind": "PROBLEM LABEL",
+   "class": "plab",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    48543,
+    48554
+   ],
+   "sha1": "b138f859e3298a6caa319cc358057940b0dfdb22",
+   "text": "P1 · Worked"
+  },
+  {
+   "i": 220,
+   "kind": "PROBLEM TITLE",
+   "class": "ptitle",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    48577,
+    48607
+   ],
+   "sha1": "08ae5fb58086a1de42783963a790cc42435c1a2d",
+   "text": "A thin margin and a heavy tail"
+  },
+  {
+   "i": 221,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    48615,
+    49004
+   ],
+   "sha1": "53045b253da7e9eb52ef31ea7f6532c45b01ad12",
+   "text": "A provider sells a subscription at $20 a month. Each unit of use costs it four cents to serve, it can see and enforce each subscriber’s use, and its capacity comfortably exceeds demand at all hours. Its subscribers fall into five bands: 60 percent use 150 units a month, 25 percent use 400, 10 percent use 900, 4 percent use 2,500 and 1 percent use 10,000. Run the stylized provider model."
+  },
+  {
+   "i": 222,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    49012,
+    49094
+   ],
+   "sha1": "0b6c199f0aa2e09a8a536f2584fe72df9f1198d5",
+   "text": "Step 1. Break-even consumption is $20 divided by four cents, or 500 units a month."
+  },
+  {
+   "i": 223,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    49102,
+    49227
+   ],
+   "sha1": "04d1972edc8664b260e54eae02481bc97d977847",
+   "text": "Step 2. The bands using 900, 2,500 and 10,000 units exceed break-even, so the unprofitable subscriber fraction is 15 percent."
+  },
+  {
+   "i": 224,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    49235,
+    49623
+   ],
+   "sha1": "a6711ae0b68139eb14ac48c1ce6b7f28eb0e8d65",
+   "text": "Step 3. The costs of serving one subscriber in each band are $6, $16, $36, $100 and $400. The weighted average is 0.60 × $6 + 0.25 × $16 + 0.10 × $36 + 0.04 × $100 + 0.01 × $400 = $19.20. Expected contribution after serving cost is 80 cents a subscriber, or $8,000 a month for every 10,000 subscribers. The two profitable bands earn $94,000, and the three unprofitable bands lose $86,000."
+  },
+  {
+   "i": 225,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    49631,
+    50428
+   ],
+   "sha1": "ad0c21082039f324ac6baf2ce26283e5ba55a085",
+   "text": "Step 4. The plan is barely profitable, and its losses are concentrated. The top 5 percent of subscribers lose $70,000 of the $86,000, and they account for about 42 percent of the provider’s serving cost. A small increase in their use would turn the plan unprofitable. Because the provider can see and enforce each subscriber’s use (condition iii), metered pricing is available, as a usage charge beyond an allowance or as a tighter measured allowance. Differentiated access is available if the heavy bands can be offered a separate plan. A limit set well above 900 units would bound the loss while leaving 95 percent of subscribers untouched. Priority and allocation have no basis in this case, because the problem states that capacity exceeds demand at all hours, so condition (iv) does not hold."
+  },
+  {
+   "i": 226,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    50436,
+    50832
+   ],
+   "sha1": "17d0263815f6e597ced059deccd8557f851b437b",
+   "text": "Step 5. The opening case is the closest dated match: a provider added a higher-priced plan and recounted its allowance in tokens, using differentiated access and a measured allowance. The case also contains allocation, which this provider’s figures do not support. The mismatch is informative. It indicates that the opening case’s provider faced a capacity constraint that this provider does not."
+  },
+  {
+   "i": 227,
+   "kind": "PROBLEM LABEL",
+   "class": "plab",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    50883,
+    50894
+   ],
+   "sha1": "75408e9e1f62e7465360b0e6dd331b0ceb645bd9",
+   "text": "P2 · Guided"
+  },
+  {
+   "i": 228,
+   "kind": "PROBLEM TITLE",
+   "class": "ptitle",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    50917,
+    50961
+   ],
+   "sha1": "95fa04408d1253d9826ac3adfe9f9307ddd9c64d",
+   "text": "A plan that fills the building at peak hours"
+  },
+  {
+   "i": 229,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    50969,
+    51343
+   ],
+   "sha1": "a32b43c95a6fe47a697a4ab2f5dfe426ade7d5b9",
+   "text": "A provider sells a subscription at $100 a month. Each unit of use costs it twenty cents to serve, and it can see and enforce each subscriber’s use. Seventy percent of subscribers use 200 units a month, 20 percent use 450, 8 percent use 1,500 and 2 percent use 6,000. At peak hours, demand exceeds the provider’s capacity, and requests from every band wait in the same queue."
+  },
+  {
+   "i": 230,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    51351,
+    51638
+   ],
+   "sha1": "ef6cdfe18446da25c99441d8abd46c62df4b99b6",
+   "text": "Steps 1 to 3 are completed for you. Break-even consumption is 500 units. The unprofitable subscriber fraction is 10 percent. The expected cost of serving a subscriber is $94, so expected contribution after serving cost is $6 a subscriber, or $60,000 a month for every 10,000 subscribers."
+  },
+  {
+   "i": 231,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    51646,
+    52064
+   ],
+   "sha1": "b5f1a5bb18f148345e774b0a0de2b9ef20ee1d36",
+   "text": "Complete steps 4 and 5. For step 4, identify every instrument the shape of the loss and the capacity constraint make available, and name the condition from THM-007 that each instrument requires. Explain why this provider has a basis for a priority system that the provider in P1 does not. For step 5, choose one dated episode from this chapter, map it onto your analysis, and state one thing the episode does not show."
+  },
+  {
+   "i": 232,
+   "kind": "PROBLEM LABEL",
+   "class": "plab",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    52115,
+    52131
+   ],
+   "sha1": "eb87b688da5e95a601fff8c0cfdb6fca613c6661",
+   "text": "P3 · Independent"
+  },
+  {
+   "i": 233,
+   "kind": "PROBLEM TITLE",
+   "class": "ptitle",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    52154,
+    52184
+   ],
+   "sha1": "60c81cf0a2abfa0d53a677c40cdbfeb87fb010ff",
+   "text": "A full run on an unworked menu"
+  },
+  {
+   "i": 234,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    52192,
+    52594
+   ],
+   "sha1": "f767c7f5bf557329689b6751960c32aa5a8851b1",
+   "text": "A provider sells a subscription at $100 a month. Each unit of use costs it 25 cents to serve, and it can see and enforce each subscriber’s use. Fifty-five percent of subscribers use 120 units a month, 30 percent use 300, 10 percent use 800, 4 percent use 2,000 and 1 percent use 8,000. On weekday afternoons, demand exceeds capacity and requests wait. Run all five steps of the stylized provider model."
+  },
+  {
+   "i": 235,
+   "kind": "BODY",
+   "class": "",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    52602,
+    53541
+   ],
+   "sha1": "2ab5fa7773dcb2e48f8a370fe35caf4282d66e2d",
+   "text": "For step 5, use this dated episode, which the chapter has not worked. In December 2026, Anthropic’s pricing page listed a Max plan at $100 a month with five times the usage of its Pro plan every five hours and every week, priority access at high traffic times, and $100 a month in API credits. It listed an Ultra plan at $200 a month with ten times the Pro plan’s weekly usage and no five-hour limit for verified accounts. A feature may be more than one instrument, and the menu may not show the condition a feature relies on: mark such features as overlapping or unknown rather than forcing a single answer. Do not rank the instruments. Finally, list two facts about the provider’s position that the menu does not reveal, and explain why a buyer negotiating a contract would want them."
+  },
+  {
+   "i": 236,
+   "kind": "FOOTNOTE",
+   "class": "cite",
+   "tag": "cite",
+   "sources": "anthropic-2026-pricing",
+   "figure": null,
+   "string": null,
+   "span": [
+    53083,
+    53170
+   ],
+   "sha1": "78ad41e8852e6e098361be742ff0c50c4d2ff6dd",
+   "text": "The Max and Ultra plan descriptions."
+  },
+  {
+   "i": 237,
+   "kind": "PROBLEM NOTE",
+   "class": "pnote",
+   "tag": "p",
+   "sources": null,
+   "figure": null,
+   "string": null,
+   "span": [
+    53571,
+    53683
+   ],
+   "sha1": "6459292fe8e68b82687a745d330a588c5f49ec78",
+   "text": "Interleaving: question 4 requires Chapter 1’s meter relocation, and question 5 requires Chapter 2’s record flow."
+  }
+ ]
+}

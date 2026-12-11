@@ -149,11 +149,13 @@ Status: [ ]        Date cleared:
 
 > v4 step 4, Decision 75. Dan's own pass and rewrite, in Word, through `copyedit_export.py` and `copyedit_import.py`. It sits BEFORE the fact check so that every step after it checks the text Dan wants: on Chapter 2 this pass changed 104 of 195 blocks after three checks had run. Includes the whole-chapter read the old Stage 8 was.
 
-- [ ] Unedited export round-trips at zero reported changes before the pair is trusted on this chapter
+- [x] Unedited export round-trips at zero reported changes before the pair is trusted on this chapter
 - [ ] Dan's pass imported; every block the importer refused resolved by hand
 - [ ] After import, `voicecheck.py`, `claimcheck.py` and `freqsweep.py` re-run, and every new hit fixed or put to Dan
 
 Findings:
+
+- S6-0: export built 2026-12-11 (03_Stage6_AuthorPass/AIOM_Ch04_AuthorPass.docx); unedited round trip 238 of 238 blocks, 0 changes. With Dan.
 
 ---
 
