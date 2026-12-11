@@ -23,15 +23,9 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   Sitting 2 ruled all six group gates A (S-5 narrowed); all 30 applied in one
   commit. Stage 4 PASSED 2026-12-11 (3/10). Chapter 7,476 words; voicecheck,
   registry and the 15 print gates PASS (p17 short page before Table 4.2, DR3a).
-- **Session 2026-12-05:** the four questions the review left open are ruled
-  (Decision 90, all A) and applied through `amend.py`, one amendment per
-  chapter, every gate passing. Merged as PR 6. Dan: delete branch
-  `claude/decision-90-review-leftovers` (403 from the container).
-- **Session 2026-12-05, branch `claude/ch01-voice-reedit`:** Chapter 1 voice
-  re-edit (Decision 91), amended with every gate passing; pages 10 and 15 run
-  short before dated boxes (advisory). Delete the branch once merged.
-- Domain move done (Decision 89); Enforce HTTPS ticked by Dan 2026-12-05, http
-  now redirects. Dan deleted the seven merged branches 2026-12-05.
+- Sessions 2026-12-05: Decision 90 (PR 6) and the Ch1 voice re-edit
+  (Decision 91) merged; domain move done. Dan: delete branches
+  `claude/decision-90-review-leftovers` and `claude/ch01-voice-reedit`.
 - Chapters 1 (Process v2), 2 (v3) and 3 (v4) LOCKED and PUBLISHED; each now
   carries the review's amendments. Chapters 4 to 15 not started.
 - Run `python3 git_hygiene.py` before merging and before closing.
