@@ -1,6 +1,6 @@
 # Session handoff
 
-Last updated: 2026-12-05. **One page, current state only (Decision 80).** The
+Last updated: 2026-12-11. **One page, current state only (Decision 80).** The
 protocol is CLAUDE.md section 13. The full history to this date is
 `archive/HANDOFF_history_to_2026-09-30.md`: read it for the story of a specific
 finding, never for the current state. Keep this file under 150 lines; a durable
@@ -18,10 +18,11 @@ rule goes to CLAUDE.md, a lesson to LESSONS.md, and a closed item is deleted.
   print and web (Decision 95); Ch1 to Ch3 figure fills amended via amend.py.
   Web gates and both selftests PASS (115 and 23 controls). Merged to main
   2026-12-09; branch `claude/ch04-plan` is retired once Dan deletes it.
-- **Session 2026-12-09, branch `claude/ch04-review`:** table captions added to
-  Ch4 (print gates PASS); Stage 4 review package built. Waiting on Dan to run it
-  in a second model and save the reply as
-  `02_Stage4_Review/AIOM_Ch04_Review_secondmodel_review.md`.
+- **Session 2026-12-09 to 11, branch `claude/ch04-review`:** table captions
+  added; review package built; second-model review returned (30 findings).
+  Sitting 2 ruled all six group gates A (S-5 narrowed); all 30 applied in one
+  commit. Stage 4 PASSED 2026-12-11 (3/10). Chapter 7,476 words; voicecheck,
+  registry and the 15 print gates PASS (p17 short page before Table 4.2, DR3a).
 - **Session 2026-12-05:** the four questions the review left open are ruled
   (Decision 90, all A) and applied through `amend.py`, one amendment per
   chapter, every gate passing. Merged as PR 6. Dan: delete branch
@@ -45,7 +46,9 @@ checklist keeps v3 step LABELS so the tools bind unchanged; see its preamble.
 ## Next actions, in order
 
 1. **Chapter 4.** Draft at `Drafts/Ch04_The_Playing_Field/00_Stage0_Draft/AIOM_Ch04_draft.html`.
-   Next: the second-model reply, then the sitting 2 package (group gates). Four sources remain snippet-only (Fortune pause, OpenAI
+   Next: Dan's author pass (Stage 6): run `copyedit_export.py`, check the
+   unedited round trip at zero, send him the .docx. Fact-check flag from S-13:
+   whether OpenAI also withdrew the chat-model cut on Oct 29. Four sources remain snippet-only (Fortune pause, OpenAI
    release notes, OpenAI usage-limits help article, Salesforce newsroom).
    Paywalled for Dan: The Information (margins); SemiAnalysis (Oct 2026).
 
@@ -81,6 +84,9 @@ Chapter 4 is in flight: add here, one line each, and fix only what blocks.
 - **Two adjacent `<cite>` elements break print gate 8 and drop a footnote**
   (marks read as "67"; 27 expected, 23 rendered). Ch4 worked around it by
   moving one cite per pair. Merge adjacent calls or document the rule.
+- **A tall unsplittable dated box right after a footnoted one pushes the first
+  box's note to the next page** (Ch4 4.4, gate 8 caught it). Fixed in the text
+  by reordering; WeasyPrint footnote rollback suspected. Worth a print control.
 - **The page-fill advisory missed Ch4 p7** (about 170pt short before Figure
   4.1); same defect as the Ch3 entry below.
 

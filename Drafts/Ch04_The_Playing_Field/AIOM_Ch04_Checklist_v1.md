@@ -85,28 +85,59 @@ Findings:
 
 Owner: Claude; second model reads independently; Dan rules (sitting 2)
 
-Status: [ ]        Date cleared: 
+Status: [x]        Date cleared: 2026-12-11
 
 > v4 step 3, Decision 77. ONE pass replacing v3 Stages 1, 2 and 4: structure against AIOM_Structure_v1.md and AIOM_Exit_Competencies_v1.md, teaching quality, and voice and craft against AIOM_Prose_Standard_v2.0.md. Labelled Stage 4 because it owns voicecheck. Read ADVERSARIALLY: for each competency and each criterion quote the WEAKEST evidence and rule it, reading the per-section table rather than the chapter average. ONE second-model package carries the three questions as separate sections, read without Claude's findings, and is BUILT BEFORE the sitting (Decision 81). Claude applies what is not a judgment call and hands Dan ONE decision list; Dan rules every finding, Claude rules none, and the ruled list is applied in ONE commit.
 
-- [ ] Structure: every slot serves the chapter's stated purpose in AIOM_Structure_v1.md
-- [ ] Structure: every assigned exit competency is DELIVERED, not merely discussed: a reader could perform it
-- [ ] Structure: the anchor theorem is the right one and is load-bearing in the argument rather than decorative
-- [ ] Structure: ledger obligations met, no earlier chapter's term redefined, promises owed are paid, nothing belonging to a later chapter front-run
-- [ ] Teaching: clarity, pacing, cognitive load, example fitness and transitions carry the target reader without a stall
-- [ ] C1 concrete particular: every abstraction carrying argumentative weight is anchored to a named, specific instance
-- [ ] C2 context and stakes: every mechanism states the conditions that made it available and what it settles, not only what it does
-- [ ] C3 claim first: the main point of a paragraph is visible in its first sentence or two, qualifications subordinate, no throat clearing
-- [ ] C4 deliberate rhythm: sentence length varies, mostly 12 to 24 words, a short sentence after a long explanation, no long stretch at a uniform length
-- [ ] C5 paragraph close: paragraphs end on the load-bearing clause, not a trailing qualifier and not a cross-reference
-- [ ] C6 the guard holds in BOTH directions: no hero or villain framing, no populist register, no character-driven causation where a structural account is available, and no false sophistication, no abstraction where an ordinary word serves, no aphorism standing in for an explanation
-- [ ] C7 business reality first: no paragraph opens on a framework, category or conceptual distinction where a business statement is available, and every coined term arrives after the mechanism it names
-- [ ] Second-model package (one, three sections) returned and its findings recorded, one line each
-- [ ] Dan has ruled every finding (sitting 2), applied in one commit
+- [x] Structure: every slot serves the chapter's stated purpose in AIOM_Structure_v1.md
+- [x] Structure: every assigned exit competency is DELIVERED, not merely discussed: a reader could perform it
+- [x] Structure: the anchor theorem is the right one and is load-bearing in the argument rather than decorative
+- [x] Structure: ledger obligations met, no earlier chapter's term redefined, promises owed are paid, nothing belonging to a later chapter front-run
+- [x] Teaching: clarity, pacing, cognitive load, example fitness and transitions carry the target reader without a stall
+- [x] C1 concrete particular: every abstraction carrying argumentative weight is anchored to a named, specific instance
+- [x] C2 context and stakes: every mechanism states the conditions that made it available and what it settles, not only what it does
+- [x] C3 claim first: the main point of a paragraph is visible in its first sentence or two, qualifications subordinate, no throat clearing
+- [x] C4 deliberate rhythm: sentence length varies, mostly 12 to 24 words, a short sentence after a long explanation, no long stretch at a uniform length
+- [x] C5 paragraph close: paragraphs end on the load-bearing clause, not a trailing qualifier and not a cross-reference
+- [x] C6 the guard holds in BOTH directions: no hero or villain framing, no populist register, no character-driven causation where a structural account is available, and no false sophistication, no abstraction where an ordinary word serves, no aphorism standing in for an explanation
+- [x] C7 business reality first: no paragraph opens on a framework, category or conceptual distinction where a business statement is available, and every coined term arrives after the mechanism it names
+- [x] Second-model package (one, three sections) returned and its findings recorded, one line each
+- [x] Dan has ruled every finding (sitting 2), applied in one commit
 
 Findings:
 
-- S4-0: review package built 2026-12-09 (02_Stage4_Review/AIOM_Ch04_Review_package.md, by build_review.py); waiting on the second-model reply.
+- S4-0: review package built 2026-12-09 (02_Stage4_Review/AIOM_Ch04_Review_package.md, by build_review.py); second-model review returned 2026-12-09 (02_Stage4_Review/AIOM_Ch04_Review_secondmodel_review.md); 30 findings, sitting 2 package AIOM_Ch04_Sitting2_package.md.
+- S-1: P3 given constructed inputs plus the Anthropic menu; full five-step run, no ranking. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-2: one sentence after the panel: (i)(ii) reason, (iii) or (iv) prerequisite, used in 4.3, Table 4.1, step 4. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-3: metered pricing split into measured allowance and usage charge; both in key terms. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-4: craft intro drops "which change is coming"; 4.5 forward refs to Ch7, 8, 11, 14. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-5: narrowed: $100/$200/$500 tiers in Table 4.1 and a one-line callback per instrument in 4.4; no new boxes. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-6: Ultrafast mapped to differentiated access; "four of the five" everywhere. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-7: 4.4 compares repricing, a new tier and a charge beyond an allowance. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-8: P1 and P2 stipulate measurement and enforcement; P2 peak-hour observation; step 4 notes peak demand can come from any users. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-9: summary recalls the 1-in-10 swing from $9 margin to $3 loss; four key terms restored. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-10: question 1 asks which limit change a buyer wants in the agreement. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-11: "most subscribers" for unchanged behavior, "average" for the weighted mean; question 2 reworded. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-12: "contribution after serving cost" defined once and used in tables, steps, problems. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-13: opening separates Sept 29 announcement, Oct 30 due date, Oct 29 withdrawal; chat-cut status flagged for fact check. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-14: "draws the allowance down faster"; reversal tied to subscriber feedback. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-15: S-1 box: company-level figures, no causal link. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-16: one interpretation per source; Cursor named closest analogue; Ramp denominator named. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-17: "Billable usage is charged separately, at API rates.". Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-18: Fast premium buys speed not volume; shared limits; deferred work trades time for price. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-19: Salesforce terms read as eligibility, counting, commitment. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-20: peak-hour example: priority orders the queue, allocation decides who joins. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-21: rate limit and usage cap defined by unit, window, threshold; cap bounds cost only as a hard stop. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-22: "explains rather than predicts" paragraph cut. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-23: 4.5 ends on what a buyer's own record lets it see. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-24: as S-20. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-25: S-1 box leads with the serving-cost claim. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-26: scope exclusions merged into one sentence. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-27: as S-23. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-28: "greedy or careless vendor" removed with the cut paragraph. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-29: craft section opens on the question, then names the model. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S-30: plain transition into December. Ruled A (sitting 2, 2026-12-11). Commit: this one.
+- S4-31: print gate 8 moved note 19 off its page when the developer box followed the Enterprise box; 4.4 reordered (priority before usage charge). Logged as a WeasyPrint footnote rollback for the fix list.
 
 ---
 

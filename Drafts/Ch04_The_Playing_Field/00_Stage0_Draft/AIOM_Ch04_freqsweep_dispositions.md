@@ -37,3 +37,13 @@ exposure in public" (cut: an unsourced frequency); "Conventional software never
 forced this distinction" (made causal); "the concentration is steepest among the
 users running agents" (cut to what Cursor's data shows); "the heaviest
 subscribers are the ones whose use is growing fastest" (cut: no source).
+
+## Re-run after sitting 2 rulings, 2026-12-11
+
+`freqsweep.py` on the post-sitting-2 text: 28 sentences. One rewritten ("often in tokens" became "in units such as tokens").
+The rest are dispositioned by class; none is a new unsourced frequency claim:
+
+- Cited (opening case, S-1/A, Cursor, Bain, Ramp, OpenAI, Salesforce): F1, F2, F3, F5, F9, F15, F16, F24, F25, F26 (quoted or reported source facts; "most expensive", "always", "never moved", "generally available", "however many").
+- Modal or formal conditional ("can", "if"): F6 (THM-007 non-claim), F7, F10, F11, F12 (gym analogy), F17, F20, F23.
+- Not a frequency ("most" as superlative, "many" as a quantity, "common unit"): F4, F13, F14, F18, F21, F22, F27, F28.
+- Cites Chapter 1 or the chapter's own reported data: F8 (meter relocation), F29 (summary of the cited concentration data).
