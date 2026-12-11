@@ -59,19 +59,10 @@ time, options A, B and C, one recommended. Rule and format: CLAUDE.md section 5.
   12, 13) and which Northmoor CSVs are student inputs versus worked exhibits
   (Part III build).
 
-## Closed by Process v4
-
-- Old H1, the frequency sweep: Decision 78 and `freqsweep.py`.
-- Old H4, the copy-edit row of the re-run matrix: Decision 75 moves the large
-  edit before the fact check, and after it only the mechanical checks re-run.
-
 ## Fix-between-chapters list (Decision 79)
 
 Chapter 4 is in flight: add here, one line each, and fix only what blocks.
 
-- **`git_hygiene.py` crashes printing a delete hint** when its merged list holds
-  only the bare `origin` ref (IndexError after the filter). Report above it is
-  right; filter `origin` and `origin/HEAD` too.
 - **`typographic_quotes.py` curls the apostrophe after `</span>` as an OPENING
   quote** ("OpenAI‘s"): found on Ch4, eight cases, fixed by hand. The span.nb
   rule again; add a control.
@@ -148,7 +139,6 @@ Chapter 4 is in flight: add here, one line each, and fix only what blocks.
   `git fetch --prune`.
 - A local `main` can be stale in a way `origin/main` checks miss. Check
   `git branch -r --contains main` before resetting it.
-- WebSearch works; WebFetch and curl do not reach source hosts.
 - Dates in records come from the commit clock, not from memory.
 - Read CI on the current head, not the topmost completed run.
 - A locked chapter changes only through `amend.py`.
