@@ -155,7 +155,7 @@ Status: [ ]        Date cleared:
 
 Findings:
 
-- S6-0: export built 2026-12-11 (03_Stage6_AuthorPass/AIOM_Ch04_AuthorPass.docx); unedited round trip 238 of 238 blocks, 0 changes. With Dan.
+- S6-0: export built 2026-12-11 (03_Stage6_AuthorPass/AIOM_Ch04_AuthorPass.docx); unedited round trip 238 of 238 blocks, 0 changes. At Dan's request (2026-12-11) the pass runs in a Claude doc imported from that .docx (https://claude.ai/artifact/HgePJK2H8kt8ZQMvc658Rq); its docx export round-trips through copyedit_import.py at 238 of 238 blocks, 0 changes. With Dan.
 
 ---
 
